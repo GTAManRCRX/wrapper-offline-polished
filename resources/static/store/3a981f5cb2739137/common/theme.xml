@@ -98,7 +98,7 @@
 	<background id="donut_shop_bg.swf" name="Donut shop" enable="Y" is_premium="N" aid="3145" money="0" sharing="0"/>
 	<background id="living_room_bg.swf" name="Living room" enable="Y" is_premium="N" aid="3146" money="0" sharing="0"/>
 	<background id="boy_bedroom_bg.swf" name="Boy bedroom" enable="Y" is_premium="N" aid="3147" money="0" sharing="0"/>
-	<background id="hopsital_ward_bg.swf" name="Hopsital ward" enable="Y" is_premium="N" aid="3148" money="0" sharing="0"/>
+	<background id="hopsital_ward_bg.swf" name="Hospital ward" enable="Y" is_premium="N" aid="3148" money="0" sharing="0"/>
 	<background id="doctor_office_bg.swf" name="Doctor's office" enable="Y" is_premium="N" aid="3149" money="0" sharing="0"/>
 	<background id="Diner_bg.swf" name="Diner" enable="Y" is_premium="N" aid="3150" money="0" sharing="0"/>
 	<background id="battlefield.swf" name="Battlefield" enable="Y" is_premium="N" aid="3151" money="0" sharing="0"/>
@@ -9689,7 +9689,7 @@
 		<rotation>0</rotation>
 	</prop>
 </compositebg>
-	<compositebg id="ncc_cubicule" name="Cubicule" enable="Y" default="N" thumb="ncc_cubicle.jpg" display_order="458" is_premium="Y" money="0" sharing="0" aid="12003">
+	<compositebg id="ncc_cubicule" name="Cubicle" enable="Y" default="N" thumb="ncc_cubicle.jpg" display_order="458" is_premium="Y" money="0" sharing="0" aid="12003">
 	<bg id="ncc_cubicule_BG45" index="0">
 		<file>common.ncc_high.swf</file>
 		<color r="colorA">7566195</color>
@@ -13942,7 +13942,7 @@
 		<rotation>0</rotation>
 	</prop>
 </compositebg>
-	<compositebg id="cbg_nccxmas_end" name="Merry christmas" enable="Y" default="N" thumb="ncc_xmasending.jpg" display_order="604" is_premium="Y" money="0" sharing="0" aid="11531">
+	<compositebg id="cbg_nccxmas_end" name="Merry Christmas" enable="Y" default="N" thumb="ncc_xmasending.jpg" display_order="604" is_premium="Y" money="0" sharing="0" aid="11531">
 	<bg id="cbg_nccxmas_end_cbg_ncc_blank_BG10" index="0">
 		<file>common.wall11.swf</file>
 		<color r="ccColorA">1122867</color>
@@ -15491,7 +15491,7 @@
 	<prop id="wine1.swf" name="Wine" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="3218" money="0" sharing="0" handstyle="flat"/>
 	<prop id="prop03.swf" name="Chainsaw" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="3219" money="0" sharing="0" handstyle="flat"/>
 	<prop id="baseballbat.swf" name="Baseball bat" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="3220" money="0" sharing="0" handstyle="stick"/>
-	<prop id="ak47.swf" name="Ak 47" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="3221" money="0" sharing="0" handstyle="stick"/>
+	<prop id="ak47.swf" name="AK-47" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="3221" money="0" sharing="0" handstyle="stick"/>
 	<prop id="cake.swf" name="Cake" holdable="0" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="3222" money="0" sharing="0"/>
 	<prop id="cigar.swf" name="Cigarette" holdable="1" placeable="0" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="3223" money="0" sharing="0"/>
 	<prop id="coke1.swf" name="Coke" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="3224" money="0" sharing="0" handstyle="flat"/>
@@ -15528,9 +15528,9 @@
 	<prop id="blue_motor_h.swf" name="Blue motor" holdable="0" placeable="1" wearable="1" facing="left" thumb="" enable="Y" is_premium="N" aid="3255" money="0" sharing="0"/>
 	<prop id="diving_helmet_1.swf" name="Diving gear" holdable="0" placeable="1" wearable="1" facing="left" thumb="" enable="Y" is_premium="N" aid="3256" money="0" sharing="0"/>
 	<prop id="diving_helmet_2.swf" name="Diving gear" holdable="0" placeable="1" wearable="1" facing="left" thumb="" enable="Y" is_premium="N" aid="3257" money="0" sharing="0"/>
-	<prop id="diving_mask_b.swf" name="Diving mask b" holdable="0" placeable="1" wearable="1" facing="left" thumb="" enable="Y" is_premium="N" aid="3258" money="0" sharing="0"/>
-	<prop id="diving_mask_y.swf" name="Diving mask y" holdable="0" placeable="1" wearable="1" facing="left" thumb="" enable="Y" is_premium="N" aid="3259" money="0" sharing="0"/>
-	<prop id="mrAmerican.swf" name="Mr american" holdable="0" placeable="1" wearable="1" facing="left" thumb="" enable="Y" is_premium="N" aid="3260" money="0" sharing="0"/>
+	<prop id="diving_mask_b.swf" name="Diving mask B" holdable="0" placeable="1" wearable="1" facing="left" thumb="" enable="Y" is_premium="N" aid="3258" money="0" sharing="0"/>
+	<prop id="diving_mask_y.swf" name="Diving mask Y" holdable="0" placeable="1" wearable="1" facing="left" thumb="" enable="Y" is_premium="N" aid="3259" money="0" sharing="0"/>
+	<prop id="mrAmerican.swf" name="Mr. American" holdable="0" placeable="1" wearable="1" facing="left" thumb="" enable="Y" is_premium="N" aid="3260" money="0" sharing="0"/>
 	<prop id="rabitear.swf" name="Rabbit ears" holdable="0" placeable="1" wearable="1" facing="left" thumb="" enable="Y" is_premium="N" aid="3261" money="0" sharing="0"/>
 	<prop id="space_man1.swf" name="Space man 1" holdable="0" placeable="1" wearable="1" facing="left" thumb="" enable="Y" is_premium="N" aid="3262" money="0" sharing="0"/>
 	<prop id="space_man2.swf" name="Space man 2" holdable="0" placeable="1" wearable="1" facing="left" thumb="" enable="Y" is_premium="N" aid="3263" money="0" sharing="0"/>
@@ -15611,8 +15611,8 @@
 	<prop id="headphone.swf" name="Headphone" holdable="0" placeable="1" wearable="1" facing="left" thumb="" enable="Y" is_premium="N" aid="3341" money="0" sharing="0"/>
 	<prop id="katana.swf" name="Katana" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="3342" money="0" sharing="0" handstyle="stick"/>
 	<prop id="katana_in_sheath.swf" name="Katana in sheath" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="3343" money="0" sharing="0" handstyle="stick"/>
-	<prop id="macbook.swf" name="Opened macbook" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="3344" money="0" sharing="0"/>
-	<prop id="macbook2.swf" name="Macbook" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="3345" money="0" sharing="0"/>
+	<prop id="macbook.swf" name="Opened MacBook" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="3344" money="0" sharing="0"/>
+	<prop id="macbook2.swf" name="MacBook" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="3345" money="0" sharing="0"/>
 	<prop id="microphone.swf" name="Microphone" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="3346" money="0" sharing="0" handstyle="stick"/>
 	<prop id="micstand.swf" name="Micstand" holdable="0" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="3347" money="0" sharing="0"/>
 	<prop id="paint_roller.swf" name="Paint roller" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="3348" money="0" sharing="0" handstyle="stick"/>
@@ -15808,7 +15808,7 @@
 	<prop id="02bat.swf" name="Bat" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="10556" money="0" sharing="0" handstyle="stick"/>
 	<prop id="02magic_wand.swf" name="Magic wand" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="10557" money="0" sharing="0" handstyle="stick"/>
 	<prop id="03book.swf" name="Book" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="10558" money="0" sharing="0" handstyle="flat"/>
-	<prop id="03ipod.swf" name="Ipod" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="10559" money="0" sharing="0" handstyle="flat"/>
+	<prop id="03ipod.swf" name="iPod" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="10559" money="0" sharing="0" handstyle="flat"/>
 	<prop id="msp_confer_table" name="Conference room table" holdable="0" placeable="1" wearable="0" facing="left" thumb="msp_confer_table_confer_table_front.swf" enable="Y" is_premium="N" aid="10560" money="0" sharing="0">
 		<state id="msp_confer_table_confer_table_front.swf" name="Front" enable="Y" default="Y"/>
 		<state id="msp_confer_table_confer_table_side.swf" name="Side" enable="Y"/>
@@ -16069,7 +16069,7 @@
 		<state id="msp_disco_ball_ncc_disco_ball_move.swf" name="On" enable="Y"/>
 	</prop>
 	<prop id="ncc_podium.swf" name="Podium" holdable="0" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="10840" money="0" sharing="0"/>
-	<prop id="msp_djmachine" name="Dj machine" holdable="0" placeable="1" wearable="0" facing="left" thumb="msp_djmachine_ncc_dj_machine_full.swf" enable="Y" is_premium="Y" aid="10841" money="0" sharing="0">
+	<prop id="msp_djmachine" name="DJ machine" holdable="0" placeable="1" wearable="0" facing="left" thumb="msp_djmachine_ncc_dj_machine_full.swf" enable="Y" is_premium="Y" aid="10841" money="0" sharing="0">
 		<state id="msp_djmachine_ncc_dj_machine_full.swf" name="Full" enable="Y" default="Y"/>
 		<state id="msp_djmachine_ncc_dj_machine_empty.swf" name="Empty" enable="Y"/>
 		<state id="msp_djmachine_ncc_mixer01.swf" name="Mixer" enable="Y"/>
@@ -16484,13 +16484,13 @@
 		<state id="msp_ncc_gun_m16_ncc_05m16_once.swf" name="Shoot once" enable="Y"/>
 		<state id="msp_ncc_gun_m16_ncc_05m16_still.swf" name="Still" enable="Y" default="Y"/>
 	</prop>
-	<prop id="msp_ncc_gun_mg36" name="Mg36" holdable="1" placeable="1" wearable="0" facing="left" thumb="msp_ncc_gun_mg36_ncc_05mg36_still.swf" enable="Y" is_premium="Y" aid="11419" money="0" sharing="0" handstyle="gun">
+	<prop id="msp_ncc_gun_mg36" name="MG36" holdable="1" placeable="1" wearable="0" facing="left" thumb="msp_ncc_gun_mg36_ncc_05mg36_still.swf" enable="Y" is_premium="Y" aid="11419" money="0" sharing="0" handstyle="gun">
 		<state id="msp_ncc_gun_mg36_ncc_05mg36_fire.swf" name="Automatic mode" enable="Y"/>
 		<state id="msp_ncc_gun_mg36_ncc_05mg36_loop.swf" name="Burst mode" enable="Y"/>
 		<state id="msp_ncc_gun_mg36_ncc_05mg36_once.swf" name="Shoot once" enable="Y"/>
 		<state id="msp_ncc_gun_mg36_ncc_05mg36_still.swf" name="Still" enable="Y" default="Y"/>
 	</prop>
-	<prop id="msp_ncc_gun_mp5" name="Mp5" holdable="1" placeable="1" wearable="0" facing="left" thumb="msp_ncc_gun_mp5_ncc_05mp5_still.swf" enable="Y" is_premium="Y" aid="11424" money="0" sharing="0" handstyle="gun">
+	<prop id="msp_ncc_gun_mp5" name="MP5" holdable="1" placeable="1" wearable="0" facing="left" thumb="msp_ncc_gun_mp5_ncc_05mp5_still.swf" enable="Y" is_premium="Y" aid="11424" money="0" sharing="0" handstyle="gun">
 		<state id="msp_ncc_gun_mp5_ncc_05mp5_fire.swf" name="Automatic mode" enable="Y"/>
 		<state id="msp_ncc_gun_mp5_ncc_05mp5_loop.swf" name="Burst mode" enable="Y"/>
 		<state id="msp_ncc_gun_mp5_ncc_05mp5_once.swf" name="Shoot once" enable="Y"/>
@@ -16506,7 +16506,7 @@
 		<state id="msp_ncc_gun_rb_ncc_05rb_once.swf" name="Shoot once" enable="Y"/>
 		<state id="msp_ncc_gun_rb_ncc_05rb_still.swf" name="Still" enable="Y" default="Y"/>
 	</prop>
-	<prop id="msp_ncc_gun_usp40" name="Usp40" holdable="1" placeable="1" wearable="0" facing="left" thumb="msp_ncc_gun_usp40_ncc_05usp40_still.swf" enable="Y" is_premium="Y" aid="11437" money="0" sharing="0" handstyle="gun">
+	<prop id="msp_ncc_gun_usp40" name="USP40" holdable="1" placeable="1" wearable="0" facing="left" thumb="msp_ncc_gun_usp40_ncc_05usp40_still.swf" enable="Y" is_premium="Y" aid="11437" money="0" sharing="0" handstyle="gun">
 		<state id="msp_ncc_gun_usp40_ncc_05usp40_loop.swf" name="Keep shooting" enable="Y"/>
 		<state id="msp_ncc_gun_usp40_ncc_05usp40_once.swf" name="Shoot once" enable="Y"/>
 		<state id="msp_ncc_gun_usp40_ncc_05usp40_still.swf" name="Still" enable="Y" default="Y"/>
@@ -16530,8 +16530,8 @@
 	</prop>
 	<prop id="nccxmas_banner01.swf" name="Christmas banner" holdable="0" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="11470" money="0" sharing="0"/>
 	<prop id="nccxmas_banner02.swf" name="Christmas banner" holdable="0" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="Y" aid="11471" money="0" sharing="0"/>
-	<prop id="nccxmas_banner03.swf" name="Merry christmas" holdable="0" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="Y" aid="11472" money="0" sharing="0"/>
-	<prop id="nccxmas_banner04.swf" name="Merry christmas" holdable="0" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="Y" aid="11473" money="0" sharing="0"/>
+	<prop id="nccxmas_banner03.swf" name="Merry Christmas" holdable="0" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="Y" aid="11472" money="0" sharing="0"/>
+	<prop id="nccxmas_banner04.swf" name="Merry Christmas" holdable="0" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="Y" aid="11473" money="0" sharing="0"/>
 	<prop id="nccxmas_cake01.swf" name="Christmas cake" holdable="0" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="Y" aid="11474" money="0" sharing="0"/>
 	<prop id="nccxmas_deco01.swf" name="Mistletoe" holdable="0" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="Y" aid="11475" money="0" sharing="0"/>
 	<prop id="nccxmas_deco02.swf" name="Mistletoe" holdable="0" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="Y" aid="11476" money="0" sharing="0"/>
@@ -16717,14 +16717,14 @@
 		<state id="msp_ncc_gun_m16b_ncc_gun_once.swf" name="Shoot once" enable="Y"/>
 		<state id="msp_ncc_gun_m16b_ncc_gun_still.swf" name="Still" enable="Y" default="Y"/>
 	</prop>
-	<prop id="msp_ncc_gun_mg36b" name="Mg36" holdable="1" placeable="1" wearable="0" facing="left" thumb="msp_ncc_gun_mg36b_ncc_gun_still.swf" enable="Y" is_premium="Y" aid="11635" money="0" sharing="0" handstyle="gun">
+	<prop id="msp_ncc_gun_mg36b" name="MG36" holdable="1" placeable="1" wearable="0" facing="left" thumb="msp_ncc_gun_mg36b_ncc_gun_still.swf" enable="Y" is_premium="Y" aid="11635" money="0" sharing="0" handstyle="gun">
 		<tag>Gun</tag>
 		<state id="msp_ncc_gun_mg36b_ncc_gun_fire.swf" name="Automatic mode" enable="Y"/>
 		<state id="msp_ncc_gun_mg36b_ncc_gun_loop.swf" name="Burst mode" enable="Y"/>
 		<state id="msp_ncc_gun_mg36b_ncc_gun_once.swf" name="Shoot once" enable="Y"/>
 		<state id="msp_ncc_gun_mg36b_ncc_gun_still.swf" name="Still" enable="Y" default="Y"/>
 	</prop>
-	<prop id="msp_ncc_gun_mp5b" name="Mp5" holdable="1" placeable="1" wearable="0" facing="left" thumb="msp_ncc_gun_mp5b_ncc_gun_still.swf" enable="Y" is_premium="Y" aid="11640" money="0" sharing="0" handstyle="gun">
+	<prop id="msp_ncc_gun_mp5b" name="MP5" holdable="1" placeable="1" wearable="0" facing="left" thumb="msp_ncc_gun_mp5b_ncc_gun_still.swf" enable="Y" is_premium="Y" aid="11640" money="0" sharing="0" handstyle="gun">
 		<tag>Gun</tag>
 		<state id="msp_ncc_gun_mp5b_ncc_gun_fire.swf" name="Automatic mode" enable="Y"/>
 		<state id="msp_ncc_gun_mp5b_ncc_gun_loop.swf" name="Burst mode" enable="Y"/>
@@ -16743,7 +16743,7 @@
 		<state id="msp_ncc_gun_rbb_ncc_gun_once.swf" name="Shoot once" enable="Y"/>
 		<state id="msp_ncc_gun_rbb_ncc_gun_still.swf" name="Still" enable="Y" default="Y"/>
 	</prop>
-	<prop id="msp_ncc_gun_usp40b" name="Usp40" holdable="1" placeable="1" wearable="0" facing="left" thumb="msp_ncc_gun_usp40b_ncc_gun_still.swf" enable="Y" is_premium="Y" aid="11653" money="0" sharing="0" handstyle="gun">
+	<prop id="msp_ncc_gun_usp40b" name="USP40" holdable="1" placeable="1" wearable="0" facing="left" thumb="msp_ncc_gun_usp40b_ncc_gun_still.swf" enable="Y" is_premium="Y" aid="11653" money="0" sharing="0" handstyle="gun">
 		<tag>Gun</tag>
 		<state id="msp_ncc_gun_usp40b_ncc_gun_loop.swf" name="Keep shooting" enable="Y"/>
 		<state id="msp_ncc_gun_usp40b_ncc_gun_once.swf" name="Shoot once" enable="Y"/>
@@ -17021,7 +17021,7 @@
 	<prop id="ncc_02ninja_sword.swf" name="Sword" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="15002" money="0" sharing="0" handstyle="stick"/>
 	<prop id="febex_envelope02.swf" name="Febex envelope" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="22031" money="0" sharing="0" handstyle="flat"/>
 	<prop id="febex_cap02.swf" name="Febex cap" holdable="0" placeable="1" wearable="1" facing="left" thumb="" enable="Y" is_premium="N" aid="22032" money="0" sharing="0"/>
-	<prop id="ncc_betsyrose_flag.swf" name="Betsy rose flag" holdable="0" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="11885" money="0" sharing="0"/>
+	<prop id="ncc_betsyrose_flag.swf" name="Betsy Rose flag" holdable="0" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="11885" money="0" sharing="0"/>
 	<prop id="ncc_brokenflag01.swf" name="Broken flag" holdable="0" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="11886" money="0" sharing="0"/>
 	<prop id="ncc_brokenflag02.swf" name="Broken flag" holdable="0" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="11887" money="0" sharing="0"/>
 	<prop id="ncc_cannon_side.swf" name="Cannon" holdable="0" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="11888" money="0" sharing="0"/>
@@ -17314,7 +17314,7 @@
 		<state id="msp_nccha_scarecrow_nccha_scarecrow02.swf" name="Silhouette" enable="Y"/>
 	</prop>
 	<prop id="msp_nccha_tombstone01" name="Tombstone" holdable="0" placeable="1" wearable="0" facing="left" thumb="msp_nccha_tombstone01_nccha_grave_tombstone01.swf" enable="Y" is_premium="Y" aid="11160" money="0" sharing="0">
-		<state id="msp_nccha_tombstone01_nccha_grave_tombstone01.swf" name="Rip" enable="Y" default="Y"/>
+		<state id="msp_nccha_tombstone01_nccha_grave_tombstone01.swf" name="RIP" enable="Y" default="Y"/>
 		<state id="msp_nccha_tombstone01_nccha_grave_tombstone02.swf" name="No writing" enable="Y"/>
 	</prop>
 	<prop id="nccha_grave_tombstone03.swf" name="Tombstone" holdable="0" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="Y" aid="11163" money="0" sharing="0"/>
@@ -17517,20 +17517,20 @@
 		<state id="msp_goarrow_ncc_goarrow03.swf" name="Down" enable="Y"/>
 		<state id="msp_goarrow_ncc_goarrow04.swf" name="Left" enable="Y"/>
 	</prop>
-	<prop id="msp_heart" name="Hp hearts" holdable="0" placeable="1" wearable="0" facing="left" thumb="msp_heart_ncc_heart01.swf" enable="Y" is_premium="N" aid="12275" money="0" sharing="0">
+	<prop id="msp_heart" name="HP hearts" holdable="0" placeable="1" wearable="0" facing="left" thumb="msp_heart_ncc_heart01.swf" enable="Y" is_premium="N" aid="12275" money="0" sharing="0">
 		<state id="msp_heart_ncc_heart01.swf" name="Full" enable="Y" default="Y"/>
 		<state id="msp_heart_ncc_heart02.swf" name="Down to half" enable="Y"/>
 		<state id="msp_heart_ncc_heart03.swf" name="Down to zero" enable="Y"/>
 		<state id="msp_heart_ncc_heart04.swf" name="Empty" enable="Y"/>
 	</prop>
-	<prop id="msp_hpbar" name="Hp bar" holdable="0" placeable="1" wearable="0" facing="left" thumb="msp_hpbar_ncc_hpbar01.swf" enable="Y" is_premium="N" aid="12280" money="0" sharing="0">
+	<prop id="msp_hpbar" name="HP bar" holdable="0" placeable="1" wearable="0" facing="left" thumb="msp_hpbar_ncc_hpbar01.swf" enable="Y" is_premium="N" aid="12280" money="0" sharing="0">
 		<state id="msp_hpbar_ncc_hpbar01.swf" name="Full" enable="Y" default="Y"/>
 		<state id="msp_hpbar_ncc_hpbar02.swf" name="Down to half" enable="Y"/>
 		<state id="msp_hpbar_ncc_hpbar03.swf" name="Down to zero" enable="Y"/>
 		<state id="msp_hpbar_ncc_hpbar04.swf" name="Up from zero" enable="Y"/>
 		<state id="msp_hpbar_ncc_hpbar05.swf" name="Up from half" enable="Y"/>
 	</prop>
-	<prop id="msp_mpbar" name="Mp bar" holdable="0" placeable="1" wearable="0" facing="left" thumb="msp_mpbar_ncc_mpbar01.swf" enable="Y" is_premium="N" aid="12286" money="0" sharing="0">
+	<prop id="msp_mpbar" name="MP bar" holdable="0" placeable="1" wearable="0" facing="left" thumb="msp_mpbar_ncc_mpbar01.swf" enable="Y" is_premium="N" aid="12286" money="0" sharing="0">
 		<state id="msp_mpbar_ncc_mpbar01.swf" name="Full" enable="Y" default="Y"/>
 		<state id="msp_mpbar_ncc_mpbar02.swf" name="Down to half" enable="Y"/>
 		<state id="msp_mpbar_ncc_mpbar03.swf" name="Down to zero" enable="Y"/>
@@ -17547,7 +17547,7 @@
 		<state id="msp_trspo_ncc_transportation03.swf" name="Activated" enable="Y"/>
 		<state id="msp_trspo_ncc_transportation04.swf" name="Get inactive" enable="Y"/>
 	</prop>
-	<prop id="msp_vsbar" name="Hp bar" holdable="0" placeable="1" wearable="0" facing="left" thumb="msp_vsbar_ncc_vsbar01.swf" enable="Y" is_premium="N" aid="12300" money="0" sharing="0">
+	<prop id="msp_vsbar" name="HP bar" holdable="0" placeable="1" wearable="0" facing="left" thumb="msp_vsbar_ncc_vsbar01.swf" enable="Y" is_premium="N" aid="12300" money="0" sharing="0">
 		<state id="msp_vsbar_ncc_vsbar01.swf" name="Full" enable="Y" default="Y"/>
 		<state id="msp_vsbar_ncc_vsbar02.swf" name="Down to half" enable="Y"/>
 		<state id="msp_vsbar_ncc_vsbar03.swf" name="Down to quarter" enable="Y"/>
@@ -17574,7 +17574,7 @@
 	<prop id="ncc_02sword13.swf" name="Ruby dagger" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="Y" aid="12322" money="0" sharing="0" handstyle="stick"/>
 	<prop id="ncc_02sword14.swf" name="Knife" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="Y" aid="12323" money="0" sharing="0" handstyle="stick"/>
 	<prop id="ncc_02briefcase.swf" name="Briefcase" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="12346" money="0" sharing="0" handstyle="stick"/>
-	<prop id="ncc_03folder.swf" name="Envelop" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="12347" money="0" sharing="0" handstyle="flat"/>
+	<prop id="ncc_03folder.swf" name="Envelope" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="12347" money="0" sharing="0" handstyle="flat"/>
 	<prop id="ncc_03folder2.swf" name="Folder" holdable="1" placeable="1" wearable="0" facing="left" thumb="" enable="Y" is_premium="N" aid="12348" money="0" sharing="0" handstyle="flat"/>
 	<prop id="msp_wand01" name="Staff" holdable="1" placeable="1" wearable="0" facing="left" thumb="msp_wand01_ncc_02wand01a.swf" enable="Y" is_premium="Y" aid="12349" money="0" sharing="0" handstyle="stick">
 		<state id="msp_wand01_ncc_02wand01.swf" name="Active" enable="Y"/>
@@ -17584,7 +17584,7 @@
 		<state id="msp_wand02_ncc_02wand02.swf" name="Active" enable="Y"/>
 		<state id="msp_wand02_ncc_02wand02a.swf" name="Inactive" enable="Y" default="Y"/>
 	</prop>
-	<prop id="msp_esbanner" name="Happy easter" holdable="0" placeable="1" wearable="0" facing="left" thumb="msp_esbanner_ncces_banner01.swf" enable="Y" is_premium="Y" aid="12366" money="0" sharing="0">
+	<prop id="msp_esbanner" name="Happy Easter" holdable="0" placeable="1" wearable="0" facing="left" thumb="msp_esbanner_ncces_banner01.swf" enable="Y" is_premium="Y" aid="12366" money="0" sharing="0">
 		<state id="msp_esbanner_ncces_banner01.swf" name="Style 1" enable="Y" default="Y"/>
 		<state id="msp_esbanner_ncces_banner02.swf" name="Style 2" enable="Y"/>
 	</prop>
@@ -17712,14 +17712,7 @@
 	<sound id="Suspense.mp3" name="Suspense" downloadtype="progressive" subtype="bgmusic" duration="128500" enable="Y" is_premium="N" aid="3414" money="0" sharing="0"/>
 	<sound id="Romance.mp3" name="Romance" downloadtype="progressive" subtype="bgmusic" duration="60000" enable="Y" is_premium="N" aid="3415" money="0" sharing="0"/>
 	<sound id="BroadcastNews.mp3" name="Broadcast news" downloadtype="progressive" subtype="bgmusic" duration="37600" enable="Y" is_premium="N" aid="3416" money="0" sharing="0"/>
-	<sound id="FunkyBeat.mp3" name="Funky beat" downloadtype="progressive" subtype="bgmusic" duration="35600" enable="Y" is_premium="N" aid="3417" money="0" sharing="0"/>
-	<sound id="recipe_for_riches.mp3" name="Recipe for riches" downloadtype="progressive" subtype="bgmusic" duration="227500" enable="Y" is_premium="N" aid="3418" money="0" sharing="0"/>
 	<sound id="tibetan_monks.mp3" name="Tibetan monks" downloadtype="progressive" subtype="bgmusic" duration="217400" enable="Y" is_premium="N" aid="3419" money="0" sharing="0"/>
-	<sound id="swimming.mp3" name="Swimming" downloadtype="progressive" subtype="bgmusic" duration="301400" enable="Y" is_premium="N" aid="3420" money="0" sharing="0"/>
-	<sound id="salient.mp3" name="Salient" downloadtype="progressive" subtype="bgmusic" duration="297000" enable="Y" is_premium="N" aid="3421" money="0" sharing="0"/>
-	<sound id="smell_isnt_everything.mp3" name="Smell isn't everything" downloadtype="progressive" subtype="bgmusic" duration="134300" enable="Y" is_premium="N" aid="3422" money="0" sharing="0"/>
-	<sound id="peace_on_earth.mp3" name="Peace on Earth" downloadtype="progressive" subtype="bgmusic" duration="229600" enable="Y" is_premium="N" aid="3423" money="0" sharing="0"/>
-	<sound id="buzzin.mp3" name="Buzzin'" downloadtype="progressive" subtype="bgmusic" duration="70600" enable="Y" is_premium="N" aid="3424" money="0" sharing="0"/>
 	<sound id="acid_jazz.mp3" name="Club jazz" downloadtype="progressive" subtype="bgmusic" duration="33311" enable="Y" is_premium="N" aid="4776" money="0" sharing="0">
 		<tag>Acoustic</tag>
 		<tag>Cartoons</tag>
@@ -17918,7 +17911,7 @@
 	<sound id="swimming.mp3" name="Swimming" downloadtype="progressive" subtype="tribeofnoise" duration="301400" enable="Y" is_premium="N" aid="6049" money="0" sharing="0"/>
 	<sound id="salient.mp3" name="Salient" downloadtype="progressive" subtype="tribeofnoise" duration="297000" enable="Y" is_premium="N" aid="6050" money="0" sharing="0"/>
 	<sound id="smell_isnt_everything.mp3" name="Smell isn't everything" downloadtype="progressive" subtype="tribeofnoise" duration="134300" enable="Y" is_premium="N" aid="6051" money="0" sharing="0"/>
-	<sound id="peace_on_earth.mp3" name="Peace on earth" downloadtype="progressive" subtype="tribeofnoise" duration="229600" enable="Y" is_premium="N" aid="6052" money="0" sharing="0"/>
+	<sound id="peace_on_earth.mp3" name="Peace on Earth" downloadtype="progressive" subtype="tribeofnoise" duration="229600" enable="Y" is_premium="N" aid="6052" money="0" sharing="0"/>
 	<sound id="buzzin.mp3" name="Buzzing" downloadtype="progressive" subtype="tribeofnoise" duration="70600" enable="Y" is_premium="N" aid="6053" money="0" sharing="0"/>
 	<sound id="approved_weird_buzzer.mp3" name="Buzzer" downloadtype="progressive" subtype="soundeffect" duration="838" enable="Y" is_premium="N" aid="6685" money="0" sharing="0">
 		<tag>Various foley</tag>
@@ -18027,7 +18020,7 @@
 		<tag>Lively</tag>
 		<tag>MIDI</tag>
 	</sound>
-	<sound id="midi_music_loop_hava_nagila.mp3" name="Havanagila" downloadtype="progressive" subtype="bgmusic" duration="48041" enable="Y" is_premium="N" aid="6705" money="0" sharing="0">
+	<sound id="midi_music_loop_hava_nagila.mp3" name="Hava nagila" downloadtype="progressive" subtype="bgmusic" duration="48041" enable="Y" is_premium="N" aid="6705" money="0" sharing="0">
 		<tag>Acoustic</tag>
 		<tag>Cartoons</tag>
 		<tag>Corporate</tag>
@@ -18195,7 +18188,7 @@
 		<tag>Musical</tag>
 		<tag>Scary</tag>
 	</sound>
-	<sound id="musical_instru_thx.mp3" name="Thx" downloadtype="progressive" subtype="soundeffect" duration="8257" enable="Y" is_premium="N" aid="6731" money="0" sharing="0">
+	<sound id="musical_instru_thx.mp3" name="THX" downloadtype="progressive" subtype="soundeffect" duration="8257" enable="Y" is_premium="N" aid="6731" money="0" sharing="0">
 		<tag>Ending</tag>
 		<tag>Instruments</tag>
 		<tag>Musical</tag>
@@ -18474,12 +18467,12 @@
 		<tag>Joyful</tag>
 	</sound>
 	<sound id="Deep_Blue.mp3" name="Deep blue" downloadtype="progressive" subtype="tribeofnoise" duration="91799" enable="Y" is_premium="N" aid="11077" money="0" sharing="0"/>
-	<sound id="Deep_Sea_Green.mp3" name="Deep sea greeb" downloadtype="progressive" subtype="tribeofnoise" duration="277308" enable="Y" is_premium="N" aid="11078" money="0" sharing="0"/>
+	<sound id="Deep_Sea_Green.mp3" name="Deep sea green" downloadtype="progressive" subtype="tribeofnoise" duration="277308" enable="Y" is_premium="N" aid="11078" money="0" sharing="0"/>
 	<sound id="Doorway.mp3" name="Doorway" downloadtype="progressive" subtype="tribeofnoise" duration="210621" enable="Y" is_premium="N" aid="11079" money="0" sharing="0"/>
 	<sound id="Everybody_Sleeps.mp3" name="Everybody sleeps" downloadtype="progressive" subtype="tribeofnoise" duration="187492" enable="Y" is_premium="N" aid="11080" money="0" sharing="0"/>
 	<sound id="Friday_Afternoon.mp3" name="Friday afternoon" downloadtype="progressive" subtype="tribeofnoise" duration="108317" enable="Y" is_premium="N" aid="11081" money="0" sharing="0"/>
 	<sound id="Going_Far__Hammond_.mp3" name="Going far (hammond)" downloadtype="progressive" subtype="tribeofnoise" duration="281133" enable="Y" is_premium="N" aid="11082" money="0" sharing="0"/>
-	<sound id="Gymnopedie_No_I.mp3" name="Gymnopedie no i" downloadtype="progressive" subtype="tribeofnoise" duration="174694" enable="Y" is_premium="N" aid="11083" money="0" sharing="0"/>
+	<sound id="Gymnopedie_No_I.mp3" name="Gymnopedie Nr. I" downloadtype="progressive" subtype="tribeofnoise" duration="174694" enable="Y" is_premium="N" aid="11083" money="0" sharing="0"/>
 	<sound id="I_believe_in_love.mp3" name="I believe in love" downloadtype="progressive" subtype="tribeofnoise" duration="184542" enable="Y" is_premium="N" aid="11084" money="0" sharing="0"/>
 	<sound id="Inore.mp3" name="Inore" downloadtype="progressive" subtype="tribeofnoise" duration="225038" enable="Y" is_premium="N" aid="11085" money="0" sharing="0"/>
 	<sound id="Les_Solos_Les_Singles.mp3" name="Les solos les singles" downloadtype="progressive" subtype="tribeofnoise" duration="258503" enable="Y" is_premium="N" aid="11086" money="0" sharing="0"/>
@@ -18487,7 +18480,7 @@
 	<sound id="Myths_theme_may_09.mp3" name="Myths theme may 09" downloadtype="progressive" subtype="tribeofnoise" duration="285468" enable="Y" is_premium="N" aid="11088" money="0" sharing="0"/>
 	<sound id="No_Place_Like_You.mp3" name="No place like you" downloadtype="progressive" subtype="tribeofnoise" duration="250722" enable="Y" is_premium="N" aid="11089" money="0" sharing="0"/>
 	<sound id="Nonkin___instrumental_.mp3" name="Nonkin' (instrumental)" downloadtype="progressive" subtype="tribeofnoise" duration="140837" enable="Y" is_premium="N" aid="11090" money="0" sharing="0"/>
-	<sound id="Now_I_m_Gone.mp3" name="Now i'm gone" downloadtype="progressive" subtype="tribeofnoise" duration="166951" enable="Y" is_premium="N" aid="11091" money="0" sharing="0"/>
+	<sound id="Now_I_m_Gone.mp3" name="Now I'm gone" downloadtype="progressive" subtype="tribeofnoise" duration="166951" enable="Y" is_premium="N" aid="11091" money="0" sharing="0"/>
 	<sound id="Open_Your_Eyes.mp3" name="Open your eyes" downloadtype="progressive" subtype="tribeofnoise" duration="228067" enable="Y" is_premium="N" aid="11092" money="0" sharing="0"/>
 	<sound id="Please.mp3" name="Please" downloadtype="progressive" subtype="tribeofnoise" duration="221726" enable="Y" is_premium="N" aid="11093" money="0" sharing="0"/>
 	<sound id="Pretty.mp3" name="Pretty" downloadtype="progressive" subtype="tribeofnoise" duration="248342" enable="Y" is_premium="N" aid="11094" money="0" sharing="0"/>
@@ -18495,8 +18488,8 @@
 	<sound id="Ruta_800.mp3" name="Ruta 800" downloadtype="progressive" subtype="tribeofnoise" duration="225285" enable="Y" is_premium="N" aid="11096" money="0" sharing="0"/>
 	<sound id="The_Title.mp3" name="The title" downloadtype="progressive" subtype="tribeofnoise" duration="64764" enable="Y" is_premium="N" aid="11097" money="0" sharing="0"/>
 	<sound id="Voyage_au_paradis.mp3" name="Voyage au paradis" downloadtype="progressive" subtype="tribeofnoise" duration="164785" enable="Y" is_premium="N" aid="11098" money="0" sharing="0"/>
-	<sound id="What_I_A.mp3" name="What i am" downloadtype="progressive" subtype="tribeofnoise" duration="160733" enable="Y" is_premium="N" aid="11099" money="0" sharing="0"/>
-	<sound id="abirdcameflying.mp3" name="Abirdcameflying" downloadtype="progressive" subtype="tribeofnoise" duration="221048" enable="Y" is_premium="N" aid="11100" money="0" sharing="0"/>
+	<sound id="What_I_A.mp3" name="What I am" downloadtype="progressive" subtype="tribeofnoise" duration="160733" enable="Y" is_premium="N" aid="11099" money="0" sharing="0"/>
+	<sound id="abirdcameflying.mp3" name="A bird came flying" downloadtype="progressive" subtype="tribeofnoise" duration="221048" enable="Y" is_premium="N" aid="11100" money="0" sharing="0"/>
 	<sound id="gone.mp3" name="Gone" downloadtype="progressive" subtype="tribeofnoise" duration="245799" enable="Y" is_premium="N" aid="11101" money="0" sharing="0"/>
 	<sound id="Coffee__tea_or_me.mp3" name="Coffee, tea or me" downloadtype="progressive" subtype="tribeofnoise" duration="248796" enable="Y" is_premium="N" aid="11327" money="0" sharing="0"/>
 	<sound id="Without_me.mp3" name="Without me" downloadtype="progressive" subtype="tribeofnoise" duration="240018" enable="Y" is_premium="N" aid="11328" money="0" sharing="0"/>
@@ -18506,17 +18499,17 @@
 	<sound id="A_Superman.mp3" name="A superman" downloadtype="progressive" subtype="tribeofnoise" duration="213896" enable="Y" is_premium="N" aid="11865" money="0" sharing="0"/>
 	<sound id="awakening.mp3" name="Awakening" downloadtype="progressive" subtype="tribeofnoise" duration="248195" enable="Y" is_premium="N" aid="11866" money="0" sharing="0"/>
 	<sound id="Do_My_Thing.mp3" name="Do my thing" downloadtype="progressive" subtype="tribeofnoise" duration="218911" enable="Y" is_premium="N" aid="11867" money="0" sharing="0"/>
-	<sound id="Find_me_somebody_Radio_Edit.mp3" name="Find me somebody radio edit" downloadtype="progressive" subtype="tribeofnoise" duration="238138" enable="Y" is_premium="N" aid="11868" money="0" sharing="0"/>
+	<sound id="Find_me_somebody_Radio_Edit.mp3" name="Find me somebody (Radio edit)" downloadtype="progressive" subtype="tribeofnoise" duration="238138" enable="Y" is_premium="N" aid="11868" money="0" sharing="0"/>
 	<sound id="Give_it_Away.mp3" name="Give it away" downloadtype="progressive" subtype="tribeofnoise" duration="203134" enable="Y" is_premium="N" aid="11869" money="0" sharing="0"/>
 	<sound id="Le_fleur_du_mal.mp3" name="Le fleur du mal" downloadtype="progressive" subtype="tribeofnoise" duration="258252" enable="Y" is_premium="N" aid="11870" money="0" sharing="0"/>
 	<sound id="mother_earth.mp3" name="Mother earth" downloadtype="progressive" subtype="tribeofnoise" duration="88247" enable="Y" is_premium="N" aid="11871" money="0" sharing="0"/>
 	<sound id="No_More_War.mp3" name="No more war" downloadtype="progressive" subtype="tribeofnoise" duration="319378" enable="Y" is_premium="N" aid="11872" money="0" sharing="0"/>
 	<sound id="Prison.mp3" name="Prison" downloadtype="progressive" subtype="tribeofnoise" duration="468564" enable="Y" is_premium="N" aid="11873" money="0" sharing="0"/>
 	<sound id="Surfing_The_Wind.mp3" name="Surfing the wind" downloadtype="progressive" subtype="tribeofnoise" duration="199816" enable="Y" is_premium="N" aid="11874" money="0" sharing="0"/>
-	<sound id="Termina__Part_II_.mp3" name="Termina (part ii)" downloadtype="progressive" subtype="tribeofnoise" duration="274892" enable="Y" is_premium="N" aid="11875" money="0" sharing="0"/>
+	<sound id="Termina__Part_II_.mp3" name="Termina part II" downloadtype="progressive" subtype="tribeofnoise" duration="274892" enable="Y" is_premium="N" aid="11875" money="0" sharing="0"/>
 	<sound id="Un_Salto_nel_Blu.mp3" name="Un salto nel blu" downloadtype="progressive" subtype="tribeofnoise" duration="187486" enable="Y" is_premium="N" aid="11876" money="0" sharing="0"/>
 	<sound id="We_Are_All_the_Same.mp3" name="We are all the same" downloadtype="progressive" subtype="tribeofnoise" duration="293308" enable="Y" is_premium="N" aid="11877" money="0" sharing="0"/>
-	<sound id="adeste_fideles__modern_.mp3" name="Adeste fideles (modern)" downloadtype="progressive" subtype="bgmusic" duration="143156" enable="Y" is_premium="N" aid="14977" money="0" sharing="0">
+	<sound id="adeste_fideles__modern_.mp3" name="Adeste fideles (Modern)" downloadtype="progressive" subtype="bgmusic" duration="143156" enable="Y" is_premium="N" aid="14977" money="0" sharing="0">
 		<tag>Christmas</tag>
 		<tag>Gentle</tag>
 		<tag>Holidays</tag>
@@ -18572,13 +18565,13 @@
 		<tag>Holidays</tag>
 		<tag>Jazz</tag>
 	</sound>
-	<sound id="good_king_wenceslas__swing_.mp3" name="Good king wenceslas (swing)" downloadtype="progressive" subtype="bgmusic" duration="60165" enable="Y" is_premium="N" aid="14986" money="0" sharing="0">
+	<sound id="good_king_wenceslas__swing_.mp3" name="Good king Wenceslas (Swing)" downloadtype="progressive" subtype="bgmusic" duration="60165" enable="Y" is_premium="N" aid="14986" money="0" sharing="0">
 		<tag>Acoustic</tag>
 		<tag>Christmas</tag>
 		<tag>Holidays</tag>
 		<tag>Jazz</tag>
 	</sound>
-	<sound id="good_king_wenceslas.mp3" name="Good king wenceslas" downloadtype="progressive" subtype="bgmusic" duration="124348" enable="Y" is_premium="N" aid="14987" money="0" sharing="0">
+	<sound id="good_king_wenceslas.mp3" name="Good king Wenceslas" downloadtype="progressive" subtype="bgmusic" duration="124348" enable="Y" is_premium="N" aid="14987" money="0" sharing="0">
 		<tag>Acoustic</tag>
 		<tag>Christmas</tag>
 		<tag>Holidays</tag>
@@ -18597,7 +18590,7 @@
 		<tag>Holidays</tag>
 		<tag>Jazz</tag>
 	</sound>
-	<sound id="joy_to_the_world__groovy_.mp3" name="Joy to the world (groovy)" downloadtype="progressive" subtype="bgmusic" duration="85478" enable="Y" is_premium="N" aid="14990" money="0" sharing="0">
+	<sound id="joy_to_the_world__groovy_.mp3" name="Joy to the world (Groovy)" downloadtype="progressive" subtype="bgmusic" duration="85478" enable="Y" is_premium="N" aid="14990" money="0" sharing="0">
 		<tag>Christmas</tag>
 		<tag>Holidays</tag>
 		<tag>Modern</tag>
@@ -18609,7 +18602,7 @@
 		<tag>Holiday</tag>
 		<tag>Holidays</tag>
 	</sound>
-	<sound id="o_come_all_ye_faithful__orchestral_.mp3" name="O come all ye faithful (orchestral)" downloadtype="progressive" subtype="bgmusic" duration="57997" enable="Y" is_premium="N" aid="14992" money="0" sharing="0">
+	<sound id="o_come_all_ye_faithful__orchestral_.mp3" name="O come all ye faithful (Orchestral)" downloadtype="progressive" subtype="bgmusic" duration="57997" enable="Y" is_premium="N" aid="14992" money="0" sharing="0">
 		<tag>Christmas</tag>
 		<tag>Classical</tag>
 		<tag>Corporate</tag>
@@ -18638,12 +18631,12 @@
 		<tag>Relaxing</tag>
 		<tag>Smooth</tag>
 	</sound>
-	<sound id="the_twelve_days_of_christmas__jazz_.mp3" name="The 12 days of christmas (Jazz)" downloadtype="progressive" subtype="bgmusic" duration="61054" enable="Y" is_premium="N" aid="14996" money="0" sharing="0">
+	<sound id="the_twelve_days_of_christmas__jazz_.mp3" name="The 12 days of Christmas (Jazz)" downloadtype="progressive" subtype="bgmusic" duration="61054" enable="Y" is_premium="N" aid="14996" money="0" sharing="0">
 		<tag>Christmas</tag>
 		<tag>Elegant</tag>
 		<tag>Light</tag>
 	</sound>
-	<sound id="the_twelve_days_of_christmas__whimsical_.mp3" name="The 12 days of christmas (Whimsical)" downloadtype="progressive" subtype="bgmusic" duration="61707" enable="Y" is_premium="N" aid="14997" money="0" sharing="0">
+	<sound id="the_twelve_days_of_christmas__whimsical_.mp3" name="The 12 days of Christmas (Whimsical)" downloadtype="progressive" subtype="bgmusic" duration="61707" enable="Y" is_premium="N" aid="14997" money="0" sharing="0">
 		<tag>Christmas</tag>
 		<tag>Classic</tag>
 		<tag>Happy</tag>
@@ -18652,7 +18645,7 @@
 		<tag>Warm</tag>
 		<tag>Whimsical</tag>
 	</sound>
-	<sound id="we_wish_you_a_merry_christmas__reggae_.mp3" name="We wish you a merry christmas (Reggae).mp3" downloadtype="progressive" subtype="bgmusic" duration="60583" enable="Y" is_premium="N" aid="14999" money="0" sharing="0">
+	<sound id="we_wish_you_a_merry_christmas__reggae_.mp3" name="We wish you a merry Christmas (Reggae)" downloadtype="progressive" subtype="bgmusic" duration="60583" enable="Y" is_premium="N" aid="14999" money="0" sharing="0">
 		<tag>Christmas</tag>
 		<tag>Happy</tag>
 		<tag>Holidays</tag>
@@ -18695,13 +18688,6 @@
 		<tag>Romantic</tag>
 		<tag>Smooth jazz</tag>
 	</sound>
-	<sound id="Funky_Mama.mp3" name="Funky mama" downloadtype="progressive" subtype="bgmusic" duration="62830" enable="Y" is_premium="N" aid="15164" money="0" sharing="0">
-		<tag>Disco</tag>
-		<tag>Funky</tag>
-		<tag>Funny</tag>
-		<tag>Groovy</tag>
-		<tag>R and B</tag>
-	</sound>
 	<sound id="La_Fete_Foraine.mp3" name="La fete foraine" downloadtype="progressive" subtype="bgmusic" duration="90363" enable="Y" is_premium="N" aid="15168" money="0" sharing="0">
 		<tag>Happy</tag>
 		<tag>Joyful</tag>
@@ -18720,27 +18706,10 @@
 		<tag>Sensual</tag>
 		<tag>World</tag>
 	</sound>
-	<sound id="xxx_xmas.mp3" name="Welcome christmas" downloadtype="progressive" subtype="bgmusic" duration="45694" enable="Y" is_premium="N" aid="24292" money="0" sharing="0">
+	<sound id="xxx_xmas.mp3" name="Welcome Christmas" downloadtype="progressive" subtype="bgmusic" duration="45694" enable="Y" is_premium="N" aid="24292" money="0" sharing="0">
 		<tag>Christmas</tag>
 		<tag>Family</tag>
 		<tag>Holidays</tag>
-	</sound>
-	<sound id="Beautiful_Day.mp3" name="Loop - Beautiful day" downloadtype="progressive" subtype="bgmusic" duration="13955" enable="Y" is_premium="N" aid="24293" money="0" sharing="0">
-		<tag>Inspirational</tag>
-		<tag>Joyful</tag>
-		<tag>Loop</tag>
-		<tag>Peaceful</tag>
-		<tag>Piano</tag>
-		<tag>Romantic</tag>
-		<tag>Slow</tag>
-		<tag>Soft</tag>
-	</sound>
-	<sound id="Field_of_Dreams.mp3" name="Loop - Field of dreams" downloadtype="progressive" subtype="bgmusic" duration="9175" enable="Y" is_premium="N" aid="24294" money="0" sharing="0">
-		<tag>Corporate</tag>
-		<tag>Electronic</tag>
-		<tag>Inspirational</tag>
-		<tag>Joyful</tag>
-		<tag>Loop</tag>
 	</sound>
 	<sound id="Hi_Tech_World.mp3" name="Hi-tech world" downloadtype="progressive" subtype="bgmusic" duration="186859" enable="Y" is_premium="N" aid="24295" money="0" sharing="0">
 		<tag>Corporate</tag>
@@ -18748,13 +18717,6 @@
 		<tag>Fast</tag>
 		<tag>Inspirational</tag>
 		<tag>Joyful</tag>
-	</sound>
-	<sound id="Almost_Back_to_Life.mp3" name="Loop - Almost back to life" downloadtype="progressive" subtype="bgmusic" duration="17507" enable="Y" is_premium="N" aid="24296" money="0" sharing="0">
-		<tag>Corporate</tag>
-		<tag>Electronic</tag>
-		<tag>Loop</tag>
-		<tag>Piano</tag>
-		<tag>Slow</tag>
 	</sound>
 	<sound id="Care_Center.mp3" name="Care center" downloadtype="progressive" subtype="bgmusic" duration="124584" enable="Y" is_premium="N" aid="24297" money="0" sharing="0">
 		<tag>Emotional</tag>
@@ -18779,12 +18741,6 @@
 	<sound id="Introducing_the_Band.mp3" name="Introducing the band" downloadtype="progressive" subtype="bgmusic" duration="15392" enable="Y" is_premium="N" aid="24300" money="0" sharing="0">
 		<tag>Fast</tag>
 		<tag>Guitar</tag>
-		<tag>Loop</tag>
-		<tag>Rock</tag>
-	</sound>
-	<sound id="Silver_of_Light.mp3" name="Loop - Silver of light" downloadtype="progressive" subtype="bgmusic" duration="17194" enable="Y" is_premium="N" aid="24301" money="0" sharing="0">
-		<tag>Guitar</tag>
-		<tag>Joyful</tag>
 		<tag>Loop</tag>
 		<tag>Rock</tag>
 	</sound>
@@ -18820,12 +18776,6 @@
 		<tag>Piano</tag>
 		<tag>Slow</tag>
 		<tag>Soft</tag>
-	</sound>
-	<sound id="Happy_Face.mp3" name="Loop - Happy face" downloadtype="progressive" subtype="bgmusic" duration="8469" enable="Y" is_premium="N" aid="24307" money="0" sharing="0">
-		<tag>Loop</tag>
-		<tag>Peaceful</tag>
-		<tag>Soft</tag>
-		<tag>Xylophone</tag>
 	</sound>
 	<sound id="Focusing.mp3" name="Focusing" downloadtype="progressive" subtype="bgmusic" duration="150941" enable="Y" is_premium="N" aid="24308" money="0" sharing="0">
 		<tag>Electronic</tag>
@@ -18985,9 +18935,9 @@
 	<sound id="122_short_dance_of_the_sugar_plum_fairy_0061.mp3" name="Dance of the sugar plum fairy" downloadtype="progressive" subtype="bgmusic" duration="60473" enable="Y" is_premium="N" aid="28101" money="0" sharing="0"/>
 	<sound id="129_short_deck_the_hall_jazz_classic_0069.mp3" name="Deck the hall (Jazz classic)" downloadtype="progressive" subtype="bgmusic" duration="68728" enable="Y" is_premium="N" aid="28104" money="0" sharing="0"/>
 	<sound id="135_short_silent_night_2_0069.mp3" name="Silent night" downloadtype="progressive" subtype="bgmusic" duration="68441" enable="Y" is_premium="N" aid="28107" money="0" sharing="0"/>
-	<sound id="129_short_we_wish_you_a_merry_christmas_jazz_classic_0070.mp3" name="We wish you a merry christmas (Jazz classic)" downloadtype="progressive" subtype="bgmusic" duration="69224" enable="Y" is_premium="N" aid="28110" money="0" sharing="0"/>
+	<sound id="129_short_we_wish_you_a_merry_christmas_jazz_classic_0070.mp3" name="We wish you a merry Christmas (Jazz classic)" downloadtype="progressive" subtype="bgmusic" duration="69224" enable="Y" is_premium="N" aid="28110" money="0" sharing="0"/>
 	<sound id="85_short_bossa_story_0061.mp3" name="Bossa story" downloadtype="progressive" subtype="bgmusic" duration="60473" enable="Y" is_premium="N" aid="28113" money="0" sharing="0"/>
-	<sound id="12_short_funky_mama_0063.mp3" name="Funky mama HQ" downloadtype="progressive" subtype="bgmusic" duration="62851" enable="Y" is_premium="N" aid="28116" money="0" sharing="0"/>
+	<sound id="12_short_funky_mama_0063.mp3" name="Funky mama" downloadtype="progressive" subtype="bgmusic" duration="62851" enable="Y" is_premium="N" aid="28116" money="0" sharing="0"/>
 	<sound id="12_short_happy_go_lucky_0068.mp3" name="Happy go lucky" downloadtype="progressive" subtype="bgmusic" duration="67318" enable="Y" is_premium="N" aid="28119" money="0" sharing="0"/>
 	<sound id="12_short_havana_moon_0070.mp3" name="Havana moon" downloadtype="progressive" subtype="bgmusic" duration="69224" enable="Y" is_premium="N" aid="28122" money="0" sharing="0"/>
 	<sound id="116_short_imagine_anything_0061.mp3" name="Imagine anything" downloadtype="progressive" subtype="bgmusic" duration="60160" enable="Y" is_premium="N" aid="28125" money="0" sharing="0"/>
@@ -19052,7 +19002,7 @@
 	<sound id="Big_Steve_full.mp3" name="Big Steve" downloadtype="progressive" subtype="bgmusic" duration="186253" enable="Y" is_premium="N" aid="28462" money="0" sharing="0" team="1"/>
 	<sound id="calypso_dance_full.mp3" name="Calypso dance" downloadtype="progressive" subtype="bgmusic" duration="81633" enable="Y" is_premium="N" aid="28465" money="0" sharing="0" team="1"/>
 	<sound id="Conversation_full.mp3" name="Conversation" downloadtype="progressive" subtype="bgmusic" duration="298527" enable="Y" is_premium="N" aid="28472" money="0" sharing="0" team="1"/>
-	<sound id="Ellen_Ripley_full.mp3" name="Ellen ripley" downloadtype="progressive" subtype="bgmusic" duration="252735" enable="Y" is_premium="N" aid="28475" money="0" sharing="0" team="1"/>
+	<sound id="Ellen_Ripley_full.mp3" name="Ellen Ripley" downloadtype="progressive" subtype="bgmusic" duration="252735" enable="Y" is_premium="N" aid="28475" money="0" sharing="0" team="1"/>
 	<sound id="first_dance_full.mp3" name="First dance" downloadtype="progressive" subtype="bgmusic" duration="181342" enable="Y" is_premium="N" aid="28478" money="0" sharing="0" team="1"/>
 	<sound id="humbucker_full.mp3" name="Humbucker" downloadtype="progressive" subtype="bgmusic" duration="243905" enable="Y" is_premium="N" aid="28487" money="0" sharing="0" team="1"/>
 	<sound id="long_road_alt_full.mp3" name="Long road" downloadtype="progressive" subtype="bgmusic" duration="103184" enable="Y" is_premium="N" aid="28488" money="0" sharing="0" team="1"/>
@@ -19066,7 +19016,7 @@
 	<sound id="these_things_full.mp3" name="These things" downloadtype="progressive" subtype="bgmusic" duration="181238" enable="Y" is_premium="N" aid="28530" money="0" sharing="0" team="1"/>
 	<sound id="three_rings_full.mp3" name="Three rings" downloadtype="progressive" subtype="bgmusic" duration="177058" enable="Y" is_premium="N" aid="28533" money="0" sharing="0" team="1"/>
 	<sound id="time_to_go_full.mp3" name="Time to go" downloadtype="progressive" subtype="bgmusic" duration="116010" enable="Y" is_premium="N" aid="28534" money="0" sharing="0" team="1"/>
-	<sound id="tip_sean_full.mp3" name="Tip sean" downloadtype="progressive" subtype="bgmusic" duration="224601" enable="Y" is_premium="N" aid="28540" money="0" sharing="0" team="1"/>
+	<sound id="tip_sean_full.mp3" name="Tip Sean" downloadtype="progressive" subtype="bgmusic" duration="224601" enable="Y" is_premium="N" aid="28540" money="0" sharing="0" team="1"/>
 	<sound id="warm_sunshine_full.mp3" name="Warm sunshine" downloadtype="progressive" subtype="bgmusic" duration="110707" enable="Y" is_premium="N" aid="28541" money="0" sharing="0" team="1"/>
 	<sound id="wide_water_full.mp3" name="Wide water" downloadtype="progressive" subtype="bgmusic" duration="163788" enable="Y" is_premium="N" aid="28544" money="0" sharing="0" team="1"/>
 	<sound id="winding_on_full.mp3" name="Winding on" downloadtype="progressive" subtype="bgmusic" duration="154540" enable="Y" is_premium="N" aid="28547" money="0" sharing="0" team="1"/>
