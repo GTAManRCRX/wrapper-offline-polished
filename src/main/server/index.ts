@@ -15,7 +15,7 @@ export function startAPIServer() {
 	server.add(reqBody);
 	server.add(resLog);
 	server.add(routes);
-	server.listen(process.env.API_SERVER_PORT, () => {
+	server.listen(Number(process.env.API_SERVER_PORT), "localhost", () => {
 		console.log(`API server has started! Listening on port ${process.env.API_SERVER_PORT}`);
 	});
 	return server;
@@ -23,7 +23,7 @@ export function startAPIServer() {
 
 export function startStaticServer() {
 	const server = http.createServer(staticServer);
-	server.listen(process.env.STATIC_SERVER_PORT, () => {
+	server.listen(Number(process.env.STATIC_SERVER_PORT), "localhost", () => {
 		console.log(`Static server has started! Listening on port ${process.env.STATIC_SERVER_PORT}`);
 	});
 };
