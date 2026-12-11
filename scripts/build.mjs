@@ -92,13 +92,13 @@ if (process.argv.includes("--dev")) {
 		await ctx.rebuild();
 		await ctx.dispose();
 	}
-	console.log("Copying Flash Player version 34.0.0.118 to the build folder");
+	console.log("Copying Flash Player version 22.0.0.209 to the build folder");
 	const flashSource = join(import.meta.dirname, "../extensions");
 	const flashDest = join(import.meta.dirname, "../dist/extensions");
 
 	if (existsSync(flashSource)) {
 		cpSync(flashSource, flashDest, { recursive: true });
-		console.log("Flash Player version 34.0.0.118 has been successfully copied");
+		console.log("Flash Player version 22.0.0.209 has been successfully copied");
 	} else {
 		console.warn("Flash Player is not found at " + flashSource);
 	}
