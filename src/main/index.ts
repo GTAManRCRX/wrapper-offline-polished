@@ -39,7 +39,7 @@ if (settings.saveLogFiles) {
 }
 let pluginName:string;
 switch (process.platform) { case "win32": { pluginName = "extensions/pepflashplayer.dll"; break; } case "darwin": { pluginName = "extensions/PepperFlashPlayer.plugin"; break; } case "linux": { pluginName = "extensions/libpepflashplayer.so"; app.commandLine.appendSwitch("no-sandbox"); break; } default: { throw new Error("You are running Wrapper offline on an unsupported platform"); } }
-app.commandLine.appendSwitch("ppapi-flash-path", join(__dirname, pluginName)); app.commandLine.appendSwitch("ppapi-flash-version", "34.0.0.118"); app.commandLine.appendSwitch("disable-http-cache");
+app.commandLine.appendSwitch("ppapi-flash-path", join(__dirname, pluginName)); app.commandLine.appendSwitch("disable-http-cache");
 let mainWindow:BrowserWindow;
 let root:string;
 const createWindow = () => { let iconPath: string;
