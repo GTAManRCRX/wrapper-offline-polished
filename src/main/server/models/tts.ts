@@ -6,47 +6,12 @@ import { URLSearchParams } from "url";
 import { brotliDecompress } from "zlib";
 import crypto from "crypto";
 
-const VOICEFORGE_SERVER_URL = "https://voiceforge-tcvi.onrender.com";
-
-function voiceForgeGenerateSpeech(text, voice) {
-  return new Promise((resolve2, reject2) => {
-    const body = JSON.stringify({ text, voice });
-    const url = new URL(`${VOICEFORGE_SERVER_URL}/generate`);
-    const req = https.request({ hostname: url.hostname, path: url.pathname, method: "POST", headers: { "Content-Type": "application/json", "Content-Length": Buffer.byteLength(body) } }, (r) => {
-      const buffers = [];
-      r.on("data", (chunk) => buffers.push(chunk));
-      r.on("end", () => {
-        const responseBody = Buffer.concat(buffers);
-        if (r.statusCode < 200 || r.statusCode >= 300) {
-          let message = `VoiceForge server returned HTTP ${r.statusCode}.`;
-          try {
-            const json = JSON.parse(responseBody.toString());
-            if (json.error) message += ` ${json.error}`;
-            else if (json.message) message += ` ${json.message}`;
-          } catch (e) {}
-          return reject2(message);
-        }
-        const { PassThrough } = require("stream");
-        const stream = new PassThrough();
-        stream.end(responseBody);
-        resolve2(stream);
-      });
-      r.on("error", reject2);
-    });
-    req.on("error", reject2);
-    req.end(body);
-  });
-}
-export default function processVoice(
-	voiceName: string,
-	text: string
-): Promise<Buffer | Readable> {
+export default function processVoice( voiceName: string, text: string ): Promise<Buffer | Readable> {
 	return new Promise(async (resolve, reject) => {
 		const voice = voiceList.voices[voiceName];
 		if (!voice) {
 			return reject("Requested voice is not supported");
 		}
-		const cleanText = text.includes("#%") ? text.split("#%").pop() : text;
 		try {
 			switch (voice.source) {
 				case "acapela": {
@@ -233,7 +198,7 @@ export default function processVoice(
 				case "readloud": {
 					const body = new URLSearchParams({ but1: text, butS: 0, butP: 0, butPauses: 0, butt0: "Submit" }).toString();
 					const headers = { "User-Agent": "Mozilla/5.0", Referer: "https://readloud.net", Origin: "https://readloud.net" };
-					const req = https.request({ hostname: "readloud.net",  path: voice.arg,  method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded", ...headers } }, (r) => {
+					const req = https.request({ hostname: "readloud.net",  path: encodeURI(voice.arg),  method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded", ...headers } }, (r) => {
 						if (r.statusCode !== 200) return reject(`HTTP ${r.statusCode}`);
 						let html = "";
 						r.on("data", (b) => html += b);
@@ -329,11 +294,6 @@ export default function processVoice(
 						resolve(audioRes);
 					});
 					req.on("error", (e) => reject(`Network error: ${e.message}`));
-					break;
-				}
-				case "voiceforge": {
-						let a = await voiceForgeGenerateSpeech(text, voice.arg);
-						resolve(await fileUtil.convertToMp3(a, "wav"));
 					break;
 				}
 				case "watson": {
