@@ -26,7 +26,7 @@ If you have newer Linux distributions installed that dropped support for x86 lib
 - Ghost errors purged: Removed fake/misleading error messages that appeared during normal operation on the console
 ### Compatibility and performance
 - Native x86 support: First-ever stable build for Windows x86 and Linux x86 architectures
-- Flash 34 integration: Upgraded to Clean Flash 34.0.0.118 (from 32.0.0.371) for better stability and performance
+- Flash 17 integration: Downgraded to Flash 17.0.0.169 from 32.0.0.371 in order to achieve better performance
 - Dependency purge: Removed heavy and unnecessary tools to reduce package size and overhead
 - FFprobe upgrade: Updated from 1.4.1 to ffprobe-static 3.0.1
 ### UI polish:
