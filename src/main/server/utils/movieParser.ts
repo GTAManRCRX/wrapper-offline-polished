@@ -6,6 +6,7 @@ import Directories from "../../storage/directories";
 import fs from "fs";
 import path from "path";
 import { zipSync, unzipSync } from "fflate";
+import { Readable } from "stream";
 
 const source = path.join(Directories.static, process.env.CLIENT_URL);
 const store = path.join(Directories.static, process.env.STORE_URL);
@@ -140,6 +141,8 @@ export default {
 		const themes: Record<string, boolean> = { common: true };
 		let ugc = `${header}<theme id="ugc" name="ugc">`;
 		let xmlStr = xmlBuffer.toString();
+		const customFontsMap = new Map<string, any>();
+		const apiServer = `${process.env.API_SERVER_HOST}:${process.env.API_SERVER_PORT}`;
 		async function basicParse(file: string, type: string, subtype?: string): Promise<boolean> {
 			const pieces = file.split(".");
 			const themeId = pieces[0];
@@ -274,7 +277,17 @@ export default {
 						const bubble = child(elem2, "bubble");
 						const text = child(bubble, "text");
 						const font = attr(text, "font");
-						if (font && font !== "Arial") {
+						if (font && font.startsWith("ugc.")) {
+							const numId = font.slice(4);
+							if (!customFontsMap.has(numId)) {
+								const assetMeta = database.get("assets", `${numId}.swf`) || database.get("assets", numId);
+								if (assetMeta?.data) {
+									const hasPreview = fs.existsSync(path.join(AssetModel.folder, `${numId}.png`));
+									const previewUrl = hasPreview ? `${apiServer}/assets/${numId}.png` : "";
+									customFontsMap.set(numId, { id: numId, enc_asset_id: numId, title: assetMeta.data.title || `CustomFont${numId}`, tags: assetMeta.data.tags || "", published: true, fontPath: `${apiServer}/assets/${numId}.swf`, fontCffPath: `${apiServer}/assets/${numId}.swf`, trayImage: previewUrl, listImage: previewUrl });
+								}
+							}
+						} else if (font && font !== "Arial") {
 							const filename = `${fontId2File(font)}.swf`;
 							const filepath = path.join(source, "go", "font", filename);
 							if (fs.existsSync(filepath)) {
@@ -309,6 +322,20 @@ export default {
 		}
 		files["themelist.xml"] = toU8( Buffer.from( `${header}<themes>${themeIds.map((t) => `<theme>${t}</theme>`).join("")}</themes>` ) );
 		files["ugc.xml"] = toU8(Buffer.from(ugc + "</theme>"));
+		for (const [numId] of customFontsMap) {
+			const swfFilename = `${numId}.swf`;
+			const swfPath = path.join(AssetModel.folder, swfFilename);
+			if (fs.existsSync(swfPath)) {
+				files[`ugc.font.${swfFilename}`] = toU8(fs.readFileSync(swfPath));
+			}
+			const pngPath = path.join(AssetModel.folder, `${numId}.png`);
+			if (fs.existsSync(pngPath)) {
+				files[`ugc.font.${numId}.png`] = toU8(fs.readFileSync(pngPath));
+			}
+		}
+		if (customFontsMap.size > 0) {
+			files["custom_font.json"] = toU8(Buffer.from(JSON.stringify([...customFontsMap.values()])));
+		}
 		if (thumbBuffer) { files["thumbnail.png"] = toU8(thumbBuffer); }
 		const customSerialize = (node: XmlNode): string => {
 			if (node.type === "cdata") return `<![CDATA[${node.text || ""}]]>`;
@@ -385,6 +412,32 @@ export default {
 				const buffer = zipFiles[`ugc.sound.${id}`];
 				if (buffer) { AssetModel.save(Buffer.from(buffer), id, { duration: +attr(elem, "duration")!, type: "sound", subtype, title: attr(elem, "name"), id, });
 				}
+			}
+		}
+		const customFontU8 = zipFiles["custom_font.json"];
+		if (customFontU8) {
+			try {
+				const customFonts = JSON.parse(Buffer.from(customFontU8).toString());
+				if (Array.isArray(customFonts)) {
+					for (const f of customFonts) {
+						const numId = String(f.id || f.enc_asset_id || "").replace(/\.swf$/g, "");
+						if (!numId) continue;
+						const swfFilename = `${numId}.swf`;
+						const swfBuf = zipFiles[`ugc.font.${swfFilename}`] || zipFiles[swfFilename];
+						if (swfBuf && !AssetModel.exists(swfFilename)) {
+							await AssetModel.save(Readable.from(Buffer.from(swfBuf)), swfFilename, { type: "font", subtype: "0", title: f.title || `CustomFont${numId}`, tags: f.tags || "", numericId: numId, id: swfFilename } as Asset);
+						}
+						const pngBuf = zipFiles[`ugc.font.${numId}.png`] || zipFiles[`${numId}.png`];
+						if (pngBuf) {
+							const previewOut = path.join(AssetModel.folder, `${numId}.png`);
+							if (!fs.existsSync(previewOut)) {
+								fs.writeFileSync(previewOut, Buffer.from(pngBuf));
+							}
+						}
+					}
+				}
+			} catch (err) {
+				console.error("Failed to unpack custom fonts", err);
 			}
 		}
 		const movieXml = zipFiles["movie.xml"] ? Buffer.from(zipFiles["movie.xml"]) : Buffer.alloc(0);

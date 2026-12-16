@@ -5,60 +5,38 @@ import Database, { generateId } from "../../storage/database";
 import type { Starter } from "./movie";
 import path from "path";
 
-type Sound = {
-	type: "sound",
-	subtype: "bgmusic" | "soundeffect" | "voiceover" | "tts",
-	tags?: string,
-	title: string,
-	duration: number,
-	id: string,
-};
-type Background = {
-	type: "bg",
-	subtype: "0",
-	tags?: string,
-	title: string,
-	id: string,
-};
-type Prop = {
-	type: "prop",
-	subtype: "0",
-	ptype: "placeable" | "headable" | "holdable" | "wearable",
-	tags?: string,
-	title: string,
-	id: string,
-};
-type Video = {
-	type: "prop",
-	subtype: "video",
-	tags?: string,
-	title: string,
-	duration: number,
-	width: number,
-	height: number,
-	id: string,
-};
-export type Asset = Sound | Background | Prop | Video | Char;
+type Sound = { type: "sound", subtype: "bgmusic" | "soundeffect" | "voiceover" | "tts", tags?: string, title: string, duration: number, id: string, };
+type Background = { type: "bg", subtype: "0", tags?: string, title: string, id: string, };
+type Prop = { type: "prop", subtype: "0", ptype: "placeable" | "headable" | "holdable" | "wearable", tags?: string, title: string, id: string, };
+type Video = { type: "prop", subtype: "video", tags?: string, title: string, duration: number, width: number, height: number, id: string, };
+type Font = { type: "font", subtype: "0", numericId: string, tags?: string, title: string, id: string, };
+export type Asset = Sound | Background | Prop | Video | Char | Font;
 
 const header = process.env.XML_HEADER;
 
 export default class AssetModel {
 	static folder = directories.asset;
-	static delete(id:string) {
+	static delete(id: string) {
 		const asset = Database.get("assets", id);
 		if (!asset) {
 			throw "404";
 		}
-		Database.delete("assets", id);
 		const { type, subtype } = asset.data;
+		Database.delete("assets", id);
 		if (type == "char") id += ".xml";
-		fs.unlinkSync(path.join(this.folder, id));
-		if (
-			type == "char" ||
-			subtype == "video"
-		) {
+		const mainPath = path.join(this.folder, id);
+		if (fs.existsSync(mainPath)) fs.unlinkSync(mainPath);
+		if ( type == "char" || subtype == "video" ) {
 			const thumbId = id.slice(0, -3) + "png";
-			fs.unlinkSync(path.join(this.folder, thumbId));
+			const thumbPath = path.join(this.folder, thumbId);
+			if (fs.existsSync(thumbPath)) fs.unlinkSync(thumbPath);
+		} else if (type == "sound") {
+			const wfPath = path.join(directories.cache, `${id}.wf`);
+			if (fs.existsSync(wfPath)) fs.unlinkSync(wfPath);
+		} else if (type == "font") {
+			const numId = (asset.data as any).numericId || id.replace(/\.swf$/g, "");
+			const previewPath = path.join(this.folder, `${numId}.png`);
+			if (fs.existsSync(previewPath)) fs.unlinkSync(previewPath);
 		}
 	};
 	static load(id:string, returnBuffer:false): fs.ReadStream
@@ -93,11 +71,7 @@ export default class AssetModel {
 		}
 		const files = Database.select("assets", filters);
 		if (returnXml) {
-			return `${
-				header
-			}<ugc more="0">${
-				files.map(this.meta2Xml).join("")
-			}</ugc>`;
+			return `${ header }<ugc more="0">${ files.map(this.meta2Xml).join("") }</ugc>`;
 		}
 		return files;
 	};
@@ -152,8 +126,14 @@ export default class AssetModel {
 				xml = `<sound subtype="${v.subtype}" id="${v.id}" enc_asset_id="${v.id}" name="${v.title}" enable="Y" duration="${v.duration}" downloadtype="progressive"/>`;
 				break;
 			}
+			case "font": {
+				const numId = (v as any).numericId || v.id.replace(/\.swf$/g, "");
+				const previewUrl = fs.existsSync(path.join(this.folder, `${numId}.png`)) ? `${apiServer}/assets/${numId}.png` : "";
+				xml = `<font id="${numId}" enc_asset_id="${numId}" title="${v.title}" published="1" fontPath="${apiServer}/assets/${numId}.swf" fontCffPath="${apiServer}/assets/${numId}.swf" trayImage="${previewUrl}" listImage="${previewUrl}"><tags>${v.tags || ""}</tags></font>`;
+				break;
+			}
 			default: {
-				throw new Error("Asset type is invalid.");
+				throw new Error("Asset type is invalid");
 			}
 		}
 		return xml;
@@ -171,13 +151,13 @@ export default class AssetModel {
 			}
 			Database.insert("assets", info as Asset)
 			let writeStream = fs.createWriteStream(path.join(this.folder, info.id));
-			if (Buffer.isBuffer(data)) { // 
+			if (Buffer.isBuffer(data)) {
 				writeStream.write(data, (e) => {
 					if (e && e != null) return rej(e);
 					res(info.id);
 				});
 			} else {
-				if (typeof data == "string") { // file path
+				if (typeof data == "string") {
 					data = fs.createReadStream(data);
 					data.pause();
 				}

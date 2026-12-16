@@ -150,6 +150,8 @@ function lvmTypesFromflatType(type: string): [string, string] {
 			return ["sound", type];
 		case "video":
 			return ["prop", type];
+		case "font":
+			return ["font", "ugc"];
 		default:
 			return [type, "0"];
 	}
@@ -162,6 +164,8 @@ function basicTypeFromExt(ext: string) {
 			return "image";
 		case "avi": case "mkv": case "mov": case "mp4": case "webm": case "wmv":
 			return "video";
+		case "ttf": case "otf":
+			return "font";
 	}
 }
 function displayError(msg: string) { status.value = "error"; thumbUrl.value = "/img/importer/error.svg"; errorText.value = msg; emit("uploadFail", msg); }
@@ -256,6 +260,16 @@ function uploadComplete(responseJson: any): void {
 			lvmObject.height = responseJson.height;
 			break;
 		}
+		case "font": {
+			thumbUrl.value = responseJson.trayImage;
+			lvmObject.id = assetId;
+			lvmObject.published = "1";
+			lvmObject.fontPath = responseJson.fontPath;
+			lvmObject.fontCffPath = responseJson.fontCffPath;
+			lvmObject.trayImage = responseJson.trayImage;
+			lvmObject.listImage = responseJson.listImage;
+			break;
+		}
 	}
 	emit("uploadSuccess", importType, assetId, lvmObject);
 }
@@ -263,8 +277,8 @@ function addToScene() {
 	const importType = assetType[1] == "video" ? "video" : assetType[0];
 	emit("addToScene", importType, assetId);
 }
-baseType.value = basicTypeFromExt(props.file.ext);
-thumbUrl.value = `/img/importer/${baseType.value}.svg`;
+baseType.value = basicTypeFromExt(props.file.ext) || "";
+thumbUrl.value = baseType.value === "font" ? "/img/importer/font.png" : `/img/importer/${baseType.value}.svg`;
 </script>
 <template>
 	<div>
@@ -291,6 +305,10 @@ thumbUrl.value = `/img/importer/${baseType.value}.svg`;
 				<div v-if="status == 'await_type' && baseType == 'video'" class="asset_btns">
 					<button @click="typeSelected('video')">Import</button>
 					<button @click="videoAsSound">Import as sound</button>
+					<button @click="$emit('cancelClicked')" class="cancel">Cancel</button>
+				</div>
+				<div v-if="status == 'await_type' && baseType == 'font'" class="asset_btns">
+					<button @click="typeSelected('font')">{{ flatTypeName("font") || "Font" }}</button>
 					<button @click="$emit('cancelClicked')" class="cancel">Cancel</button>
 				</div>
 				<div v-if="status == 'await_ptype'" class="asset_btns">

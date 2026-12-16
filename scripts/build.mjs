@@ -10,16 +10,11 @@ const DEV_PORT = viteConfig.server.port || 5173;
 
 const BASE_OPTIONS = {
 	bundle: true,
-	external: [
-		"electron",
-		"@ffmpeg-installer/ffmpeg",
-		"ffprobe-static",
-	],
+	external: [ "electron", "@ffmpeg-installer/ffmpeg", "ffprobe-static", ],
 	platform: "node",
 	target: "node14",
 	minify: true,
 };
-
 const readEnv = () => {
 	const env = JSON.parse(readFileSync(join(import.meta.dirname, "../config.json")));
 	let envObj = {}
@@ -28,7 +23,6 @@ const readEnv = () => {
 	}
 	return envObj;
 };
-
 let options = {
 	main: {
 		...BASE_OPTIONS,
@@ -37,7 +31,6 @@ let options = {
 		outfile: "dist/main.js",
 	},
 };
-
 const restartMainPlugin = (cb) => {
 	return {
 		name: "restart-main",
@@ -49,9 +42,7 @@ const restartMainPlugin = (cb) => {
 		},
 	};
 };
-
 let mainProcess;
-
 function restartMain() {
 	if (mainProcess) {
 		mainProcess.kill();
@@ -71,13 +62,11 @@ function restartMain() {
 		}
 	);
 }
-
 async function initContexts() {
 	return {
 		main: await context(options.main)
 	};
 }
-
 if (process.argv.includes("--dev")) {
 	options.main.plugins = [
 		restartMainPlugin(() => restartMain())
@@ -105,7 +94,18 @@ if (process.argv.includes("--dev")) {
 	console.log("Copying resources to the build folder");
 	const staticSource = join(import.meta.dirname, "../resources/static");
 	const staticDest = join(import.meta.dirname, "../dist/static");
-
+	console.log("Copying Flex SDK and JRE to the build folder");
+	const extraDirs = [ { name: "Flex SDK", src: "../resources/flex", dest: "../dist/flex" }, { name: "Bundled JRE", src: "../resources/jre", dest: "../dist/jre" } ];
+	for (const dir of extraDirs) {
+		const srcPath = join(import.meta.dirname, dir.src);
+		const destPath = join(import.meta.dirname, dir.dest);
+		if (existsSync(srcPath)) {
+			cpSync(srcPath, destPath, { recursive: true });
+			console.log(`${dir.name} has been successfully copied`);
+		} else {
+			console.warn(`${dir.name} is not found at ${srcPath}`);
+		}
+	}
 	if (existsSync(staticSource)) {
 		cpSync(staticSource, staticDest, { recursive: true });
 		console.log("Resources have been successfully copied");
@@ -113,15 +113,10 @@ if (process.argv.includes("--dev")) {
 		console.warn("Resources are not found at " + staticSource);
 	}
 	console.log("Copying favicons to the build folder");
-	const favTypes = [
-		{ name: "favicon.ico", src: "../resources/favicon.ico", dest: "../dist/favicon.ico" },
-		{ name: "favicon.icns", src: "../resources/favicon.icns", dest: "../dist/favicon.icns" },
-		{ name: "favicon.png", src: "../resources/favicon.png", dest: "../dist/favicon.png" }
-	];
+	const favTypes = [ { name: "favicon.ico", src: "../resources/favicon.ico", dest: "../dist/favicon.ico" }, { name: "favicon.icns", src: "../resources/favicon.icns", dest: "../dist/favicon.icns" }, { name: "favicon.png", src: "../resources/favicon.png", dest: "../dist/favicon.png" } ];
 	for (const fav of favTypes) {
 		const srcPath = join(import.meta.dirname, fav.src);
 		const destPath = join(import.meta.dirname, fav.dest);
-
 		if (existsSync(srcPath)) {
 			cpSync(srcPath, destPath); 
 			console.log(`${fav.name} has been successfully copied`);
@@ -134,10 +129,7 @@ if (process.argv.includes("--dev")) {
 		description: pkg.description,
 		version: pkg.version,
 		dependencies: Object.fromEntries(Object.entries(pkg.dependencies).filter((a) => {
-			return [
-				"@ffmpeg-installer/ffmpeg",
-				"ffprobe-static",
-			].indexOf(a[0]) != -1;
+			return [ "@ffmpeg-installer/ffmpeg", "ffprobe-static", ].indexOf(a[0]) != -1;
 		})),
 		scripts: {
 			postinstall: pkg.scripts.postinstall
@@ -145,12 +137,5 @@ if (process.argv.includes("--dev")) {
 		main: "main.js"
 	};
 	writeFileSync("dist/package.json", JSON.stringify(pkgJson));
-	spawn(
-		"npm i --omit=dev --no-bin-links --audit=false --fund=false --loglevel=error --no-package-lock",
-		{
-			shell: true,
-			cwd: join(import.meta.dirname, "../dist"),
-			stdio: "inherit"
-		}
-	);
+	spawn( "npm i --omit=dev --no-bin-links --audit=false --fund=false --loglevel=error --no-package-lock", { shell: true, cwd: join(import.meta.dirname, "../dist"), stdio: "inherit" } );
 }

@@ -91,28 +91,7 @@ import type { AssetStatus } from "./ImporterFile.vue";
 import Button from "../../controls/Button.vue";
 import ImporterFile from "./ImporterFile.vue";
 import { ref, toValue, useTemplateRef } from "vue";
-const supportedTypes = [
-	"flac",
-	"ogg",
-	"m4a",
-	"mp3",
-	"wav",
-	"wma",
-	"gif",
-	"jpeg",
-	"jpg",
-	"png",
-	"swf",
-	"tiff",
-	"tif",
-	"webp",
-	"avi",
-	"mkv",
-	"mov",
-	"mp4",
-	"webm",
-	"wmv",
-];
+const supportedTypes = [ "flac", "ogg", "m4a","mp3", "wav", "wma", "gif", "jpeg", "jpg", "png", "swf", "tiff", "tif", "webp", "avi", "mkv", "mov","mp4", "webm", "wmv", "otf", "ttf", ];
 function formatSize(bytes: number) {
     if (bytes === 0) return "0 B";
     const k = 1024;
@@ -120,18 +99,8 @@ function formatSize(bytes: number) {
     const i = Math.floor(Math.log(bytes) / Math.log(k));
     return parseFloat((bytes / Math.pow(k, i)).toFixed(2)) + " " + sizes[i];
 }
-export type PendingFile = {
-	name: string,
-	ext: (typeof supportedTypes)[number],
-	file: File,
-	size: string,
-};
-const emit = defineEmits<{
-	addToScene: [string, string],
-	exitClicked: [],
-	statusUpdated: [AssetStatus],
-	uploadSuccess: [string, string, Record<string, string>],
-}>();
+export type PendingFile = { name: string, ext: (typeof supportedTypes)[number], file: File, size: string, };
+const emit = defineEmits<{ addToScene: [string, string], exitClicked: [], statusUpdated: [AssetStatus], uploadSuccess: [string, string, Record<string, string>], }>();
 const fileInput = useTemplateRef("importer-files");
 const maxsize = 0;
 const pendingFiles = ref<PendingFile[]>([]);
@@ -155,24 +124,18 @@ function filePasted(e:ClipboardEvent) {
 	}
 }
 function displayError(msg:string) {
-
 }
 function addFile(file:File) {
 	if (maxsize > 0 && file.size > maxsize) {
-		displayError("The file you selected is too large.");
+		displayError("The file you selected is too large");
 		return;
 	}
 	const ext = file.name.substring(file.name.lastIndexOf(".") + 1).toLowerCase();
 	if (!supportedTypes.includes(ext)) {
-		displayError("The file type you selected is not supported.");
+		displayError("The file type you selected is not supported");
 		return;
 	}
-	pendingFiles.value.unshift({
-		name: file.name,
-		ext,
-		file,
-		size: formatSize(file.size),
-	});
+	pendingFiles.value.unshift({ name: file.name, ext, file, size: formatSize(file.size), });
 }
 function cancelClicked(file:PendingFile) {
 	const index = toValue(pendingFiles).indexOf(file);
@@ -184,11 +147,7 @@ function onStatusUpdated(status:AssetStatus) {
 function onAddToScene(assetType:string, assetId:string) {
 	emit("addToScene", assetType, assetId);
 }
-function onUploadSuccess(
-	assetType: string,
-	assetId: string,
-	lvmObject: Record<string, string>
-) {
+function onUploadSuccess( assetType: string, assetId: string, lvmObject: Record<string, string> ) {
 	emit("uploadSuccess", assetType, assetId, lvmObject);
 }
 </script>
@@ -266,6 +225,15 @@ function onUploadSuccess(
 							<li>MP4</li>
 							<li>WEBM</li>
 							<li>WMV</li>
+						</ul>
+					</details>
+				</li>
+				<li>
+					<details>
+						<summary>Fonts</summary>
+						<ul>
+							<li>OTF</li>
+							<li>TTF</li>
 						</ul>
 					</details>
 				</li>
