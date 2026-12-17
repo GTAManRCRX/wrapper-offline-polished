@@ -38,9 +38,13 @@ If you have newer Linux distributions installed that dropped support for x86 lib
 - Better TTS: Enhanced error handling for text-to-speech; removed non-functional voice engines
 - Sentence casing: Replaced "Title Case" with the natural "Sentence case" across the UI and LVM
 - Readable dates: New format: Day [st/nd/rd/th] of Month YYYY - HH:MM:SS
-- Locked video player aspect ratio: Disabled window resizing for the player to prevent Flash distortion and maintain pixel-perfect rendering, because the video player resizing doesn't resize the Flash content inside to the maximum viewport
+- Locked video player aspect ratio: Disabled window resizing for the player to prevent aspect ratio issues and maintain perfect rendering, because the video player resizing doesn't resize the Flash content inside to the maximum viewport
 ### Why choose the THIS version?
 This version is built for longevity and stability. It runs on Windows 7 natively, consumes fewer resources, and fixes the most annoying bugs that occured in the previous Wrapper offline versions
+
+Contains new features like importing custom fonts, stock theme backdrop search, fixes character search in admin mode, Windows Defender doesn't pop the annoying window up upon launching due to binding the server to localhost so it doesn't listen on all network interfaces
+
+Effect preview on stage functionality is restored, memory leak issues have been patched, horizontal timeline scrollbar behaves logically, there are no issues in the backend nor the frontend
 
 ### Downloads / Installation
 To install Wrapper offline, you need to download it through the [releases page](https://github.com/GTAManRCRX/wrapper-offline-polished/releases/tag/2.1.1)
@@ -57,6 +61,11 @@ Then create a build
 ```
 npm run build
 ```
+Extract the Flex SDK and the appropriate JRE binaries for your system architecture (for example jre-windows-x64.zip if you are on 64-bit Windows)
+```
+unzip resources/flex.zip -d resources/
+unzip resources/jre-<os>-<arch>.zip -d resources/jre/<os>/
+```
 And now you can run the development server with
 ```
 npm run dev
@@ -68,7 +77,10 @@ npm run package
 ```
 ### License
 Most of this project is free/libre software under the MIT license. You have the freedom to run, change, and share this as much as you want
+
 FFmpeg is under the GNU GPLv2 license, which grants similar rights, but has some differences from MIT. Flash player (`resources/extensions`) and GoAnimate's original assets (`resources/static`) are proprietary and do not grant you these rights, but if they did, this project wouldn't need to exist
+
+This project uses Flex SDK 4.6, distributed under the Mozilla Public License (MPL) 1.1, and JRE 8u514b01 (Eclipse Temurin, with x86 builds by Azul Zulu), distributed under GPLv2+CE
 
 ### Credits
 | Contributor | Contribution |
