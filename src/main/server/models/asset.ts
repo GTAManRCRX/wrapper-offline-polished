@@ -37,6 +37,8 @@ export default class AssetModel {
 			const numId = (asset.data as any).numericId || id.replace(/\.swf$/g, "");
 			const previewPath = path.join(this.folder, `${numId}.png`);
 			if (fs.existsSync(previewPath)) fs.unlinkSync(previewPath);
+			const listPath = path.join(this.folder, `${numId}_list.png`);
+			if (fs.existsSync(listPath)) fs.unlinkSync(listPath);
 		}
 	};
 	static load(id:string, returnBuffer:false): fs.ReadStream
@@ -128,8 +130,9 @@ export default class AssetModel {
 			}
 			case "font": {
 				const numId = (v as any).numericId || v.id.replace(/\.swf$/g, "");
-				const previewUrl = fs.existsSync(path.join(this.folder, `${numId}.png`)) ? `${apiServer}/assets/${numId}.png` : "";
-				xml = `<font id="${numId}" enc_asset_id="${numId}" title="${v.title}" published="1" fontPath="${apiServer}/assets/${numId}.swf" fontCffPath="${apiServer}/assets/${numId}.swf" trayImage="${previewUrl}" listImage="${previewUrl}"><tags>${v.tags || ""}</tags></font>`;
+				const trayUrl = fs.existsSync(path.join(this.folder, `${numId}.png`)) ? `${apiServer}/assets/${numId}.png` : "";
+				const listUrl = fs.existsSync(path.join(this.folder, `${numId}_list.png`)) ? `${apiServer}/assets/${numId}_list.png` : trayUrl;
+				xml = `<font id="${numId}" enc_asset_id="${numId}" title="${v.title}" published="1" fontPath="${apiServer}/assets/${numId}.swf" fontCffPath="${apiServer}/assets/${numId}.swf" trayImage="${trayUrl}" listImage="${listUrl}"><tags>${v.tags || ""}</tags></font>`;
 				break;
 			}
 			default: {

@@ -20,6 +20,10 @@ app.setPath("userData", customTempPath);
 	} catch (e: any) {
 		console.log(`\n${appName} default temp folder could not be removed`)
 	}
+	try {
+		const tmpFontsPath = join(Directories.asset, "tmp_fonts");
+		if (existsSync(tmpFontsPath)) { rmdirSync(tmpFontsPath, { recursive: true }); }
+	} catch (e) {}
 })();
 const IS_DEV = app.commandLine.getSwitchValue("dev").length > 0;
 startAll();

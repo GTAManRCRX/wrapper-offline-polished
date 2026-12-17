@@ -58,10 +58,21 @@ group.route("POST", "/api_v2/asset/delete/", async (req, res) => {
 	const ids = idField.split(",");
 	for (const id of ids) {
 		try {
-			const asset = AssetModel.getInfo(id);
+			let targetId = id;
+			let asset;
+			try {
+				asset = AssetModel.getInfo(targetId);
+			} catch (err) {
+				if (err == "404" && /^[0-9]+$/.test(targetId)) {
+					targetId = `${targetId}.swf`;
+					asset = AssetModel.getInfo(targetId);
+				} else {
+					throw err;
+				}
+			}
 			if (!asset) throw "404";
-			if (asset.type == "movie") { await MovieModel.delete(id); } else { await AssetModel.delete(id); }
-			console.log("Deleted asset " + id);
+			if (asset.type == "movie") { await MovieModel.delete(targetId); } else { await AssetModel.delete(targetId); }
+			console.log("Deleted asset " + targetId);
 		} catch (err) {
 			if (err == "404") { console.log(`Failed to delete asset ${id}`); }
 			else { console.error(`Failed to delete asset ${id} ${err}`); return res.status(500).json({ status: "error", msg: "Internal server error" }); }
@@ -149,8 +160,9 @@ group.route("POST", "/goapi/getUserFontList/", (req, res) => {
 	const apiServer = `${process.env.API_SERVER_HOST}:${process.env.API_SERVER_PORT}`;
 	const fonts = (AssetModel.list({ type: "font" }, false) || []).map((f: any) => {
 		const numId = f.numericId || f.id.replace(/\.swf$/g, "");
-		const previewUrl = fs.existsSync(path.join(AssetModel.folder, `${numId}.png`)) ? `${apiServer}/assets/${numId}.png` : "";
-		return { id: numId, enc_asset_id: numId, title: f.title, tags: f.tags || "", published: true, fontPath: `${apiServer}/assets/${numId}.swf`, fontCffPath: `${apiServer}/assets/${numId}.swf`, trayImage: previewUrl, listImage: previewUrl };
+		const trayUrl = fs.existsSync(path.join(AssetModel.folder, `${numId}.png`)) ? `${apiServer}/assets/${numId}.png` : "";
+		const listUrl = fs.existsSync(path.join(AssetModel.folder, `${numId}_list.png`)) ? `${apiServer}/assets/${numId}_list.png` : trayUrl;
+		return { id: numId, enc_asset_id: numId, title: f.title, tags: f.tags || "", published: true, fontPath: `${apiServer}/assets/${numId}.swf`, fontCffPath: `${apiServer}/assets/${numId}.swf`, trayImage: trayUrl, listImage: listUrl };
 	});
 	res.json({ status: "ok", result: fonts });
 });
@@ -307,101 +319,119 @@ group.route("POST", "/api/asset/upload", async (req, res) => {
 				const className = `FontFileCustom${fontId}`;
 				const fontName = assetTitle || `CustomFont${fontId}`;
 				const ugcFontName = `ugc.${fontId}`;
-				const tempDir = path.join(Directories.asset, "tmp_fonts", fontId);
-				fs.mkdirSync(tempDir, { recursive: true });
-				const cleanupTemp = () => {
+				const tmpFontsRoot = path.join(Directories.asset, "tmp_fonts");
+				const tempDir = path.join(tmpFontsRoot, fontId);
+				let swfStream: fs.ReadStream | null = null;
+				try {
+					fs.mkdirSync(tempDir, { recursive: true });
+					const fontFilePath = path.join(tempDir, `font.${ext}`);
+					const asFilePath = path.join(tempDir, `${className}.as`);
+					const swfFilename = `${fontId}.swf`;
+					const swfOutputPath = path.join(tempDir, swfFilename);
+					fs.copyFileSync(filepath, fontFilePath);
+					const asSource = `package
+					{
+						import flash.display.Sprite;
+						import flash.text.Font;
+
+						[SWF(width="500", height="375", backgroundColor="#ffffff", frameRate="24")]
+						public class ${className} extends Sprite
+						{
+							[Embed(source="font.${ext}",
+								   fontName="${ugcFontName}",
+								   mimeType="application/x-font",
+								   embedAsCFF="false")]
+							public static const EmbeddedFont:Class;
+
+							public function ${className}()
+							{
+								super();
+								Font.registerFont(EmbeddedFont);
+							}
+
+							public static function getFont():Class
+							{
+								return EmbeddedFont;
+							}
+						}
+					}`;
+					fs.writeFileSync(asFilePath, asSource, "utf8");
+					await smoothTo(progressId, 30, 250);
+					const javaPath = getBundledJavaPath();
+					const flexParent = typeof app !== "undefined" && app.isPackaged ? (fs.existsSync(path.join(__dirname, "flex")) ? __dirname : process.resourcesPath) : path.join(__dirname, "../resources");
+					const flexDir = path.join(flexParent, "flex");
+					const mxmlcJar = path.join(flexDir, "lib", "mxmlc.jar");
+					let compileProgress = 30;
+					const compileTicker = setInterval(() => { if (compileProgress < 72) { compileProgress += compileProgress < 55 ? 3 : 1; uploadProgressMap.set(progressId, compileProgress); } }, 250);
+					try {
+						await new Promise<void>((resolve, reject) => {
+							const args = [ `-Dapplication.home=${flexDir}`, "-jar", mxmlcJar, `+flexlib=${path.join(flexDir, "frameworks")}`, "-static-link-runtime-shared-libraries=true", "-output", swfOutputPath, asFilePath ];
+							const child = spawn(javaPath, args, { cwd: tempDir });
+							const onResClose = () => { if (!res.writableFinished && !child.killed) child.kill("SIGKILL"); };
+							const onProcExit = () => { if (!child.killed) child.kill("SIGKILL"); };
+							res.once("close", onResClose);
+							process.once("exit", onProcExit);
+							let stderr = "";
+							child.stderr.on("data", d => stderr += d.toString());
+							child.on("close", code => {
+								res.removeListener("close", onResClose);
+								process.removeListener("exit", onProcExit);
+								if (code === 0) resolve();
+								else reject(new Error(`mxmlc failed (${code}): ${stderr}`));
+							});
+							child.on("error", err => {
+								res.removeListener("close", onResClose);
+								process.removeListener("exit", onProcExit);
+								reject(err);
+							});
+						});
+					} catch (err) {
+						uploadProgressMap.delete(progressId);
+						if (!res.writableEnded) { console.error("Font compile error:", err); return res.status(500).json({ msg: "Font compilation failed" }); }
+						return;
+					} finally {
+						clearInterval(compileTicker);
+					}
+					await smoothTo(progressId, 75, 250);
+					swfStream = fs.createReadStream(swfOutputPath);
+					(info as any).numericId = fontId;
+					await AssetModel.save(swfStream, swfFilename, { ...info, type: "font", subtype: "0", title: fontName, numericId: fontId });
+					const previewFilename = `${fontId}.png`;
+					const previewOutPath = path.join(AssetModel.folder, previewFilename);
+					const listFilename = `${fontId}_list.png`;
+					const listOutPath = path.join(AssetModel.folder, listFilename);
+					const safeFontPath = filepath.replace(/\\/g, "/").replace(/:/g, "\\:");
+					const shortName = fontName.length > 10 ? `${fontName.slice(0, 9)}...` : fontName;
+					const safeLabel = shortName.replace(/[':\\]/g, "");
+					const safeFullLabel = fontName.replace(/[':\\]/g, "");
+					const installerFfmpeg: string = require("@ffmpeg-installer/ffmpeg").path;
+					await new Promise<void>((resolve) => {
+						const child = spawn(installerFfmpeg, [ "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "color=c=0x00000000:s=100x100:d=1,format=rgba", "-vf", [ `drawtext=fontfile='${safeFontPath}':text='Aa':fontcolor=0x555555:fontsize=50:x=(w-text_w)/2:y=10`, `drawtext=fontfile='${safeFontPath}':text='${safeLabel}':fontcolor=0x555555:fontsize=16:x=(w-text_w)/2:y=70` ].join(","), "-pix_fmt", "rgba", "-frames:v", "1", previewOutPath ]);
+						child.on("close", () => resolve());
+						child.on("error", () => resolve());
+					});
+					await new Promise<void>((resolve) => {
+						const child = spawn(installerFfmpeg, [ "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "color=c=0x00000000:s=150x22:d=1,format=rgba", "-vf", `drawtext=fontfile='${safeFontPath}':text='${safeFullLabel}':fontcolor=0x333333:fontsize=15:x=6:y=(h-text_h)/2`, "-pix_fmt", "rgba", "-frames:v", "1", listOutPath ]);
+						child.on("close", () => resolve());
+						child.on("error", () => resolve());
+					});
+					const apiServer = `${process.env.API_SERVER_HOST}:${process.env.API_SERVER_PORT}`;
+					const previewUrl = fs.existsSync(previewOutPath) ? `${apiServer}/assets/${previewFilename}` : "";
+					const listUrl = fs.existsSync(listOutPath) ? `${apiServer}/assets/${listFilename}` : previewUrl;
+					Object.assign(info, { id: fontId, enc_asset_id: fontId, published: true, tags: "", fontPath: `${apiServer}/assets/${swfFilename}`, fontCffPath: `${apiServer}/assets/${swfFilename}`, trayImage: previewUrl, listImage: listUrl });
+					await smoothTo(progressId, 100, 300);
+				} finally {
+					if (swfStream && !swfStream.destroyed) swfStream.destroy();
 					try {
 						if (fs.existsSync(tempDir)) {
-							for (const file of fs.readdirSync(tempDir)) {
-								fs.unlinkSync(path.join(tempDir, file));
-							}
+							for (const f of fs.readdirSync(tempDir)) { fs.unlinkSync(path.join(tempDir, f)); }
 							fs.rmdirSync(tempDir);
 						}
-						const tmpFontsRoot = path.join(Directories.asset, "tmp_fonts");
-						if (fs.existsSync(tmpFontsRoot) && fs.readdirSync(tmpFontsRoot).length === 0) {
-							fs.rmdirSync(tmpFontsRoot);
-						}
-					} catch {}
-				};
-				const fontFilePath = path.join(tempDir, `font.${ext}`);
-				const asFilePath = path.join(tempDir, `${className}.as`);
-				const swfFilename = `${fontId}.swf`;
-				const swfOutputPath = path.join(tempDir, swfFilename);
-				fs.copyFileSync(filepath, fontFilePath);
-				const asSource = `package
-				{
-					import flash.display.Sprite;
-					import flash.text.Font;
-
-					[SWF(width="500", height="375", backgroundColor="#ffffff", frameRate="24")]
-					public class ${className} extends Sprite
-					{
-						[Embed(source="font.${ext}",
-							   fontName="${ugcFontName}",
-							   mimeType="application/x-font",
-							   embedAsCFF="false")]
-						public static const EmbeddedFont:Class;
-
-						public function ${className}()
-						{
-							super();
-							Font.registerFont(EmbeddedFont);
-						}
-
-						public static function getFont():Class
-						{
-							return EmbeddedFont;
-						}
+						if (fs.existsSync(tmpFontsRoot) && fs.readdirSync(tmpFontsRoot).length === 0) fs.rmdirSync(tmpFontsRoot);
+					} catch (e) {
+						console.error("tmp_fonts cleanup error:", e);
 					}
-				}`;
-				fs.writeFileSync(asFilePath, asSource, "utf8");
-				await smoothTo(progressId, 30, 250);
-				const javaPath = getBundledJavaPath();
-				const flexParent = typeof app !== "undefined" && app.isPackaged ? (fs.existsSync(path.join(__dirname, "flex")) ? __dirname : process.resourcesPath) : path.join(__dirname, "../resources");
-				const flexDir = path.join(flexParent, "flex");
-				const mxmlcJar = path.join(flexDir, "lib", "mxmlc.jar");
-				let compileProgress = 30;
-				const compileTicker = setInterval(() => { if (compileProgress < 72) { compileProgress += compileProgress < 55 ? 3 : 1; uploadProgressMap.set(progressId, compileProgress); } }, 250);
-				try {
-					await new Promise<void>((resolve, reject) => {
-						const args = [ `-Dapplication.home=${flexDir}`, "-jar", mxmlcJar, `+flexlib=${path.join(flexDir, "frameworks")}`, "-static-link-runtime-shared-libraries=true", "-output", swfOutputPath, asFilePath ];
-						const child = spawn(javaPath, args, { cwd: tempDir });
-						let stderr = "";
-						child.stderr.on("data", d => stderr += d.toString());
-						child.on("close", code => {
-							if (code === 0) resolve();
-							else reject(new Error(`mxmlc failed (${code}): ${stderr}`));
-						});
-						child.on("error", reject);
-					});
-				} catch (err) {
-					clearInterval(compileTicker);
-					cleanupTemp();
-					uploadProgressMap.delete(progressId);
-					console.error("Font compile error:", err);
-					return res.status(500).json({ msg: "Font compilation failed" });
 				}
-				clearInterval(compileTicker);
-				await smoothTo(progressId, 75, 250);
-				const swfStream = fs.createReadStream(swfOutputPath);
-				(info as any).numericId = fontId;
-				await AssetModel.save(swfStream, swfFilename, { ...info, type: "font", subtype: "0", title: fontName, numericId: fontId });
-				cleanupTemp();
-				const previewFilename = `${fontId}.png`;
-				const previewOutPath = path.join(AssetModel.folder, previewFilename);
-				const safeFontPath = filepath.replace(/\\/g, "/").replace(/:/g, "\\:");
-				const shortName = fontName.length > 10 ? `${fontName.slice(0, 9)}...` : fontName;
-				const safeLabel = shortName.replace(/[':\\]/g, "");
-				const installerFfmpeg: string = require("@ffmpeg-installer/ffmpeg").path;
-				await new Promise<void>((resolve) => {
-					const child = spawn(installerFfmpeg, [ "-hide_banner", "-loglevel", "error", "-y", "-f", "lavfi", "-i", "color=c=0x00000000:s=100x100:d=1,format=rgba", "-vf", [ `drawtext=fontfile='${safeFontPath}':text='Aa':fontcolor=0x555555:fontsize=50:x=(w-text_w)/2:y=10`, `drawtext=fontfile='${safeFontPath}':text='${safeLabel}':fontcolor=0x555555:fontsize=16:x=(w-text_w)/2:y=70` ].join(","), "-pix_fmt", "rgba", "-frames:v", "1", previewOutPath ]);
-					child.on("close", () => resolve());
-					child.on("error", () => resolve());
-				});
-				const apiServer = `${process.env.API_SERVER_HOST}:${process.env.API_SERVER_PORT}`;
-				const previewUrl = fs.existsSync(previewOutPath) ? `${apiServer}/assets/${previewFilename}` : "";
-				Object.assign(info, { id: fontId, enc_asset_id: fontId, published: true, tags: "", fontPath: `${apiServer}/assets/${swfFilename}`, fontCffPath: `${apiServer}/assets/${swfFilename}`, trayImage: previewUrl, listImage: previewUrl });
-				await smoothTo(progressId, 100, 300);
 				break;
 			}
 			default: {
