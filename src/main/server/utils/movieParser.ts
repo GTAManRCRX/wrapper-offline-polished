@@ -284,7 +284,9 @@ export default {
 								if (assetMeta?.data) {
 									const hasPreview = fs.existsSync(path.join(AssetModel.folder, `${numId}.png`));
 									const previewUrl = hasPreview ? `${apiServer}/assets/${numId}.png` : "";
-									customFontsMap.set(numId, { id: numId, enc_asset_id: numId, title: assetMeta.data.title || `CustomFont${numId}`, tags: assetMeta.data.tags || "", published: true, fontPath: `${apiServer}/assets/${numId}.swf`, fontCffPath: `${apiServer}/assets/${numId}.swf`, trayImage: previewUrl, listImage: previewUrl });
+									const hasList = fs.existsSync(path.join(AssetModel.folder, `${numId}_list.png`));
+									const listUrl = hasList ? `${apiServer}/assets/${numId}_list.png` : previewUrl;
+									customFontsMap.set(numId, { id: numId, enc_asset_id: numId, title: assetMeta.data.title || `CustomFont${numId}`, tags: assetMeta.data.tags || "", published: true, fontPath: `${apiServer}/assets/${numId}.swf`, fontCffPath: `${apiServer}/assets/${numId}.swf`, trayImage: previewUrl, listImage: listUrl });
 								}
 							}
 						} else if (font && font !== "Arial") {
@@ -325,13 +327,11 @@ export default {
 		for (const [numId] of customFontsMap) {
 			const swfFilename = `${numId}.swf`;
 			const swfPath = path.join(AssetModel.folder, swfFilename);
-			if (fs.existsSync(swfPath)) {
-				files[`ugc.font.${swfFilename}`] = toU8(fs.readFileSync(swfPath));
-			}
+			if (fs.existsSync(swfPath)) { files[`ugc.font.${swfFilename}`] = toU8(fs.readFileSync(swfPath)); }
 			const pngPath = path.join(AssetModel.folder, `${numId}.png`);
-			if (fs.existsSync(pngPath)) {
-				files[`ugc.font.${numId}.png`] = toU8(fs.readFileSync(pngPath));
-			}
+			if (fs.existsSync(pngPath)) { files[`ugc.font.${numId}.png`] = toU8(fs.readFileSync(pngPath)); }
+			const listPngPath = path.join(AssetModel.folder, `${numId}_list.png`);
+			if (fs.existsSync(listPngPath)) { files[`ugc.font.${numId}_list.png`] = toU8(fs.readFileSync(listPngPath)); }
 		}
 		if (customFontsMap.size > 0) {
 			files["custom_font.json"] = toU8(Buffer.from(JSON.stringify([...customFontsMap.values()])));
@@ -430,9 +430,12 @@ export default {
 						const pngBuf = zipFiles[`ugc.font.${numId}.png`] || zipFiles[`${numId}.png`];
 						if (pngBuf) {
 							const previewOut = path.join(AssetModel.folder, `${numId}.png`);
-							if (!fs.existsSync(previewOut)) {
-								fs.writeFileSync(previewOut, Buffer.from(pngBuf));
-							}
+							if (!fs.existsSync(previewOut)) { fs.writeFileSync(previewOut, Buffer.from(pngBuf)); }
+						}
+						const listPngBuf = zipFiles[`ugc.font.${numId}_list.png`] || zipFiles[`${numId}_list.png`];
+						if (listPngBuf) {
+							const listOut = path.join(AssetModel.folder, `${numId}_list.png`);
+							if (!fs.existsSync(listOut)) { fs.writeFileSync(listOut, Buffer.from(listPngBuf)); }
 						}
 					}
 				}
