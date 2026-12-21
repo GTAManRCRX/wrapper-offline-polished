@@ -9,7 +9,7 @@ It achieves this by replicating the original API and asset servers entirely on t
 This project is important for archival purposes, as the ability to use the legacy GoAnimate editor and themes would be far trickier without it
 
 ### Wrapper offline 2.1.1 - Polished edition
-This version is a complete overhaul of the original 2.1.0 source code. Over 40+ critical bugs have been fixed, unnecessary dependencies removed, and the core packages swapped for maximum compatibility and portability
+This version is a complete overhaul of the original 2.1.0 source code. Over 80+ critical bugs have been fixed, unnecessary dependencies removed, and the core packages swapped for maximum compatibility and portability
 ### Important note regarding the Linux x86 binary
 If you have newer Linux distributions installed that dropped support for x86 libraries that release won't start on your computer
 ### Major architectural changes
@@ -39,7 +39,7 @@ If you have newer Linux distributions installed that dropped support for x86 lib
 - Sentence casing: Replaced "Title Case" with the natural "Sentence case" across the UI and LVM
 - Readable dates: New format: Day [st/nd/rd/th] of Month YYYY - HH:MM:SS
 - Locked video player aspect ratio: Disabled window resizing for the player to prevent aspect ratio issues and maintain perfect rendering, because the video player resizing doesn't resize the Flash content inside to the maximum viewport
-### Why choose the THIS version?
+### Why choose THIS version?
 This version is built for longevity and stability. It runs on Windows 7 natively, consumes fewer resources, and fixes the most annoying bugs that occured in the previous Wrapper offline versions
 
 Contains new features like importing custom fonts, stock theme backdrop search, fixes character search in admin mode, Windows Defender doesn't pop the annoying window up upon launching due to binding the server to localhost so it doesn't listen on all network interfaces
@@ -82,6 +82,8 @@ FFmpeg is under the GNU GPLv2 license, which grants similar rights, but has some
 
 This project uses Flex SDK 4.6, distributed under the Mozilla Public License (MPL) 1.1, and JRE 8u514b01 (Eclipse Temurin, with x86 builds by Azul Zulu), distributed under GPLv2+CE
 
+meSpeak falls under he GNU GPLv3 license
+
 ### Credits
 | Contributor | Contribution |
 | --------- | ------- |
@@ -91,7 +93,6 @@ This project uses Flex SDK 4.6, distributed under the Mozilla Public License (MP
 | MegaT | Eradicating the timebomb issue |
 | Octanuary | The main developer. Rewriting the source code in Vue and TypeScript |
 | VisualPlugin | The developer of GoAnimate wrapper |
-| bro946 | VoiceForge endpoint |
 | [Vyond](https://www.vyond.com) | The creators of GoAnimate |
 | [Whispery](https://www.youtube.com/channel/UCVgwK9guSmcb3GkYLBzAbgA) | Fixing issues with the movie database |
 
