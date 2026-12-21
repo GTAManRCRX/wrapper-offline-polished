@@ -94,8 +94,8 @@ if (process.argv.includes("--dev")) {
 	console.log("Copying resources to the build folder");
 	const staticSource = join(import.meta.dirname, "../resources/static");
 	const staticDest = join(import.meta.dirname, "../dist/static");
-	console.log("Copying Flex SDK and JRE to the build folder");
-	const extraDirs = [ { name: "Flex SDK", src: "../resources/flex", dest: "../dist/flex" }, { name: "Bundled JRE", src: "../resources/jre", dest: "../dist/jre" } ];
+	console.log("Copying Flex SDK, JRE and meSpeak to the build folder");
+	const extraDirs = [ { name: "Flex SDK", src: "../resources/flex", dest: "../dist/flex" }, { name: "Bundled JRE", src: "../resources/jre", dest: "../dist/jre" }, { name: "meSpeak", src: "../mespeak", dest: "../dist/mespeak" } ];
 	for (const dir of extraDirs) {
 		const srcPath = join(import.meta.dirname, dir.src);
 		const destPath = join(import.meta.dirname, dir.dest);

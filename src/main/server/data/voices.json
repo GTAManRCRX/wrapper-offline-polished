@@ -6104,6 +6104,4566 @@
 			"arg": "cy",
 			"desc": "Lowri"
 		},
+		"mespeak_ca": {
+			"country": "ca",
+			"language": "ca",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ca",
+			"desc": "meSpeak-CA"
+		},
+		"mespeak_ca_m1": {
+			"country": "ca",
+			"language": "ca",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ca+m1",
+			"desc": "meSpeak-CA+M1"
+		},
+		"mespeak_ca_m2": {
+			"country": "ca",
+			"language": "ca",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ca+m2",
+			"desc": "meSpeak-CA+M2"
+		},
+		"mespeak_ca_m3": {
+			"country": "ca",
+			"language": "ca",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ca+m3",
+			"desc": "meSpeak-CA+M3"
+		},
+		"mespeak_ca_m4": {
+			"country": "ca",
+			"language": "ca",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ca+m4",
+			"desc": "meSpeak-CA+M4"
+		},
+		"mespeak_ca_m5": {
+			"country": "ca",
+			"language": "ca",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ca+m5",
+			"desc": "meSpeak-CA+M5"
+		},
+		"mespeak_ca_m6": {
+			"country": "ca",
+			"language": "ca",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ca+m6",
+			"desc": "meSpeak-CA+M6"
+		},
+		"mespeak_ca_m7": {
+			"country": "ca",
+			"language": "ca",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ca+m7",
+			"desc": "meSpeak-CA+M7"
+		},
+		"mespeak_ca_f1": {
+			"country": "ca",
+			"language": "ca",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "ca+f1",
+			"desc": "meSpeak-CA+F1"
+		},
+		"mespeak_ca_f2": {
+			"country": "ca",
+			"language": "ca",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "ca+f2",
+			"desc": "meSpeak-CA+F2"
+		},
+		"mespeak_ca_f3": {
+			"country": "ca",
+			"language": "ca",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "ca+f3",
+			"desc": "meSpeak-CA+F3"
+		},
+		"mespeak_ca_f4": {
+			"country": "ca",
+			"language": "ca",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "ca+f4",
+			"desc": "meSpeak-CA+F4"
+		},
+		"mespeak_ca_f5": {
+			"country": "ca",
+			"language": "ca",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "ca+f5",
+			"desc": "meSpeak-CA+F5"
+		},
+		"mespeak_ca_croak": {
+			"country": "ca",
+			"language": "ca",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ca+croak",
+			"desc": "meSpeak-CA+CROAK"
+		},
+		"mespeak_ca_whisper": {
+			"country": "ca",
+			"language": "ca",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ca+whisper",
+			"desc": "meSpeak-CA+WHISPER"
+		},
+		"mespeak_ca_whisperf": {
+			"country": "ca",
+			"language": "ca",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "ca+whisperf",
+			"desc": "meSpeak-CA+WHISPERF"
+		},
+		"mespeak_ca_klatt": {
+			"country": "ca",
+			"language": "ca",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ca+klatt",
+			"desc": "meSpeak-CA+KLATT"
+		},
+		"mespeak_ca_klatt2": {
+			"country": "ca",
+			"language": "ca",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ca+klatt2",
+			"desc": "meSpeak-CA+KLATT2"
+		},
+		"mespeak_ca_klatt3": {
+			"country": "ca",
+			"language": "ca",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ca+klatt3",
+			"desc": "meSpeak-CA+KLATT3"
+		},
+		"mespeak_cs": {
+			"country": "cs",
+			"language": "cs",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "cs",
+			"desc": "meSpeak-CS"
+		},
+		"mespeak_cs_m1": {
+			"country": "cs",
+			"language": "cs",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "cs+m1",
+			"desc": "meSpeak-CS+M1"
+		},
+		"mespeak_cs_m2": {
+			"country": "cs",
+			"language": "cs",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "cs+m2",
+			"desc": "meSpeak-CS+M2"
+		},
+		"mespeak_cs_m3": {
+			"country": "cs",
+			"language": "cs",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "cs+m3",
+			"desc": "meSpeak-CS+M3"
+		},
+		"mespeak_cs_m4": {
+			"country": "cs",
+			"language": "cs",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "cs+m4",
+			"desc": "meSpeak-CS+M4"
+		},
+		"mespeak_cs_m5": {
+			"country": "cs",
+			"language": "cs",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "cs+m5",
+			"desc": "meSpeak-CS+M5"
+		},
+		"mespeak_cs_m6": {
+			"country": "cs",
+			"language": "cs",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "cs+m6",
+			"desc": "meSpeak-CS+M6"
+		},
+		"mespeak_cs_m7": {
+			"country": "cs",
+			"language": "cs",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "cs+m7",
+			"desc": "meSpeak-CS+M7"
+		},
+		"mespeak_cs_f1": {
+			"country": "cs",
+			"language": "cs",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "cs+f1",
+			"desc": "meSpeak-CS+F1"
+		},
+		"mespeak_cs_f2": {
+			"country": "cs",
+			"language": "cs",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "cs+f2",
+			"desc": "meSpeak-CS+F2"
+		},
+		"mespeak_cs_f3": {
+			"country": "cs",
+			"language": "cs",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "cs+f3",
+			"desc": "meSpeak-CS+F3"
+		},
+		"mespeak_cs_f4": {
+			"country": "cs",
+			"language": "cs",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "cs+f4",
+			"desc": "meSpeak-CS+F4"
+		},
+		"mespeak_cs_f5": {
+			"country": "cs",
+			"language": "cs",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "cs+f5",
+			"desc": "meSpeak-CS+F5"
+		},
+		"mespeak_cs_croak": {
+			"country": "cs",
+			"language": "cs",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "cs+croak",
+			"desc": "meSpeak-CS+CROAK"
+		},
+		"mespeak_cs_whisper": {
+			"country": "cs",
+			"language": "cs",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "cs+whisper",
+			"desc": "meSpeak-CS+WHISPER"
+		},
+		"mespeak_cs_whisperf": {
+			"country": "cs",
+			"language": "cs",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "cs+whisperf",
+			"desc": "meSpeak-CS+WHISPERF"
+		},
+		"mespeak_cs_klatt": {
+			"country": "cs",
+			"language": "cs",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "cs+klatt",
+			"desc": "meSpeak-CS+KLATT"
+		},
+		"mespeak_cs_klatt2": {
+			"country": "cs",
+			"language": "cs",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "cs+klatt2",
+			"desc": "meSpeak-CS+KLATT2"
+		},
+		"mespeak_cs_klatt3": {
+			"country": "cs",
+			"language": "cs",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "cs+klatt3",
+			"desc": "meSpeak-CS+KLATT3"
+		},
+		"mespeak_de": {
+			"country": "DE",
+			"language": "de",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "de",
+			"desc": "meSpeak-DE"
+		},
+		"mespeak_de_m1": {
+			"country": "DE",
+			"language": "de",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "de+m1",
+			"desc": "meSpeak-DE+M1"
+		},
+		"mespeak_de_m2": {
+			"country": "DE",
+			"language": "de",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "de+m2",
+			"desc": "meSpeak-DE+M2"
+		},
+		"mespeak_de_m3": {
+			"country": "DE",
+			"language": "de",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "de+m3",
+			"desc": "meSpeak-DE+M3"
+		},
+		"mespeak_de_m4": {
+			"country": "DE",
+			"language": "de",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "de+m4",
+			"desc": "meSpeak-DE+M4"
+		},
+		"mespeak_de_m5": {
+			"country": "DE",
+			"language": "de",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "de+m5",
+			"desc": "meSpeak-DE+M5"
+		},
+		"mespeak_de_m6": {
+			"country": "DE",
+			"language": "de",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "de+m6",
+			"desc": "meSpeak-DE+M6"
+		},
+		"mespeak_de_m7": {
+			"country": "DE",
+			"language": "de",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "de+m7",
+			"desc": "meSpeak-DE+M7"
+		},
+		"mespeak_de_f1": {
+			"country": "DE",
+			"language": "de",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "de+f1",
+			"desc": "meSpeak-DE+F1"
+		},
+		"mespeak_de_f2": {
+			"country": "DE",
+			"language": "de",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "de+f2",
+			"desc": "meSpeak-DE+F2"
+		},
+		"mespeak_de_f3": {
+			"country": "DE",
+			"language": "de",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "de+f3",
+			"desc": "meSpeak-DE+F3"
+		},
+		"mespeak_de_f4": {
+			"country": "DE",
+			"language": "de",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "de+f4",
+			"desc": "meSpeak-DE+F4"
+		},
+		"mespeak_de_f5": {
+			"country": "DE",
+			"language": "de",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "de+f5",
+			"desc": "meSpeak-DE+F5"
+		},
+		"mespeak_de_croak": {
+			"country": "DE",
+			"language": "de",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "de+croak",
+			"desc": "meSpeak-DE+CROAK"
+		},
+		"mespeak_de_whisper": {
+			"country": "DE",
+			"language": "de",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "de+whisper",
+			"desc": "meSpeak-DE+WHISPER"
+		},
+		"mespeak_de_whisperf": {
+			"country": "DE",
+			"language": "de",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "de+whisperf",
+			"desc": "meSpeak-DE+WHISPERF"
+		},
+		"mespeak_de_klatt": {
+			"country": "DE",
+			"language": "de",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "de+klatt",
+			"desc": "meSpeak-DE+KLATT"
+		},
+		"mespeak_de_klatt2": {
+			"country": "DE",
+			"language": "de",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "de+klatt2",
+			"desc": "meSpeak-DE+KLATT2"
+		},
+		"mespeak_de_klatt3": {
+			"country": "DE",
+			"language": "de",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "de+klatt3",
+			"desc": "meSpeak-DE+KLATT3"
+		},
+		"mespeak_el": {
+			"country": "GR",
+			"language": "el",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "el",
+			"desc": "meSpeak-EL"
+		},
+		"mespeak_el_m1": {
+			"country": "GR",
+			"language": "el",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "el+m1",
+			"desc": "meSpeak-EL+M1"
+		},
+		"mespeak_el_m2": {
+			"country": "GR",
+			"language": "el",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "el+m2",
+			"desc": "meSpeak-EL+M2"
+		},
+		"mespeak_el_m3": {
+			"country": "GR",
+			"language": "el",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "el+m3",
+			"desc": "meSpeak-EL+M3"
+		},
+		"mespeak_el_m4": {
+			"country": "GR",
+			"language": "el",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "el+m4",
+			"desc": "meSpeak-EL+M4"
+		},
+		"mespeak_el_m5": {
+			"country": "GR",
+			"language": "el",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "el+m5",
+			"desc": "meSpeak-EL+M5"
+		},
+		"mespeak_el_m6": {
+			"country": "GR",
+			"language": "el",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "el+m6",
+			"desc": "meSpeak-EL+M6"
+		},
+		"mespeak_el_m7": {
+			"country": "GR",
+			"language": "el",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "el+m7",
+			"desc": "meSpeak-EL+M7"
+		},
+		"mespeak_el_f1": {
+			"country": "GR",
+			"language": "el",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "el+f1",
+			"desc": "meSpeak-EL+F1"
+		},
+		"mespeak_el_f2": {
+			"country": "GR",
+			"language": "el",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "el+f2",
+			"desc": "meSpeak-EL+F2"
+		},
+		"mespeak_el_f3": {
+			"country": "GR",
+			"language": "el",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "el+f3",
+			"desc": "meSpeak-EL+F3"
+		},
+		"mespeak_el_f4": {
+			"country": "GR",
+			"language": "el",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "el+f4",
+			"desc": "meSpeak-EL+F4"
+		},
+		"mespeak_el_f5": {
+			"country": "GR",
+			"language": "el",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "el+f5",
+			"desc": "meSpeak-EL+F5"
+		},
+		"mespeak_el_croak": {
+			"country": "GR",
+			"language": "el",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "el+croak",
+			"desc": "meSpeak-EL+CROAK"
+		},
+		"mespeak_el_whisper": {
+			"country": "GR",
+			"language": "el",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "el+whisper",
+			"desc": "meSpeak-EL+WHISPER"
+		},
+		"mespeak_el_whisperf": {
+			"country": "GR",
+			"language": "el",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "el+whisperf",
+			"desc": "meSpeak-EL+WHISPERF"
+		},
+		"mespeak_el_klatt": {
+			"country": "GR",
+			"language": "el",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "el+klatt",
+			"desc": "meSpeak-EL+KLATT"
+		},
+		"mespeak_el_klatt2": {
+			"country": "GR",
+			"language": "el",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "el+klatt2",
+			"desc": "meSpeak-EL+KLATT2"
+		},
+		"mespeak_el_klatt3": {
+			"country": "GR",
+			"language": "el",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "el+klatt3",
+			"desc": "meSpeak-EL+KLATT3"
+		},
+		"mespeak_en_en": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en",
+			"desc": "meSpeak-EN"
+		},
+		"mespeak_en_en_m1": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en+m1",
+			"desc": "meSpeak-EN+M1"
+		},
+		"mespeak_en_en_m2": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en+m2",
+			"desc": "meSpeak-EN+M2"
+		},
+		"mespeak_en_en_m3": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en+m3",
+			"desc": "meSpeak-EN+M3"
+		},
+		"mespeak_en_en_m4": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en+m4",
+			"desc": "meSpeak-EN+M4"
+		},
+		"mespeak_en_en_m5": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en+m5",
+			"desc": "meSpeak-EN+M5"
+		},
+		"mespeak_en_en_m6": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en+m6",
+			"desc": "meSpeak-EN+M6"
+		},
+		"mespeak_en_en_m7": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en+m7",
+			"desc": "meSpeak-EN+M7"
+		},
+		"mespeak_en_en_f1": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en+f1",
+			"desc": "meSpeak-EN+F1"
+		},
+		"mespeak_en_en_f2": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en+f2",
+			"desc": "meSpeak-EN+F2"
+		},
+		"mespeak_en_en_f3": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en+f3",
+			"desc": "meSpeak-EN+F3"
+		},
+		"mespeak_en_en_f4": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en+f4",
+			"desc": "meSpeak-EN+F4"
+		},
+		"mespeak_en_en_f5": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en+f5",
+			"desc": "meSpeak-EN+F5"
+		},
+		"mespeak_en_en_croak": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en+croak",
+			"desc": "meSpeak-EN+CROAK"
+		},
+		"mespeak_en_en_whisper": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en+whisper",
+			"desc": "meSpeak-EN+WHISPER"
+		},
+		"mespeak_en_en_whisperf": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en+whisperf",
+			"desc": "meSpeak-EN+WHISPERF"
+		},
+		"mespeak_en_en_klatt": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en+klatt",
+			"desc": "meSpeak-EN+KLATT"
+		},
+		"mespeak_en_en_klatt2": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en+klatt2",
+			"desc": "meSpeak-EN+KLATT2"
+		},
+		"mespeak_en_en_klatt3": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en+klatt3",
+			"desc": "meSpeak-EN+KLATT3"
+		},
+		"mespeak_en_en_n": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-n",
+			"desc": "meSpeak-EN-N"
+		},
+		"mespeak_en_en_n_m1": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-n+m1",
+			"desc": "meSpeak-EN-N+M1"
+		},
+		"mespeak_en_en_n_m2": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-n+m2",
+			"desc": "meSpeak-EN-N+M2"
+		},
+		"mespeak_en_en_n_m3": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-n+m3",
+			"desc": "meSpeak-EN-N+M3"
+		},
+		"mespeak_en_en_n_m4": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-n+m4",
+			"desc": "meSpeak-EN-N+M4"
+		},
+		"mespeak_en_en_n_m5": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-n+m5",
+			"desc": "meSpeak-EN-N+M5"
+		},
+		"mespeak_en_en_n_m6": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-n+m6",
+			"desc": "meSpeak-EN-N+M6"
+		},
+		"mespeak_en_en_n_m7": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-n+m7",
+			"desc": "meSpeak-EN-N+M7"
+		},
+		"mespeak_en_en_n_f1": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-n+f1",
+			"desc": "meSpeak-EN-N+F1"
+		},
+		"mespeak_en_en_n_f2": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-n+f2",
+			"desc": "meSpeak-EN-N+F2"
+		},
+		"mespeak_en_en_n_f3": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-n+f3",
+			"desc": "meSpeak-EN-N+F3"
+		},
+		"mespeak_en_en_n_f4": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-n+f4",
+			"desc": "meSpeak-EN-N+F4"
+		},
+		"mespeak_en_en_n_f5": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-n+f5",
+			"desc": "meSpeak-EN-N+F5"
+		},
+		"mespeak_en_en_n_croak": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-n+croak",
+			"desc": "meSpeak-EN-N+CROAK"
+		},
+		"mespeak_en_en_n_whisper": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-n+whisper",
+			"desc": "meSpeak-EN-N+WHISPER"
+		},
+		"mespeak_en_en_n_whisperf": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-n+whisperf",
+			"desc": "meSpeak-EN-N+WHISPERF"
+		},
+		"mespeak_en_en_n_klatt": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-n+klatt",
+			"desc": "meSpeak-EN-N+KLATT"
+		},
+		"mespeak_en_en_n_klatt2": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-n+klatt2",
+			"desc": "meSpeak-EN-N+KLATT2"
+		},
+		"mespeak_en_en_n_klatt3": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-n+klatt3",
+			"desc": "meSpeak-EN-N+KLATT3"
+		},
+		"mespeak_en_en_rp": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-rp",
+			"desc": "meSpeak-EN-RP"
+		},
+		"mespeak_en_en_rp_m1": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-rp+m1",
+			"desc": "meSpeak-EN-RP+M1"
+		},
+		"mespeak_en_en_rp_m2": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-rp+m2",
+			"desc": "meSpeak-EN-RP+M2"
+		},
+		"mespeak_en_en_rp_m3": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-rp+m3",
+			"desc": "meSpeak-EN-RP+M3"
+		},
+		"mespeak_en_en_rp_m4": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-rp+m4",
+			"desc": "meSpeak-EN-RP+M4"
+		},
+		"mespeak_en_en_rp_m5": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-rp+m5",
+			"desc": "meSpeak-EN-RP+M5"
+		},
+		"mespeak_en_en_rp_m6": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-rp+m6",
+			"desc": "meSpeak-EN-RP+M6"
+		},
+		"mespeak_en_en_rp_m7": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-rp+m7",
+			"desc": "meSpeak-EN-RP+M7"
+		},
+		"mespeak_en_en_rp_f1": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-rp+f1",
+			"desc": "meSpeak-EN-RP+F1"
+		},
+		"mespeak_en_en_rp_f2": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-rp+f2",
+			"desc": "meSpeak-EN-RP+F2"
+		},
+		"mespeak_en_en_rp_f3": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-rp+f3",
+			"desc": "meSpeak-EN-RP+F3"
+		},
+		"mespeak_en_en_rp_f4": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-rp+f4",
+			"desc": "meSpeak-EN-RP+F4"
+		},
+		"mespeak_en_en_rp_f5": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-rp+f5",
+			"desc": "meSpeak-EN-RP+F5"
+		},
+		"mespeak_en_en_rp_croak": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-rp+croak",
+			"desc": "meSpeak-EN-RP+CROAK"
+		},
+		"mespeak_en_en_rp_whisper": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-rp+whisper",
+			"desc": "meSpeak-EN-RP+WHISPER"
+		},
+		"mespeak_en_en_rp_whisperf": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-rp+whisperf",
+			"desc": "meSpeak-EN-RP+WHISPERF"
+		},
+		"mespeak_en_en_rp_klatt": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-rp+klatt",
+			"desc": "meSpeak-EN-RP+KLATT"
+		},
+		"mespeak_en_en_rp_klatt2": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-rp+klatt2",
+			"desc": "meSpeak-EN-RP+KLATT2"
+		},
+		"mespeak_en_en_rp_klatt3": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-rp+klatt3",
+			"desc": "meSpeak-EN-RP+KLATT3"
+		},
+		"mespeak_en_en_sc": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-sc",
+			"desc": "meSpeak-EN-SC"
+		},
+		"mespeak_en_en_sc_m1": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-sc+m1",
+			"desc": "meSpeak-EN-SC+M1"
+		},
+		"mespeak_en_en_sc_m2": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-sc+m2",
+			"desc": "meSpeak-EN-SC+M2"
+		},
+		"mespeak_en_en_sc_m3": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-sc+m3",
+			"desc": "meSpeak-EN-SC+M3"
+		},
+		"mespeak_en_en_sc_m4": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-sc+m4",
+			"desc": "meSpeak-EN-SC+M4"
+		},
+		"mespeak_en_en_sc_m5": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-sc+m5",
+			"desc": "meSpeak-EN-SC+M5"
+		},
+		"mespeak_en_en_sc_m6": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-sc+m6",
+			"desc": "meSpeak-EN-SC+M6"
+		},
+		"mespeak_en_en_sc_m7": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-sc+m7",
+			"desc": "meSpeak-EN-SC+M7"
+		},
+		"mespeak_en_en_sc_f1": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-sc+f1",
+			"desc": "meSpeak-EN-SC+F1"
+		},
+		"mespeak_en_en_sc_f2": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-sc+f2",
+			"desc": "meSpeak-EN-SC+F2"
+		},
+		"mespeak_en_en_sc_f3": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-sc+f3",
+			"desc": "meSpeak-EN-SC+F3"
+		},
+		"mespeak_en_en_sc_f4": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-sc+f4",
+			"desc": "meSpeak-EN-SC+F4"
+		},
+		"mespeak_en_en_sc_f5": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-sc+f5",
+			"desc": "meSpeak-EN-SC+F5"
+		},
+		"mespeak_en_en_sc_croak": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-sc+croak",
+			"desc": "meSpeak-EN-SC+CROAK"
+		},
+		"mespeak_en_en_sc_whisper": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-sc+whisper",
+			"desc": "meSpeak-EN-SC+WHISPER"
+		},
+		"mespeak_en_en_sc_whisperf": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-sc+whisperf",
+			"desc": "meSpeak-EN-SC+WHISPERF"
+		},
+		"mespeak_en_en_sc_klatt": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-sc+klatt",
+			"desc": "meSpeak-EN-SC+KLATT"
+		},
+		"mespeak_en_en_sc_klatt2": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-sc+klatt2",
+			"desc": "meSpeak-EN-SC+KLATT2"
+		},
+		"mespeak_en_en_sc_klatt3": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-sc+klatt3",
+			"desc": "meSpeak-EN-SC+KLATT3"
+		},
+		"mespeak_en_en_us": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-us",
+			"desc": "meSpeak-EN-US"
+		},
+		"mespeak_en_en_us_m1": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-us+m1",
+			"desc": "meSpeak-EN-US+M1"
+		},
+		"mespeak_en_en_us_m2": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-us+m2",
+			"desc": "meSpeak-EN-US+M2"
+		},
+		"mespeak_en_en_us_m3": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-us+m3",
+			"desc": "meSpeak-EN-US+M3"
+		},
+		"mespeak_en_en_us_m4": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-us+m4",
+			"desc": "meSpeak-EN-US+M4"
+		},
+		"mespeak_en_en_us_m5": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-us+m5",
+			"desc": "meSpeak-EN-US+M5"
+		},
+		"mespeak_en_en_us_m6": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-us+m6",
+			"desc": "meSpeak-EN-US+M6"
+		},
+		"mespeak_en_en_us_m7": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-us+m7",
+			"desc": "meSpeak-EN-US+M7"
+		},
+		"mespeak_en_en_us_f1": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-us+f1",
+			"desc": "meSpeak-EN-US+F1"
+		},
+		"mespeak_en_en_us_f2": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-us+f2",
+			"desc": "meSpeak-EN-US+F2"
+		},
+		"mespeak_en_en_us_f3": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-us+f3",
+			"desc": "meSpeak-EN-US+F3"
+		},
+		"mespeak_en_en_us_f4": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-us+f4",
+			"desc": "meSpeak-EN-US+F4"
+		},
+		"mespeak_en_en_us_f5": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-us+f5",
+			"desc": "meSpeak-EN-US+F5"
+		},
+		"mespeak_en_en_us_croak": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-us+croak",
+			"desc": "meSpeak-EN-US+CROAK"
+		},
+		"mespeak_en_en_us_whisper": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-us+whisper",
+			"desc": "meSpeak-EN-US+WHISPER"
+		},
+		"mespeak_en_en_us_whisperf": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-us+whisperf",
+			"desc": "meSpeak-EN-US+WHISPERF"
+		},
+		"mespeak_en_en_us_klatt": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-us+klatt",
+			"desc": "meSpeak-EN-US+KLATT"
+		},
+		"mespeak_en_en_us_klatt2": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-us+klatt2",
+			"desc": "meSpeak-EN-US+KLATT2"
+		},
+		"mespeak_en_en_us_klatt3": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-us+klatt3",
+			"desc": "meSpeak-EN-US+KLATT3"
+		},
+		"mespeak_en_en_wm": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-wm",
+			"desc": "meSpeak-EN-WM"
+		},
+		"mespeak_en_en_wm_m1": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-wm+m1",
+			"desc": "meSpeak-EN-WM+M1"
+		},
+		"mespeak_en_en_wm_m2": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-wm+m2",
+			"desc": "meSpeak-EN-WM+M2"
+		},
+		"mespeak_en_en_wm_m3": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-wm+m3",
+			"desc": "meSpeak-EN-WM+M3"
+		},
+		"mespeak_en_en_wm_m4": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-wm+m4",
+			"desc": "meSpeak-EN-WM+M4"
+		},
+		"mespeak_en_en_wm_m5": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-wm+m5",
+			"desc": "meSpeak-EN-WM+M5"
+		},
+		"mespeak_en_en_wm_m6": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-wm+m6",
+			"desc": "meSpeak-EN-WM+M6"
+		},
+		"mespeak_en_en_wm_m7": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-wm+m7",
+			"desc": "meSpeak-EN-WM+M7"
+		},
+		"mespeak_en_en_wm_f1": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-wm+f1",
+			"desc": "meSpeak-EN-WM+F1"
+		},
+		"mespeak_en_en_wm_f2": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-wm+f2",
+			"desc": "meSpeak-EN-WM+F2"
+		},
+		"mespeak_en_en_wm_f3": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-wm+f3",
+			"desc": "meSpeak-EN-WM+F3"
+		},
+		"mespeak_en_en_wm_f4": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-wm+f4",
+			"desc": "meSpeak-EN-WM+F4"
+		},
+		"mespeak_en_en_wm_f5": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-wm+f5",
+			"desc": "meSpeak-EN-WM+F5"
+		},
+		"mespeak_en_en_wm_croak": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-wm+croak",
+			"desc": "meSpeak-EN-WM+CROAK"
+		},
+		"mespeak_en_en_wm_whisper": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-wm+whisper",
+			"desc": "meSpeak-EN-WM+WHISPER"
+		},
+		"mespeak_en_en_wm_whisperf": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "en/en-wm+whisperf",
+			"desc": "meSpeak-EN-WM+WHISPERF"
+		},
+		"mespeak_en_en_wm_klatt": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-wm+klatt",
+			"desc": "meSpeak-EN-WM+KLATT"
+		},
+		"mespeak_en_en_wm_klatt2": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-wm+klatt2",
+			"desc": "meSpeak-EN-WM+KLATT2"
+		},
+		"mespeak_en_en_wm_klatt3": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "en/en-wm+klatt3",
+			"desc": "meSpeak-EN-WM+KLATT3"
+		},
+		"mespeak_eo": {
+			"country": "eo",
+			"language": "eo",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "eo",
+			"desc": "meSpeak-EO"
+		},
+		"mespeak_eo_m1": {
+			"country": "eo",
+			"language": "eo",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "eo+m1",
+			"desc": "meSpeak-EO+M1"
+		},
+		"mespeak_eo_m2": {
+			"country": "eo",
+			"language": "eo",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "eo+m2",
+			"desc": "meSpeak-EO+M2"
+		},
+		"mespeak_eo_m3": {
+			"country": "eo",
+			"language": "eo",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "eo+m3",
+			"desc": "meSpeak-EO+M3"
+		},
+		"mespeak_eo_m4": {
+			"country": "eo",
+			"language": "eo",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "eo+m4",
+			"desc": "meSpeak-EO+M4"
+		},
+		"mespeak_eo_m5": {
+			"country": "eo",
+			"language": "eo",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "eo+m5",
+			"desc": "meSpeak-EO+M5"
+		},
+		"mespeak_eo_m6": {
+			"country": "eo",
+			"language": "eo",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "eo+m6",
+			"desc": "meSpeak-EO+M6"
+		},
+		"mespeak_eo_m7": {
+			"country": "eo",
+			"language": "eo",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "eo+m7",
+			"desc": "meSpeak-EO+M7"
+		},
+		"mespeak_eo_f1": {
+			"country": "eo",
+			"language": "eo",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "eo+f1",
+			"desc": "meSpeak-EO+F1"
+		},
+		"mespeak_eo_f2": {
+			"country": "eo",
+			"language": "eo",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "eo+f2",
+			"desc": "meSpeak-EO+F2"
+		},
+		"mespeak_eo_f3": {
+			"country": "eo",
+			"language": "eo",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "eo+f3",
+			"desc": "meSpeak-EO+F3"
+		},
+		"mespeak_eo_f4": {
+			"country": "eo",
+			"language": "eo",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "eo+f4",
+			"desc": "meSpeak-EO+F4"
+		},
+		"mespeak_eo_f5": {
+			"country": "eo",
+			"language": "eo",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "eo+f5",
+			"desc": "meSpeak-EO+F5"
+		},
+		"mespeak_eo_croak": {
+			"country": "eo",
+			"language": "eo",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "eo+croak",
+			"desc": "meSpeak-EO+CROAK"
+		},
+		"mespeak_eo_whisper": {
+			"country": "eo",
+			"language": "eo",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "eo+whisper",
+			"desc": "meSpeak-EO+WHISPER"
+		},
+		"mespeak_eo_whisperf": {
+			"country": "eo",
+			"language": "eo",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "eo+whisperf",
+			"desc": "meSpeak-EO+WHISPERF"
+		},
+		"mespeak_eo_klatt": {
+			"country": "eo",
+			"language": "eo",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "eo+klatt",
+			"desc": "meSpeak-EO+KLATT"
+		},
+		"mespeak_eo_klatt2": {
+			"country": "eo",
+			"language": "eo",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "eo+klatt2",
+			"desc": "meSpeak-EO+KLATT2"
+		},
+		"mespeak_eo_klatt3": {
+			"country": "eo",
+			"language": "eo",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "eo+klatt3",
+			"desc": "meSpeak-EO+KLATT3"
+		},
+		"mespeak_es": {
+			"country": "ES",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es",
+			"desc": "meSpeak-ES"
+		},
+		"mespeak_es_m1": {
+			"country": "ES",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es+m1",
+			"desc": "meSpeak-ES+M1"
+		},
+		"mespeak_es_m2": {
+			"country": "ES",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es+m2",
+			"desc": "meSpeak-ES+M2"
+		},
+		"mespeak_es_m3": {
+			"country": "ES",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es+m3",
+			"desc": "meSpeak-ES+M3"
+		},
+		"mespeak_es_m4": {
+			"country": "ES",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es+m4",
+			"desc": "meSpeak-ES+M4"
+		},
+		"mespeak_es_m5": {
+			"country": "ES",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es+m5",
+			"desc": "meSpeak-ES+M5"
+		},
+		"mespeak_es_m6": {
+			"country": "ES",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es+m6",
+			"desc": "meSpeak-ES+M6"
+		},
+		"mespeak_es_m7": {
+			"country": "ES",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es+m7",
+			"desc": "meSpeak-ES+M7"
+		},
+		"mespeak_es_f1": {
+			"country": "ES",
+			"language": "es",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "es+f1",
+			"desc": "meSpeak-ES+F1"
+		},
+		"mespeak_es_f2": {
+			"country": "ES",
+			"language": "es",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "es+f2",
+			"desc": "meSpeak-ES+F2"
+		},
+		"mespeak_es_f3": {
+			"country": "ES",
+			"language": "es",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "es+f3",
+			"desc": "meSpeak-ES+F3"
+		},
+		"mespeak_es_f4": {
+			"country": "ES",
+			"language": "es",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "es+f4",
+			"desc": "meSpeak-ES+F4"
+		},
+		"mespeak_es_f5": {
+			"country": "ES",
+			"language": "es",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "es+f5",
+			"desc": "meSpeak-ES+F5"
+		},
+		"mespeak_es_croak": {
+			"country": "ES",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es+croak",
+			"desc": "meSpeak-ES+CROAK"
+		},
+		"mespeak_es_whisper": {
+			"country": "ES",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es+whisper",
+			"desc": "meSpeak-ES+WHISPER"
+		},
+		"mespeak_es_whisperf": {
+			"country": "ES",
+			"language": "es",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "es+whisperf",
+			"desc": "meSpeak-ES+WHISPERF"
+		},
+		"mespeak_es_klatt": {
+			"country": "ES",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es+klatt",
+			"desc": "meSpeak-ES+KLATT"
+		},
+		"mespeak_es_klatt2": {
+			"country": "ES",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es+klatt2",
+			"desc": "meSpeak-ES+KLATT2"
+		},
+		"mespeak_es_klatt3": {
+			"country": "ES",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es+klatt3",
+			"desc": "meSpeak-ES+KLATT3"
+		},
+		"mespeak_es_la": {
+			"country": "MX",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es-la",
+			"desc": "meSpeak-ES-LA"
+		},
+		"mespeak_es_la_m1": {
+			"country": "MX",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es-la+m1",
+			"desc": "meSpeak-ES-LA+M1"
+		},
+		"mespeak_es_la_m2": {
+			"country": "MX",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es-la+m2",
+			"desc": "meSpeak-ES-LA+M2"
+		},
+		"mespeak_es_la_m3": {
+			"country": "MX",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es-la+m3",
+			"desc": "meSpeak-ES-LA+M3"
+		},
+		"mespeak_es_la_m4": {
+			"country": "MX",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es-la+m4",
+			"desc": "meSpeak-ES-LA+M4"
+		},
+		"mespeak_es_la_m5": {
+			"country": "MX",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es-la+m5",
+			"desc": "meSpeak-ES-LA+M5"
+		},
+		"mespeak_es_la_m6": {
+			"country": "MX",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es-la+m6",
+			"desc": "meSpeak-ES-LA+M6"
+		},
+		"mespeak_es_la_m7": {
+			"country": "MX",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es-la+m7",
+			"desc": "meSpeak-ES-LA+M7"
+		},
+		"mespeak_es_la_f1": {
+			"country": "MX",
+			"language": "es",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "es-la+f1",
+			"desc": "meSpeak-ES-LA+F1"
+		},
+		"mespeak_es_la_f2": {
+			"country": "MX",
+			"language": "es",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "es-la+f2",
+			"desc": "meSpeak-ES-LA+F2"
+		},
+		"mespeak_es_la_f3": {
+			"country": "MX",
+			"language": "es",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "es-la+f3",
+			"desc": "meSpeak-ES-LA+F3"
+		},
+		"mespeak_es_la_f4": {
+			"country": "MX",
+			"language": "es",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "es-la+f4",
+			"desc": "meSpeak-ES-LA+F4"
+		},
+		"mespeak_es_la_f5": {
+			"country": "MX",
+			"language": "es",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "es-la+f5",
+			"desc": "meSpeak-ES-LA+F5"
+		},
+		"mespeak_es_la_croak": {
+			"country": "MX",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es-la+croak",
+			"desc": "meSpeak-ES-LA+CROAK"
+		},
+		"mespeak_es_la_whisper": {
+			"country": "MX",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es-la+whisper",
+			"desc": "meSpeak-ES-LA+WHISPER"
+		},
+		"mespeak_es_la_whisperf": {
+			"country": "MX",
+			"language": "es",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "es-la+whisperf",
+			"desc": "meSpeak-ES-LA+WHISPERF"
+		},
+		"mespeak_es_la_klatt": {
+			"country": "MX",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es-la+klatt",
+			"desc": "meSpeak-ES-LA+KLATT"
+		},
+		"mespeak_es_la_klatt2": {
+			"country": "MX",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es-la+klatt2",
+			"desc": "meSpeak-ES-LA+KLATT2"
+		},
+		"mespeak_es_la_klatt3": {
+			"country": "MX",
+			"language": "es",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "es-la+klatt3",
+			"desc": "meSpeak-ES-LA+KLATT3"
+		},
+		"mespeak_fi": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fi",
+			"desc": "meSpeak-FI"
+		},
+		"mespeak_fi_m1": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fi+m1",
+			"desc": "meSpeak-FI+M1"
+		},
+		"mespeak_fi_m2": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fi+m2",
+			"desc": "meSpeak-FI+M2"
+		},
+		"mespeak_fi_m3": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fi+m3",
+			"desc": "meSpeak-FI+M3"
+		},
+		"mespeak_fi_m4": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fi+m4",
+			"desc": "meSpeak-FI+M4"
+		},
+		"mespeak_fi_m5": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fi+m5",
+			"desc": "meSpeak-FI+M5"
+		},
+		"mespeak_fi_m6": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fi+m6",
+			"desc": "meSpeak-FI+M6"
+		},
+		"mespeak_fi_m7": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fi+m7",
+			"desc": "meSpeak-FI+M7"
+		},
+		"mespeak_fi_f1": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "fi+f1",
+			"desc": "meSpeak-FI+F1"
+		},
+		"mespeak_fi_f2": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "fi+f2",
+			"desc": "meSpeak-FI+F2"
+		},
+		"mespeak_fi_f3": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "fi+f3",
+			"desc": "meSpeak-FI+F3"
+		},
+		"mespeak_fi_f4": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "fi+f4",
+			"desc": "meSpeak-FI+F4"
+		},
+		"mespeak_fi_f5": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "fi+f5",
+			"desc": "meSpeak-FI+F5"
+		},
+		"mespeak_fi_croak": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fi+croak",
+			"desc": "meSpeak-FI+CROAK"
+		},
+		"mespeak_fi_whisper": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fi+whisper",
+			"desc": "meSpeak-FI+WHISPER"
+		},
+		"mespeak_fi_whisperf": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "fi+whisperf",
+			"desc": "meSpeak-FI+WHISPERF"
+		},
+		"mespeak_fi_klatt": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fi+klatt",
+			"desc": "meSpeak-FI+KLATT"
+		},
+		"mespeak_fi_klatt2": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fi+klatt2",
+			"desc": "meSpeak-FI+KLATT2"
+		},
+		"mespeak_fi_klatt3": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fi+klatt3",
+			"desc": "meSpeak-FI+KLATT3"
+		},
+		"mespeak_fr": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fr",
+			"desc": "meSpeak-FR"
+		},
+		"mespeak_fr_m1": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fr+m1",
+			"desc": "meSpeak-FR+M1"
+		},
+		"mespeak_fr_m2": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fr+m2",
+			"desc": "meSpeak-FR+M2"
+		},
+		"mespeak_fr_m3": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fr+m3",
+			"desc": "meSpeak-FR+M3"
+		},
+		"mespeak_fr_m4": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fr+m4",
+			"desc": "meSpeak-FR+M4"
+		},
+		"mespeak_fr_m5": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fr+m5",
+			"desc": "meSpeak-FR+M5"
+		},
+		"mespeak_fr_m6": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fr+m6",
+			"desc": "meSpeak-FR+M6"
+		},
+		"mespeak_fr_m7": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fr+m7",
+			"desc": "meSpeak-FR+M7"
+		},
+		"mespeak_fr_f1": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "fr+f1",
+			"desc": "meSpeak-FR+F1"
+		},
+		"mespeak_fr_f2": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "fr+f2",
+			"desc": "meSpeak-FR+F2"
+		},
+		"mespeak_fr_f3": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "fr+f3",
+			"desc": "meSpeak-FR+F3"
+		},
+		"mespeak_fr_f4": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "fr+f4",
+			"desc": "meSpeak-FR+F4"
+		},
+		"mespeak_fr_f5": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "fr+f5",
+			"desc": "meSpeak-FR+F5"
+		},
+		"mespeak_fr_croak": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fr+croak",
+			"desc": "meSpeak-FR+CROAK"
+		},
+		"mespeak_fr_whisper": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fr+whisper",
+			"desc": "meSpeak-FR+WHISPER"
+		},
+		"mespeak_fr_whisperf": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "fr+whisperf",
+			"desc": "meSpeak-FR+WHISPERF"
+		},
+		"mespeak_fr_klatt": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fr+klatt",
+			"desc": "meSpeak-FR+KLATT"
+		},
+		"mespeak_fr_klatt2": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fr+klatt2",
+			"desc": "meSpeak-FR+KLATT2"
+		},
+		"mespeak_fr_klatt3": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "fr+klatt3",
+			"desc": "meSpeak-FR+KLATT3"
+		},
+		"mespeak_hu": {
+			"country": "hu",
+			"language": "hu",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "hu",
+			"desc": "meSpeak-HU"
+		},
+		"mespeak_hu_m1": {
+			"country": "hu",
+			"language": "hu",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "hu+m1",
+			"desc": "meSpeak-HU+M1"
+		},
+		"mespeak_hu_m2": {
+			"country": "hu",
+			"language": "hu",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "hu+m2",
+			"desc": "meSpeak-HU+M2"
+		},
+		"mespeak_hu_m3": {
+			"country": "hu",
+			"language": "hu",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "hu+m3",
+			"desc": "meSpeak-HU+M3"
+		},
+		"mespeak_hu_m4": {
+			"country": "hu",
+			"language": "hu",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "hu+m4",
+			"desc": "meSpeak-HU+M4"
+		},
+		"mespeak_hu_m5": {
+			"country": "hu",
+			"language": "hu",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "hu+m5",
+			"desc": "meSpeak-HU+M5"
+		},
+		"mespeak_hu_m6": {
+			"country": "hu",
+			"language": "hu",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "hu+m6",
+			"desc": "meSpeak-HU+M6"
+		},
+		"mespeak_hu_m7": {
+			"country": "hu",
+			"language": "hu",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "hu+m7",
+			"desc": "meSpeak-HU+M7"
+		},
+		"mespeak_hu_f1": {
+			"country": "hu",
+			"language": "hu",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "hu+f1",
+			"desc": "meSpeak-HU+F1"
+		},
+		"mespeak_hu_f2": {
+			"country": "hu",
+			"language": "hu",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "hu+f2",
+			"desc": "meSpeak-HU+F2"
+		},
+		"mespeak_hu_f3": {
+			"country": "hu",
+			"language": "hu",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "hu+f3",
+			"desc": "meSpeak-HU+F3"
+		},
+		"mespeak_hu_f4": {
+			"country": "hu",
+			"language": "hu",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "hu+f4",
+			"desc": "meSpeak-HU+F4"
+		},
+		"mespeak_hu_f5": {
+			"country": "hu",
+			"language": "hu",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "hu+f5",
+			"desc": "meSpeak-HU+F5"
+		},
+		"mespeak_hu_croak": {
+			"country": "hu",
+			"language": "hu",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "hu+croak",
+			"desc": "meSpeak-HU+CROAK"
+		},
+		"mespeak_hu_whisper": {
+			"country": "hu",
+			"language": "hu",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "hu+whisper",
+			"desc": "meSpeak-HU+WHISPER"
+		},
+		"mespeak_hu_whisperf": {
+			"country": "hu",
+			"language": "hu",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "hu+whisperf",
+			"desc": "meSpeak-HU+WHISPERF"
+		},
+		"mespeak_hu_klatt": {
+			"country": "hu",
+			"language": "hu",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "hu+klatt",
+			"desc": "meSpeak-HU+KLATT"
+		},
+		"mespeak_hu_klatt2": {
+			"country": "hu",
+			"language": "hu",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "hu+klatt2",
+			"desc": "meSpeak-HU+KLATT2"
+		},
+		"mespeak_hu_klatt3": {
+			"country": "hu",
+			"language": "hu",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "hu+klatt3",
+			"desc": "meSpeak-HU+KLATT3"
+		},
+		"mespeak_it": {
+			"country": "it",
+			"language": "it",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "it",
+			"desc": "meSpeak-IT"
+		},
+		"mespeak_it_m1": {
+			"country": "it",
+			"language": "it",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "it+m1",
+			"desc": "meSpeak-IT+M1"
+		},
+		"mespeak_it_m2": {
+			"country": "it",
+			"language": "it",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "it+m2",
+			"desc": "meSpeak-IT+M2"
+		},
+		"mespeak_it_m3": {
+			"country": "it",
+			"language": "it",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "it+m3",
+			"desc": "meSpeak-IT+M3"
+		},
+		"mespeak_it_m4": {
+			"country": "it",
+			"language": "it",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "it+m4",
+			"desc": "meSpeak-IT+M4"
+		},
+		"mespeak_it_m5": {
+			"country": "it",
+			"language": "it",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "it+m5",
+			"desc": "meSpeak-IT+M5"
+		},
+		"mespeak_it_m6": {
+			"country": "it",
+			"language": "it",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "it+m6",
+			"desc": "meSpeak-IT+M6"
+		},
+		"mespeak_it_m7": {
+			"country": "it",
+			"language": "it",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "it+m7",
+			"desc": "meSpeak-IT+M7"
+		},
+		"mespeak_it_f1": {
+			"country": "it",
+			"language": "it",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "it+f1",
+			"desc": "meSpeak-IT+F1"
+		},
+		"mespeak_it_f2": {
+			"country": "it",
+			"language": "it",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "it+f2",
+			"desc": "meSpeak-IT+F2"
+		},
+		"mespeak_it_f3": {
+			"country": "it",
+			"language": "it",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "it+f3",
+			"desc": "meSpeak-IT+F3"
+		},
+		"mespeak_it_f4": {
+			"country": "it",
+			"language": "it",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "it+f4",
+			"desc": "meSpeak-IT+F4"
+		},
+		"mespeak_it_f5": {
+			"country": "it",
+			"language": "it",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "it+f5",
+			"desc": "meSpeak-IT+F5"
+		},
+		"mespeak_it_croak": {
+			"country": "it",
+			"language": "it",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "it+croak",
+			"desc": "meSpeak-IT+CROAK"
+		},
+		"mespeak_it_whisper": {
+			"country": "it",
+			"language": "it",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "it+whisper",
+			"desc": "meSpeak-IT+WHISPER"
+		},
+		"mespeak_it_whisperf": {
+			"country": "it",
+			"language": "it",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "it+whisperf",
+			"desc": "meSpeak-IT+WHISPERF"
+		},
+		"mespeak_it_klatt": {
+			"country": "it",
+			"language": "it",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "it+klatt",
+			"desc": "meSpeak-IT+KLATT"
+		},
+		"mespeak_it_klatt2": {
+			"country": "it",
+			"language": "it",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "it+klatt2",
+			"desc": "meSpeak-IT+KLATT2"
+		},
+		"mespeak_it_klatt3": {
+			"country": "it",
+			"language": "it",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "it+klatt3",
+			"desc": "meSpeak-IT+KLATT3"
+		},
+		"mespeak_kn": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "kn",
+			"desc": "meSpeak-KN"
+		},
+		"mespeak_kn_m1": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "kn+m1",
+			"desc": "meSpeak-KN+M1"
+		},
+		"mespeak_kn_m2": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "kn+m2",
+			"desc": "meSpeak-KN+M2"
+		},
+		"mespeak_kn_m3": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "kn+m3",
+			"desc": "meSpeak-KN+M3"
+		},
+		"mespeak_kn_m4": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "kn+m4",
+			"desc": "meSpeak-KN+M4"
+		},
+		"mespeak_kn_m5": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "kn+m5",
+			"desc": "meSpeak-KN+M5"
+		},
+		"mespeak_kn_m6": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "kn+m6",
+			"desc": "meSpeak-KN+M6"
+		},
+		"mespeak_kn_m7": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "kn+m7",
+			"desc": "meSpeak-KN+M7"
+		},
+		"mespeak_kn_f1": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "kn+f1",
+			"desc": "meSpeak-KN+F1"
+		},
+		"mespeak_kn_f2": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "kn+f2",
+			"desc": "meSpeak-KN+F2"
+		},
+		"mespeak_kn_f3": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "kn+f3",
+			"desc": "meSpeak-KN+F3"
+		},
+		"mespeak_kn_f4": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "kn+f4",
+			"desc": "meSpeak-KN+F4"
+		},
+		"mespeak_kn_f5": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "kn+f5",
+			"desc": "meSpeak-KN+F5"
+		},
+		"mespeak_kn_croak": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "kn+croak",
+			"desc": "meSpeak-KN+CROAK"
+		},
+		"mespeak_kn_whisper": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "kn+whisper",
+			"desc": "meSpeak-KN+WHISPER"
+		},
+		"mespeak_kn_whisperf": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "kn+whisperf",
+			"desc": "meSpeak-KN+WHISPERF"
+		},
+		"mespeak_kn_klatt": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "kn+klatt",
+			"desc": "meSpeak-KN+KLATT"
+		},
+		"mespeak_kn_klatt2": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "kn+klatt2",
+			"desc": "meSpeak-KN+KLATT2"
+		},
+		"mespeak_kn_klatt3": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "kn+klatt3",
+			"desc": "meSpeak-KN+KLATT3"
+		},
+		"mespeak_la": {
+			"country": "la",
+			"language": "la",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "la",
+			"desc": "meSpeak-LA"
+		},
+		"mespeak_la_m1": {
+			"country": "la",
+			"language": "la",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "la+m1",
+			"desc": "meSpeak-LA+M1"
+		},
+		"mespeak_la_m2": {
+			"country": "la",
+			"language": "la",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "la+m2",
+			"desc": "meSpeak-LA+M2"
+		},
+		"mespeak_la_m3": {
+			"country": "la",
+			"language": "la",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "la+m3",
+			"desc": "meSpeak-LA+M3"
+		},
+		"mespeak_la_m4": {
+			"country": "la",
+			"language": "la",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "la+m4",
+			"desc": "meSpeak-LA+M4"
+		},
+		"mespeak_la_m5": {
+			"country": "la",
+			"language": "la",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "la+m5",
+			"desc": "meSpeak-LA+M5"
+		},
+		"mespeak_la_m6": {
+			"country": "la",
+			"language": "la",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "la+m6",
+			"desc": "meSpeak-LA+M6"
+		},
+		"mespeak_la_m7": {
+			"country": "la",
+			"language": "la",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "la+m7",
+			"desc": "meSpeak-LA+M7"
+		},
+		"mespeak_la_f1": {
+			"country": "la",
+			"language": "la",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "la+f1",
+			"desc": "meSpeak-LA+F1"
+		},
+		"mespeak_la_f2": {
+			"country": "la",
+			"language": "la",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "la+f2",
+			"desc": "meSpeak-LA+F2"
+		},
+		"mespeak_la_f3": {
+			"country": "la",
+			"language": "la",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "la+f3",
+			"desc": "meSpeak-LA+F3"
+		},
+		"mespeak_la_f4": {
+			"country": "la",
+			"language": "la",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "la+f4",
+			"desc": "meSpeak-LA+F4"
+		},
+		"mespeak_la_f5": {
+			"country": "la",
+			"language": "la",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "la+f5",
+			"desc": "meSpeak-LA+F5"
+		},
+		"mespeak_la_croak": {
+			"country": "la",
+			"language": "la",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "la+croak",
+			"desc": "meSpeak-LA+CROAK"
+		},
+		"mespeak_la_whisper": {
+			"country": "la",
+			"language": "la",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "la+whisper",
+			"desc": "meSpeak-LA+WHISPER"
+		},
+		"mespeak_la_whisperf": {
+			"country": "la",
+			"language": "la",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "la+whisperf",
+			"desc": "meSpeak-LA+WHISPERF"
+		},
+		"mespeak_la_klatt": {
+			"country": "la",
+			"language": "la",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "la+klatt",
+			"desc": "meSpeak-LA+KLATT"
+		},
+		"mespeak_la_klatt2": {
+			"country": "la",
+			"language": "la",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "la+klatt2",
+			"desc": "meSpeak-LA+KLATT2"
+		},
+		"mespeak_la_klatt3": {
+			"country": "la",
+			"language": "la",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "la+klatt3",
+			"desc": "meSpeak-LA+KLATT3"
+		},
+		"mespeak_lv": {
+			"country": "lv",
+			"language": "lv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "lv",
+			"desc": "meSpeak-LV"
+		},
+		"mespeak_lv_m1": {
+			"country": "lv",
+			"language": "lv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "lv+m1",
+			"desc": "meSpeak-LV+M1"
+		},
+		"mespeak_lv_m2": {
+			"country": "lv",
+			"language": "lv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "lv+m2",
+			"desc": "meSpeak-LV+M2"
+		},
+		"mespeak_lv_m3": {
+			"country": "lv",
+			"language": "lv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "lv+m3",
+			"desc": "meSpeak-LV+M3"
+		},
+		"mespeak_lv_m4": {
+			"country": "lv",
+			"language": "lv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "lv+m4",
+			"desc": "meSpeak-LV+M4"
+		},
+		"mespeak_lv_m5": {
+			"country": "lv",
+			"language": "lv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "lv+m5",
+			"desc": "meSpeak-LV+M5"
+		},
+		"mespeak_lv_m6": {
+			"country": "lv",
+			"language": "lv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "lv+m6",
+			"desc": "meSpeak-LV+M6"
+		},
+		"mespeak_lv_m7": {
+			"country": "lv",
+			"language": "lv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "lv+m7",
+			"desc": "meSpeak-LV+M7"
+		},
+		"mespeak_lv_f1": {
+			"country": "lv",
+			"language": "lv",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "lv+f1",
+			"desc": "meSpeak-LV+F1"
+		},
+		"mespeak_lv_f2": {
+			"country": "lv",
+			"language": "lv",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "lv+f2",
+			"desc": "meSpeak-LV+F2"
+		},
+		"mespeak_lv_f3": {
+			"country": "lv",
+			"language": "lv",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "lv+f3",
+			"desc": "meSpeak-LV+F3"
+		},
+		"mespeak_lv_f4": {
+			"country": "lv",
+			"language": "lv",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "lv+f4",
+			"desc": "meSpeak-LV+F4"
+		},
+		"mespeak_lv_f5": {
+			"country": "lv",
+			"language": "lv",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "lv+f5",
+			"desc": "meSpeak-LV+F5"
+		},
+		"mespeak_lv_croak": {
+			"country": "lv",
+			"language": "lv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "lv+croak",
+			"desc": "meSpeak-LV+CROAK"
+		},
+		"mespeak_lv_whisper": {
+			"country": "lv",
+			"language": "lv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "lv+whisper",
+			"desc": "meSpeak-LV+WHISPER"
+		},
+		"mespeak_lv_whisperf": {
+			"country": "lv",
+			"language": "lv",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "lv+whisperf",
+			"desc": "meSpeak-LV+WHISPERF"
+		},
+		"mespeak_lv_klatt": {
+			"country": "lv",
+			"language": "lv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "lv+klatt",
+			"desc": "meSpeak-LV+KLATT"
+		},
+		"mespeak_lv_klatt2": {
+			"country": "lv",
+			"language": "lv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "lv+klatt2",
+			"desc": "meSpeak-LV+KLATT2"
+		},
+		"mespeak_lv_klatt3": {
+			"country": "lv",
+			"language": "lv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "lv+klatt3",
+			"desc": "meSpeak-LV+KLATT3"
+		},
+		"mespeak_nl": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "nl",
+			"desc": "meSpeak-NL"
+		},
+		"mespeak_nl_m1": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "nl+m1",
+			"desc": "meSpeak-NL+M1"
+		},
+		"mespeak_nl_m2": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "nl+m2",
+			"desc": "meSpeak-NL+M2"
+		},
+		"mespeak_nl_m3": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "nl+m3",
+			"desc": "meSpeak-NL+M3"
+		},
+		"mespeak_nl_m4": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "nl+m4",
+			"desc": "meSpeak-NL+M4"
+		},
+		"mespeak_nl_m5": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "nl+m5",
+			"desc": "meSpeak-NL+M5"
+		},
+		"mespeak_nl_m6": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "nl+m6",
+			"desc": "meSpeak-NL+M6"
+		},
+		"mespeak_nl_m7": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "nl+m7",
+			"desc": "meSpeak-NL+M7"
+		},
+		"mespeak_nl_f1": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "nl+f1",
+			"desc": "meSpeak-NL+F1"
+		},
+		"mespeak_nl_f2": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "nl+f2",
+			"desc": "meSpeak-NL+F2"
+		},
+		"mespeak_nl_f3": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "nl+f3",
+			"desc": "meSpeak-NL+F3"
+		},
+		"mespeak_nl_f4": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "nl+f4",
+			"desc": "meSpeak-NL+F4"
+		},
+		"mespeak_nl_f5": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "nl+f5",
+			"desc": "meSpeak-NL+F5"
+		},
+		"mespeak_nl_croak": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "nl+croak",
+			"desc": "meSpeak-NL+CROAK"
+		},
+		"mespeak_nl_whisper": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "nl+whisper",
+			"desc": "meSpeak-NL+WHISPER"
+		},
+		"mespeak_nl_whisperf": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "nl+whisperf",
+			"desc": "meSpeak-NL+WHISPERF"
+		},
+		"mespeak_nl_klatt": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "nl+klatt",
+			"desc": "meSpeak-NL+KLATT"
+		},
+		"mespeak_nl_klatt2": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "nl+klatt2",
+			"desc": "meSpeak-NL+KLATT2"
+		},
+		"mespeak_nl_klatt3": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "nl+klatt3",
+			"desc": "meSpeak-NL+KLATT3"
+		},
+		"mespeak_pl": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pl",
+			"desc": "meSpeak-PL"
+		},
+		"mespeak_pl_m1": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pl+m1",
+			"desc": "meSpeak-PL+M1"
+		},
+		"mespeak_pl_m2": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pl+m2",
+			"desc": "meSpeak-PL+M2"
+		},
+		"mespeak_pl_m3": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pl+m3",
+			"desc": "meSpeak-PL+M3"
+		},
+		"mespeak_pl_m4": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pl+m4",
+			"desc": "meSpeak-PL+M4"
+		},
+		"mespeak_pl_m5": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pl+m5",
+			"desc": "meSpeak-PL+M5"
+		},
+		"mespeak_pl_m6": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pl+m6",
+			"desc": "meSpeak-PL+M6"
+		},
+		"mespeak_pl_m7": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pl+m7",
+			"desc": "meSpeak-PL+M7"
+		},
+		"mespeak_pl_f1": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "pl+f1",
+			"desc": "meSpeak-PL+F1"
+		},
+		"mespeak_pl_f2": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "pl+f2",
+			"desc": "meSpeak-PL+F2"
+		},
+		"mespeak_pl_f3": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "pl+f3",
+			"desc": "meSpeak-PL+F3"
+		},
+		"mespeak_pl_f4": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "pl+f4",
+			"desc": "meSpeak-PL+F4"
+		},
+		"mespeak_pl_f5": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "pl+f5",
+			"desc": "meSpeak-PL+F5"
+		},
+		"mespeak_pl_croak": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pl+croak",
+			"desc": "meSpeak-PL+CROAK"
+		},
+		"mespeak_pl_whisper": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pl+whisper",
+			"desc": "meSpeak-PL+WHISPER"
+		},
+		"mespeak_pl_whisperf": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "pl+whisperf",
+			"desc": "meSpeak-PL+WHISPERF"
+		},
+		"mespeak_pl_klatt": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pl+klatt",
+			"desc": "meSpeak-PL+KLATT"
+		},
+		"mespeak_pl_klatt2": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pl+klatt2",
+			"desc": "meSpeak-PL+KLATT2"
+		},
+		"mespeak_pl_klatt3": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pl+klatt3",
+			"desc": "meSpeak-PL+KLATT3"
+		},
+		"mespeak_pt": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt",
+			"desc": "meSpeak-PT"
+		},
+		"mespeak_pt_m1": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt+m1",
+			"desc": "meSpeak-PT+M1"
+		},
+		"mespeak_pt_m2": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt+m2",
+			"desc": "meSpeak-PT+M2"
+		},
+		"mespeak_pt_m3": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt+m3",
+			"desc": "meSpeak-PT+M3"
+		},
+		"mespeak_pt_m4": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt+m4",
+			"desc": "meSpeak-PT+M4"
+		},
+		"mespeak_pt_m5": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt+m5",
+			"desc": "meSpeak-PT+M5"
+		},
+		"mespeak_pt_m6": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt+m6",
+			"desc": "meSpeak-PT+M6"
+		},
+		"mespeak_pt_m7": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt+m7",
+			"desc": "meSpeak-PT+M7"
+		},
+		"mespeak_pt_f1": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "pt+f1",
+			"desc": "meSpeak-PT+F1"
+		},
+		"mespeak_pt_f2": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "pt+f2",
+			"desc": "meSpeak-PT+F2"
+		},
+		"mespeak_pt_f3": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "pt+f3",
+			"desc": "meSpeak-PT+F3"
+		},
+		"mespeak_pt_f4": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "pt+f4",
+			"desc": "meSpeak-PT+F4"
+		},
+		"mespeak_pt_f5": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "pt+f5",
+			"desc": "meSpeak-PT+F5"
+		},
+		"mespeak_pt_croak": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt+croak",
+			"desc": "meSpeak-PT+CROAK"
+		},
+		"mespeak_pt_whisper": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt+whisper",
+			"desc": "meSpeak-PT+WHISPER"
+		},
+		"mespeak_pt_whisperf": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "pt+whisperf",
+			"desc": "meSpeak-PT+WHISPERF"
+		},
+		"mespeak_pt_klatt": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt+klatt",
+			"desc": "meSpeak-PT+KLATT"
+		},
+		"mespeak_pt_klatt2": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt+klatt2",
+			"desc": "meSpeak-PT+KLATT2"
+		},
+		"mespeak_pt_klatt3": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt+klatt3",
+			"desc": "meSpeak-PT+KLATT3"
+		},
+		"mespeak_pt_pt": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt-pt",
+			"desc": "meSpeak-PT-PT"
+		},
+		"mespeak_pt_pt_m1": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt-pt+m1",
+			"desc": "meSpeak-PT-PT+M1"
+		},
+		"mespeak_pt_pt_m2": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt-pt+m2",
+			"desc": "meSpeak-PT-PT+M2"
+		},
+		"mespeak_pt_pt_m3": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt-pt+m3",
+			"desc": "meSpeak-PT-PT+M3"
+		},
+		"mespeak_pt_pt_m4": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt-pt+m4",
+			"desc": "meSpeak-PT-PT+M4"
+		},
+		"mespeak_pt_pt_m5": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt-pt+m5",
+			"desc": "meSpeak-PT-PT+M5"
+		},
+		"mespeak_pt_pt_m6": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt-pt+m6",
+			"desc": "meSpeak-PT-PT+M6"
+		},
+		"mespeak_pt_pt_m7": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt-pt+m7",
+			"desc": "meSpeak-PT-PT+M7"
+		},
+		"mespeak_pt_pt_f1": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "pt-pt+f1",
+			"desc": "meSpeak-PT-PT+F1"
+		},
+		"mespeak_pt_pt_f2": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "pt-pt+f2",
+			"desc": "meSpeak-PT-PT+F2"
+		},
+		"mespeak_pt_pt_f3": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "pt-pt+f3",
+			"desc": "meSpeak-PT-PT+F3"
+		},
+		"mespeak_pt_pt_f4": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "pt-pt+f4",
+			"desc": "meSpeak-PT-PT+F4"
+		},
+		"mespeak_pt_pt_f5": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "pt-pt+f5",
+			"desc": "meSpeak-PT-PT+F5"
+		},
+		"mespeak_pt_pt_croak": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt-pt+croak",
+			"desc": "meSpeak-PT-PT+CROAK"
+		},
+		"mespeak_pt_pt_whisper": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt-pt+whisper",
+			"desc": "meSpeak-PT-PT+WHISPER"
+		},
+		"mespeak_pt_pt_whisperf": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "pt-pt+whisperf",
+			"desc": "meSpeak-PT-PT+WHISPERF"
+		},
+		"mespeak_pt_pt_klatt": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt-pt+klatt",
+			"desc": "meSpeak-PT-PT+KLATT"
+		},
+		"mespeak_pt_pt_klatt2": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt-pt+klatt2",
+			"desc": "meSpeak-PT-PT+KLATT2"
+		},
+		"mespeak_pt_pt_klatt3": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "pt-pt+klatt3",
+			"desc": "meSpeak-PT-PT+KLATT3"
+		},
+		"mespeak_ro": {
+			"country": "ro",
+			"language": "ro",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ro",
+			"desc": "meSpeak-RO"
+		},
+		"mespeak_ro_m1": {
+			"country": "ro",
+			"language": "ro",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ro+m1",
+			"desc": "meSpeak-RO+M1"
+		},
+		"mespeak_ro_m2": {
+			"country": "ro",
+			"language": "ro",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ro+m2",
+			"desc": "meSpeak-RO+M2"
+		},
+		"mespeak_ro_m3": {
+			"country": "ro",
+			"language": "ro",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ro+m3",
+			"desc": "meSpeak-RO+M3"
+		},
+		"mespeak_ro_m4": {
+			"country": "ro",
+			"language": "ro",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ro+m4",
+			"desc": "meSpeak-RO+M4"
+		},
+		"mespeak_ro_m5": {
+			"country": "ro",
+			"language": "ro",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ro+m5",
+			"desc": "meSpeak-RO+M5"
+		},
+		"mespeak_ro_m6": {
+			"country": "ro",
+			"language": "ro",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ro+m6",
+			"desc": "meSpeak-RO+M6"
+		},
+		"mespeak_ro_m7": {
+			"country": "ro",
+			"language": "ro",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ro+m7",
+			"desc": "meSpeak-RO+M7"
+		},
+		"mespeak_ro_f1": {
+			"country": "ro",
+			"language": "ro",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "ro+f1",
+			"desc": "meSpeak-RO+F1"
+		},
+		"mespeak_ro_f2": {
+			"country": "ro",
+			"language": "ro",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "ro+f2",
+			"desc": "meSpeak-RO+F2"
+		},
+		"mespeak_ro_f3": {
+			"country": "ro",
+			"language": "ro",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "ro+f3",
+			"desc": "meSpeak-RO+F3"
+		},
+		"mespeak_ro_f4": {
+			"country": "ro",
+			"language": "ro",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "ro+f4",
+			"desc": "meSpeak-RO+F4"
+		},
+		"mespeak_ro_f5": {
+			"country": "ro",
+			"language": "ro",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "ro+f5",
+			"desc": "meSpeak-RO+F5"
+		},
+		"mespeak_ro_croak": {
+			"country": "ro",
+			"language": "ro",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ro+croak",
+			"desc": "meSpeak-RO+CROAK"
+		},
+		"mespeak_ro_whisper": {
+			"country": "ro",
+			"language": "ro",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ro+whisper",
+			"desc": "meSpeak-RO+WHISPER"
+		},
+		"mespeak_ro_whisperf": {
+			"country": "ro",
+			"language": "ro",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "ro+whisperf",
+			"desc": "meSpeak-RO+WHISPERF"
+		},
+		"mespeak_ro_klatt": {
+			"country": "ro",
+			"language": "ro",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ro+klatt",
+			"desc": "meSpeak-RO+KLATT"
+		},
+		"mespeak_ro_klatt2": {
+			"country": "ro",
+			"language": "ro",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ro+klatt2",
+			"desc": "meSpeak-RO+KLATT2"
+		},
+		"mespeak_ro_klatt3": {
+			"country": "ro",
+			"language": "ro",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "ro+klatt3",
+			"desc": "meSpeak-RO+KLATT3"
+		},
+		"mespeak_sk": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sk",
+			"desc": "meSpeak-SK"
+		},
+		"mespeak_sk_m1": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sk+m1",
+			"desc": "meSpeak-SK+M1"
+		},
+		"mespeak_sk_m2": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sk+m2",
+			"desc": "meSpeak-SK+M2"
+		},
+		"mespeak_sk_m3": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sk+m3",
+			"desc": "meSpeak-SK+M3"
+		},
+		"mespeak_sk_m4": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sk+m4",
+			"desc": "meSpeak-SK+M4"
+		},
+		"mespeak_sk_m5": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sk+m5",
+			"desc": "meSpeak-SK+M5"
+		},
+		"mespeak_sk_m6": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sk+m6",
+			"desc": "meSpeak-SK+M6"
+		},
+		"mespeak_sk_m7": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sk+m7",
+			"desc": "meSpeak-SK+M7"
+		},
+		"mespeak_sk_f1": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "sk+f1",
+			"desc": "meSpeak-SK+F1"
+		},
+		"mespeak_sk_f2": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "sk+f2",
+			"desc": "meSpeak-SK+F2"
+		},
+		"mespeak_sk_f3": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "sk+f3",
+			"desc": "meSpeak-SK+F3"
+		},
+		"mespeak_sk_f4": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "sk+f4",
+			"desc": "meSpeak-SK+F4"
+		},
+		"mespeak_sk_f5": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "sk+f5",
+			"desc": "meSpeak-SK+F5"
+		},
+		"mespeak_sk_croak": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sk+croak",
+			"desc": "meSpeak-SK+CROAK"
+		},
+		"mespeak_sk_whisper": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sk+whisper",
+			"desc": "meSpeak-SK+WHISPER"
+		},
+		"mespeak_sk_whisperf": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "sk+whisperf",
+			"desc": "meSpeak-SK+WHISPERF"
+		},
+		"mespeak_sk_klatt": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sk+klatt",
+			"desc": "meSpeak-SK+KLATT"
+		},
+		"mespeak_sk_klatt2": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sk+klatt2",
+			"desc": "meSpeak-SK+KLATT2"
+		},
+		"mespeak_sk_klatt3": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sk+klatt3",
+			"desc": "meSpeak-SK+KLATT3"
+		},
+		"mespeak_sv": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sv",
+			"desc": "meSpeak-SV"
+		},
+		"mespeak_sv_m1": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sv+m1",
+			"desc": "meSpeak-SV+M1"
+		},
+		"mespeak_sv_m2": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sv+m2",
+			"desc": "meSpeak-SV+M2"
+		},
+		"mespeak_sv_m3": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sv+m3",
+			"desc": "meSpeak-SV+M3"
+		},
+		"mespeak_sv_m4": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sv+m4",
+			"desc": "meSpeak-SV+M4"
+		},
+		"mespeak_sv_m5": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sv+m5",
+			"desc": "meSpeak-SV+M5"
+		},
+		"mespeak_sv_m6": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sv+m6",
+			"desc": "meSpeak-SV+M6"
+		},
+		"mespeak_sv_m7": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sv+m7",
+			"desc": "meSpeak-SV+M7"
+		},
+		"mespeak_sv_f1": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "sv+f1",
+			"desc": "meSpeak-SV+F1"
+		},
+		"mespeak_sv_f2": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "sv+f2",
+			"desc": "meSpeak-SV+F2"
+		},
+		"mespeak_sv_f3": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "sv+f3",
+			"desc": "meSpeak-SV+F3"
+		},
+		"mespeak_sv_f4": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "sv+f4",
+			"desc": "meSpeak-SV+F4"
+		},
+		"mespeak_sv_f5": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "sv+f5",
+			"desc": "meSpeak-SV+F5"
+		},
+		"mespeak_sv_croak": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sv+croak",
+			"desc": "meSpeak-SV+CROAK"
+		},
+		"mespeak_sv_whisper": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sv+whisper",
+			"desc": "meSpeak-SV+WHISPER"
+		},
+		"mespeak_sv_whisperf": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "sv+whisperf",
+			"desc": "meSpeak-SV+WHISPERF"
+		},
+		"mespeak_sv_klatt": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sv+klatt",
+			"desc": "meSpeak-SV+KLATT"
+		},
+		"mespeak_sv_klatt2": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sv+klatt2",
+			"desc": "meSpeak-SV+KLATT2"
+		},
+		"mespeak_sv_klatt3": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "sv+klatt3",
+			"desc": "meSpeak-SV+KLATT3"
+		},
+		"mespeak_tr": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "tr",
+			"desc": "meSpeak-TR"
+		},
+		"mespeak_tr_m1": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "tr+m1",
+			"desc": "meSpeak-TR+M1"
+		},
+		"mespeak_tr_m2": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "tr+m2",
+			"desc": "meSpeak-TR+M2"
+		},
+		"mespeak_tr_m3": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "tr+m3",
+			"desc": "meSpeak-TR+M3"
+		},
+		"mespeak_tr_m4": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "tr+m4",
+			"desc": "meSpeak-TR+M4"
+		},
+		"mespeak_tr_m5": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "tr+m5",
+			"desc": "meSpeak-TR+M5"
+		},
+		"mespeak_tr_m6": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "tr+m6",
+			"desc": "meSpeak-TR+M6"
+		},
+		"mespeak_tr_m7": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "tr+m7",
+			"desc": "meSpeak-TR+M7"
+		},
+		"mespeak_tr_f1": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "tr+f1",
+			"desc": "meSpeak-TR+F1"
+		},
+		"mespeak_tr_f2": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "tr+f2",
+			"desc": "meSpeak-TR+F2"
+		},
+		"mespeak_tr_f3": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "tr+f3",
+			"desc": "meSpeak-TR+F3"
+		},
+		"mespeak_tr_f4": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "tr+f4",
+			"desc": "meSpeak-TR+F4"
+		},
+		"mespeak_tr_f5": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "tr+f5",
+			"desc": "meSpeak-TR+F5"
+		},
+		"mespeak_tr_croak": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "tr+croak",
+			"desc": "meSpeak-TR+CROAK"
+		},
+		"mespeak_tr_whisper": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "tr+whisper",
+			"desc": "meSpeak-TR+WHISPER"
+		},
+		"mespeak_tr_whisperf": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "tr+whisperf",
+			"desc": "meSpeak-TR+WHISPERF"
+		},
+		"mespeak_tr_klatt": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "tr+klatt",
+			"desc": "meSpeak-TR+KLATT"
+		},
+		"mespeak_tr_klatt2": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "tr+klatt2",
+			"desc": "meSpeak-TR+KLATT2"
+		},
+		"mespeak_tr_klatt3": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "tr+klatt3",
+			"desc": "meSpeak-TR+KLATT3"
+		},
+		"mespeak_zh": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh",
+			"desc": "meSpeak-ZH"
+		},
+		"mespeak_zh_m1": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh+m1",
+			"desc": "meSpeak-ZH+M1"
+		},
+		"mespeak_zh_m2": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh+m2",
+			"desc": "meSpeak-ZH+M2"
+		},
+		"mespeak_zh_m3": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh+m3",
+			"desc": "meSpeak-ZH+M3"
+		},
+		"mespeak_zh_m4": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh+m4",
+			"desc": "meSpeak-ZH+M4"
+		},
+		"mespeak_zh_m5": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh+m5",
+			"desc": "meSpeak-ZH+M5"
+		},
+		"mespeak_zh_m6": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh+m6",
+			"desc": "meSpeak-ZH+M6"
+		},
+		"mespeak_zh_m7": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh+m7",
+			"desc": "meSpeak-ZH+M7"
+		},
+		"mespeak_zh_f1": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "zh+f1",
+			"desc": "meSpeak-ZH+F1"
+		},
+		"mespeak_zh_f2": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "zh+f2",
+			"desc": "meSpeak-ZH+F2"
+		},
+		"mespeak_zh_f3": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "zh+f3",
+			"desc": "meSpeak-ZH+F3"
+		},
+		"mespeak_zh_f4": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "zh+f4",
+			"desc": "meSpeak-ZH+F4"
+		},
+		"mespeak_zh_f5": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "zh+f5",
+			"desc": "meSpeak-ZH+F5"
+		},
+		"mespeak_zh_croak": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh+croak",
+			"desc": "meSpeak-ZH+CROAK"
+		},
+		"mespeak_zh_whisper": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh+whisper",
+			"desc": "meSpeak-ZH+WHISPER"
+		},
+		"mespeak_zh_whisperf": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "zh+whisperf",
+			"desc": "meSpeak-ZH+WHISPERF"
+		},
+		"mespeak_zh_klatt": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh+klatt",
+			"desc": "meSpeak-ZH+KLATT"
+		},
+		"mespeak_zh_klatt2": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh+klatt2",
+			"desc": "meSpeak-ZH+KLATT2"
+		},
+		"mespeak_zh_klatt3": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh+klatt3",
+			"desc": "meSpeak-ZH+KLATT3"
+		},
+		"mespeak_zh_yue": {
+			"country": "HK",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh-yue",
+			"desc": "meSpeak-ZH-YUE"
+		},
+		"mespeak_zh_yue_m1": {
+			"country": "HK",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh-yue+m1",
+			"desc": "meSpeak-ZH-YUE+M1"
+		},
+		"mespeak_zh_yue_m2": {
+			"country": "HK",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh-yue+m2",
+			"desc": "meSpeak-ZH-YUE+M2"
+		},
+		"mespeak_zh_yue_m3": {
+			"country": "HK",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh-yue+m3",
+			"desc": "meSpeak-ZH-YUE+M3"
+		},
+		"mespeak_zh_yue_m4": {
+			"country": "HK",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh-yue+m4",
+			"desc": "meSpeak-ZH-YUE+M4"
+		},
+		"mespeak_zh_yue_m5": {
+			"country": "HK",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh-yue+m5",
+			"desc": "meSpeak-ZH-YUE+M5"
+		},
+		"mespeak_zh_yue_m6": {
+			"country": "HK",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh-yue+m6",
+			"desc": "meSpeak-ZH-YUE+M6"
+		},
+		"mespeak_zh_yue_m7": {
+			"country": "HK",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh-yue+m7",
+			"desc": "meSpeak-ZH-YUE+M7"
+		},
+		"mespeak_zh_yue_f1": {
+			"country": "HK",
+			"language": "zh",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "zh-yue+f1",
+			"desc": "meSpeak-ZH-YUE+F1"
+		},
+		"mespeak_zh_yue_f2": {
+			"country": "HK",
+			"language": "zh",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "zh-yue+f2",
+			"desc": "meSpeak-ZH-YUE+F2"
+		},
+		"mespeak_zh_yue_f3": {
+			"country": "HK",
+			"language": "zh",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "zh-yue+f3",
+			"desc": "meSpeak-ZH-YUE+F3"
+		},
+		"mespeak_zh_yue_f4": {
+			"country": "HK",
+			"language": "zh",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "zh-yue+f4",
+			"desc": "meSpeak-ZH-YUE+F4"
+		},
+		"mespeak_zh_yue_f5": {
+			"country": "HK",
+			"language": "zh",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "zh-yue+f5",
+			"desc": "meSpeak-ZH-YUE+F5"
+		},
+		"mespeak_zh_yue_croak": {
+			"country": "HK",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh-yue+croak",
+			"desc": "meSpeak-ZH-YUE+CROAK"
+		},
+		"mespeak_zh_yue_whisper": {
+			"country": "HK",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh-yue+whisper",
+			"desc": "meSpeak-ZH-YUE+WHISPER"
+		},
+		"mespeak_zh_yue_whisperf": {
+			"country": "HK",
+			"language": "zh",
+			"gender": "F",
+			"source": "mespeak",
+			"arg": "zh-yue+whisperf",
+			"desc": "meSpeak-ZH-YUE+WHISPERF"
+		},
+		"mespeak_zh_yue_klatt": {
+			"country": "HK",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh-yue+klatt",
+			"desc": "meSpeak-ZH-YUE+KLATT"
+		},
+		"mespeak_zh_yue_klatt2": {
+			"country": "HK",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh-yue+klatt2",
+			"desc": "meSpeak-ZH-YUE+KLATT2"
+		},
+		"mespeak_zh_yue_klatt3": {
+			"country": "HK",
+			"language": "zh",
+			"gender": "M",
+			"source": "mespeak",
+			"arg": "zh-yue+klatt3",
+			"desc": "meSpeak-ZH-YUE+KLATT3"
+		},
 		"julieold": {
 			"country": "US",
 			"language": "en",

@@ -5,6 +5,7 @@ import { Readable } from "stream";
 import { URLSearchParams } from "url";
 import { brotliDecompress } from "zlib";
 import crypto from "crypto";
+import { speakMeSpeak } from "../utils/mespeakLoader";
 
 export default function processVoice( voiceName: string, text: string ): Promise<Buffer | Readable> {
 	return new Promise(async (resolve, reject) => {
@@ -15,18 +16,23 @@ export default function processVoice( voiceName: string, text: string ): Promise
 		try {
 			switch (voice.source) {
 				case "acapela": {
-					const q = new URLSearchParams({ voice: voice.arg, text: text, output: "stream", type: "mp3", samplerate: 22050, token: "bd8b22e3e5ebbaa05ea0055aec4e16c357c29486", }).toString();
-					https.get({ hostname: "acapela-cloud.com", path: `/api/command/?${q}`, headers: { "Host": "acapela-cloud.com", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:107.0) Gecko/20100101 Firefox/107.0", "Referer": "https://www.acapela-group.com", "Origin": "https://www.acapela-group.com" } }, (res) => {
-						if (res.statusCode !== 200) {
-							return reject(`Acapela cloud error: ${res.statusCode}. Token might be expired.`);
-						}
-						resolve(res);
+					const headers = { "User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0", Referer: "https://www.acapela-group.com", Origin: "https://www.acapela-group.com" };
+					const synthesize = (token: string) => {
+						const query = new URLSearchParams({ voice: voice.arg, text, output: "stream", type: "mp3", samplerate: "22050", token }).toString();
+						https.get({ hostname: "acapela-cloud.com", path: `/api/command/?${query}`, headers: { Host: "acapela-cloud.com", ...headers } }, (res) => res.statusCode !== 200 ? reject(`Acapela cloud error: ${res.statusCode}`) : resolve(res)).on("error", reject);
+					};
+					if ((process as any).acapelaToken) return synthesize((process as any).acapelaToken);
+					https.get({ hostname: "www.acapela-group.com", path: "/wp-json/acapela/v1/get_accldcfg", headers }, (configRes) => {
+						if (configRes.statusCode !== 200) return reject(`Acapela config error: ${configRes.statusCode}`);
+						let data = "";
+						configRes.on("data", (chunk) => data += chunk);
+						configRes.on("end", () => { try { synthesize((process as any).acapelaToken = JSON.parse(data).token); } catch { reject("Acapela config error"); } });
 					}).on("error", reject);
 					break;
 				}
 				case "baidu": {
 					const q = new URLSearchParams({ lan: voice.arg, text: text, spd: "5", source: "web", }).toString();
-					https.get({ hostname: "fanyi.baidu.com", path: `/gettts?${q}`, headers: { "User-Agent": "Mozilla/5.0", "Referer": "https://fanyi.baidu.com" } }, (audioRes) => {
+					https.get({ hostname: "fanyi.baidu.com", path: `/gettts?${q}`, headers: { "User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0", "Referer": "https://fanyi.baidu.com" } }, (audioRes) => {
 						if (audioRes.statusCode !== 200) {
 							return reject(`Baidu error: ${audioRes.statusCode}`);
 						}
@@ -110,6 +116,10 @@ export default function processVoice( voiceName: string, text: string ): Promise
 						}
 						resolve(audioRes);
 					}).on("error", (e) => reject(`Network error: ${e.message}`));
+					break;
+				}
+				case "mespeak": {
+					fileUtil.convertToMp3(Readable.from(speakMeSpeak(voice.arg, text)), "wav").then(resolve).catch(reject);
 					break;
 				}
 				case "neospeechold": {
@@ -197,7 +207,7 @@ export default function processVoice( voiceName: string, text: string ): Promise
 				}
 				case "readloud": {
 					const body = new URLSearchParams({ but1: text, butS: 0, butP: 0, butPauses: 0, butt0: "Submit" }).toString();
-					const headers = { "User-Agent": "Mozilla/5.0", Referer: "https://readloud.net", Origin: "https://readloud.net" };
+					const headers = { "User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0", Referer: "https://readloud.net", Origin: "https://readloud.net" };
 					const req = https.request({ hostname: "readloud.net",  path: encodeURI(voice.arg),  method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded", ...headers } }, (r) => {
 						if (r.statusCode !== 200) return reject(`HTTP ${r.statusCode}`);
 						let html = "";
@@ -286,7 +296,7 @@ export default function processVoice( voiceName: string, text: string ): Promise
 					const req = https.get({
 						hostname: "cache-a.oddcast.com",
 						path: `/tts/genB.php?${q}`,
-						headers: { "Referer": "https://www.oddcast.com/", "Origin": "https://www.oddcast.com", "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/110.0.0.0 Safari/537.36", "Accept": "*/*" }
+						headers: { "Referer": "https://www.oddcast.com/", "Origin": "https://www.oddcast.com", "User-Agent": "Mozilla/5.0 (X11; Linux x86_64; rv:162.0) Gecko/20100101 Firefox/162.0", "Accept": "*/*" }
 					}, (audioRes) => {
 						if (audioRes.statusCode !== 200) {
 							return reject(`Vocalware error: ${audioRes.statusCode}`);
