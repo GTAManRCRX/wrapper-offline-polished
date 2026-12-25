@@ -37,6 +37,6 @@ export function speakMeSpeak(voiceArg: string, text: string): Buffer {
 	if (!meSpeak.isVoiceLoaded(voiceId)) { loadedVoices.add(voiceFile); meSpeak.loadVoice(path.join(baseDir, "voices", ...voiceFile.split("/")) + ".json"); }
 	const mapKey = langToMap[voiceId];
 	const normalized = voiceId === "tr" ? text.replace(/İ/g, "i").replace(/I/g, "ı").toLowerCase() : text.toLowerCase();
-	const cleanText = voiceId === "fr" ? text.replace(/œ/gi, "oe") : mapKey ? normalized.replace(/[^\x00-\xFF]/g, (char) => charMaps[mapKey][char] ?? char) : text;
+	const cleanText = voiceId === "fr" ? text.replace(/œ/gi, "oe").replace(/Ÿ/g, "ÿ") : mapKey ? normalized.replace(/[^\x00-\xFF]/g, (char) => charMaps[mapKey][char] ?? char) : text;
 	return Buffer.from(meSpeak.speak(cleanText, { voice: voiceId, rawdata: true, ...(variant ? { variant } : {}) }));
 }
