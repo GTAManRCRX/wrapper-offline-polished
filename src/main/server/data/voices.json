@@ -14,7 +14,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Leila22k_HQ",
-			"desc": "Leila"
+			"desc": "Leila (Acapela)"
 		},
 		"mehdi22k": {
 			"country": "SA",
@@ -38,7 +38,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Laia22k_HQ",
-			"desc": "Laia"
+			"desc": "Laia (Acapela)"
 		},
 		"lulu22k": {
 			"country": "zh",
@@ -54,7 +54,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Eliska22k_HQ",
-			"desc": "Eliska"
+			"desc": "Eliska (Acapela)"
 		},
 		"mette22k": {
 			"country": "da",
@@ -126,7 +126,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Sofie22k_HQ",
-			"desc": "Sofie"
+			"desc": "Sofie (Acapela)"
 		},
 		"zoe22k": {
 			"country": "BE",
@@ -182,7 +182,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Tessabtob22k_HQ",
-			"desc": "Tessa"
+			"desc": "Tessa (Acapela)"
 		},
 		"tessatransport22k": {
 			"country": "nl",
@@ -206,7 +206,7 @@
 			"gender": "M",
 			"source": "acapela",
 			"arg": "Nizar22k_HQ",
-			"desc": "Nizar"
+			"desc": "Nizar (Acapela)"
 		},
 		"liam22k": {
 			"country": "AU",
@@ -265,7 +265,7 @@
 			"desc": "Victoria (Acapela)"
 		},
 		"deepa22k": {
-			"country": "IN",
+			"country": "hi",
 			"language": "en",
 			"gender": "F",
 			"source": "acapela",
@@ -273,12 +273,12 @@
 			"desc": "Deepa"
 		},
 		"vidhienglish22k": {
-			"country": "IN",
+			"country": "hi",
 			"language": "en",
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Vidhienglish22k_HQ",
-			"desc": "Vidhi"
+			"desc": "Vidhi (Acapela)"
 		},
 		"nizareng22k": {
 			"country": "GB",
@@ -286,7 +286,7 @@
 			"gender": "M",
 			"source": "acapela",
 			"arg": "Nizareng22k_HQ",
-			"desc": "Nizar"
+			"desc": "Nizar (Acapela)"
 		},
 		"archie22k": {
 			"country": "GB",
@@ -382,7 +382,7 @@
 			"gender": "M",
 			"source": "acapela",
 			"arg": "Graham22k_HQ",
-			"desc": "Graham"
+			"desc": "Graham (Acapela)"
 		},
 		"harry22k": {
 			"country": "GB",
@@ -542,7 +542,7 @@
 			"gender": "M",
 			"source": "acapela",
 			"arg": "EmilioEnglish22k_HQ",
-			"desc": "Emilio"
+			"desc": "Emilio (Acapela)"
 		},
 		"faelena22k": {
 			"country": "US",
@@ -614,7 +614,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Laura22k_HQ",
-			"desc": "Laura"
+			"desc": "Laura (Acapela)"
 		},
 		"lily22k": {
 			"country": "US",
@@ -638,7 +638,7 @@
 			"gender": "M",
 			"source": "acapela",
 			"arg": "Malik22k_HQ",
-			"desc": "Malik"
+			"desc": "Malik (Acapela)"
 		},
 		"micah22k": {
 			"country": "US",
@@ -686,7 +686,7 @@
 			"gender": "M",
 			"source": "acapela",
 			"arg": "Saul22k_HQ",
-			"desc": "Saul"
+			"desc": "Saul (Acapela)"
 		},
 		"scott22k": {
 			"country": "US",
@@ -718,7 +718,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Taylor22k_HQ",
-			"desc": "Taylor"
+			"desc": "Taylor (Acapela)"
 		},
 		"tiana22k": {
 			"country": "US",
@@ -734,7 +734,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Tracy22k_HQ",
-			"desc": "Tracy"
+			"desc": "Tracy (Acapela)"
 		},
 		"valeriaenglish22k": {
 			"country": "US",
@@ -742,7 +742,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "ValeriaEnglish22k_HQ",
-			"desc": "Valeria"
+			"desc": "Valeria (Acapela)"
 		},
 		"will22k": {
 			"country": "US",
@@ -814,7 +814,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Hanna22k_HQ",
-			"desc": "Hanna"
+			"desc": "Hanna (Acapela)"
 		},
 		"hanus22k": {
 			"country": "fo",
@@ -830,7 +830,7 @@
 			"gender": "M",
 			"source": "acapela",
 			"arg": "Einar22k_HQ",
-			"desc": "Einar"
+			"desc": "Einar (Acapela)"
 		},
 		"eva22k": {
 			"country": "fo",
@@ -862,7 +862,7 @@
 			"gender": "M",
 			"source": "acapela",
 			"arg": "Karl22k_HQ",
-			"desc": "Einar"
+			"desc": "Einar (Acapela)"
 		},
 		"katrina22k": {
 			"country": "fo",
@@ -926,7 +926,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Alice22k_HQ",
-			"desc": "Alice"
+			"desc": "Alice (Acapela)"
 		},
 		"anais22k": {
 			"country": "FR",
@@ -1014,7 +1014,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "TaylorFrench22k_NT",
-			"desc": "Taylor"
+			"desc": "Taylor (Acapela)"
 		},
 		"elise22k": {
 			"country": "FR",
@@ -1030,7 +1030,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Julie22k_HQ",
-			"desc": "Julie"
+			"desc": "Julie (Acapela)"
 		},
 		"manon22k": {
 			"country": "FR",
@@ -1094,7 +1094,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "TaylorGerman22k_NT",
-			"desc": "Taylor"
+			"desc": "Taylor (Acapela)"
 		},
 		"claudia22k": {
 			"country": "DE",
@@ -1102,7 +1102,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Claudia22k_HQ",
-			"desc": "Claudia"
+			"desc": "Claudia (Acapela)"
 		},
 		"claudiasmile22k": {
 			"country": "DE",
@@ -1118,7 +1118,7 @@
 			"gender": "M",
 			"source": "acapela",
 			"arg": "Finn22k_HQ",
-			"desc": "Finn"
+			"desc": "Finn (Acapela)"
 		},
 		"jonas22k": {
 			"country": "DE",
@@ -1158,7 +1158,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Leonie22k_HQ",
-			"desc": "Leonie"
+			"desc": "Leonie (Acapela)"
 		},
 		"mathilda22k": {
 			"country": "DE",
@@ -1209,12 +1209,12 @@
 			"desc": "Dimitris (Sad)"
 		},
 		"vidhi22k": {
-			"country": "IN",
+			"country": "hi",
 			"language": "hi",
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Vidhi22k_HQ",
-			"desc": "Vidhi"
+			"desc": "Vidhi (Acapela)"
 		},
 		"alessio22k": {
 			"country": "it",
@@ -1246,7 +1246,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "TaylorItalian22k_NT",
-			"desc": "Taylor"
+			"desc": "Taylor (Acapela)"
 		},
 		"chiara22k": {
 			"country": "it",
@@ -1302,7 +1302,7 @@
 			"gender": "M",
 			"source": "acapela",
 			"arg": "Elias22k_HQ",
-			"desc": "Elias"
+			"desc": "Elias (Acapela)"
 		},
 		"emilie22k": {
 			"country": "no",
@@ -1310,7 +1310,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Emilie22k_HQ",
-			"desc": "Emilie"
+			"desc": "Emilie (Acapela)"
 		},
 		"ida22k": {
 			"country": "no",
@@ -1318,7 +1318,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Ida22k_HQ",
-			"desc": "Ida"
+			"desc": "Ida (Acapela)"
 		},
 		"kari22k": {
 			"country": "no",
@@ -1406,7 +1406,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Isabel22k_HQ",
-			"desc": "Isabel"
+			"desc": "Isabel (Acapela)"
 		},
 		"rui22k": {
 			"country": "PT",
@@ -1422,7 +1422,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Gabriela22k_HQ",
-			"desc": "Gabriela"
+			"desc": "Gabriela (Acapela)"
 		},
 		"marcia22k": {
 			"country": "BR",
@@ -1454,7 +1454,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Lena22k_HQ",
-			"desc": "Lena"
+			"desc": "Lena (Acapela)"
 		},
 		"elle_nt22k": {
 			"country": "no",
@@ -1494,7 +1494,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Elenabtob22k_HQ",
-			"desc": "Elena"
+			"desc": "Elena (Acapela)"
 		},
 		"taylorspanish22k": {
 			"country": "ES",
@@ -1518,7 +1518,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Maria22k_HQ",
-			"desc": "Maria"
+			"desc": "Maria (Acapela)"
 		},
 		"carlos22k": {
 			"country": "US",
@@ -1558,7 +1558,7 @@
 			"gender": "M",
 			"source": "acapela",
 			"arg": "Emilio22k_HQ",
-			"desc": "Emilio"
+			"desc": "Emilio (Acapela)"
 		},
 		"taylorusspanish22k": {
 			"country": "US",
@@ -1590,7 +1590,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Valeria22k_HQ",
-			"desc": "Valeria"
+			"desc": "Valeria (Acapela)"
 		},
 		"taylorswedish22k": {
 			"country": "sv",
@@ -1598,7 +1598,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "TaylorSwedish22k_NT",
-			"desc": "Taylor"
+			"desc": "Taylor (Acapela)"
 		},
 		"elin22k": {
 			"country": "sv",
@@ -1614,7 +1614,7 @@
 			"gender": "M",
 			"source": "acapela",
 			"arg": "Emil22k_HQ",
-			"desc": "Emil"
+			"desc": "Emil (Acapela)"
 		},
 		"emma22k": {
 			"country": "sv",
@@ -1622,7 +1622,7 @@
 			"gender": "F",
 			"source": "acapela",
 			"arg": "Emma22k_HQ",
-			"desc": "Emma"
+			"desc": "Emma (Acapela)"
 		},
 		"erik22k": {
 			"country": "sv",
@@ -1630,7 +1630,7 @@
 			"gender": "M",
 			"source": "acapela",
 			"arg": "Erik22k_HQ",
-			"desc": "Erik"
+			"desc": "Erik (Acapela)"
 		},
 		"filip22k": {
 			"country": "sv",
@@ -1638,7 +1638,7 @@
 			"gender": "M",
 			"source": "acapela",
 			"arg": "Filip22k_HQ",
-			"desc": "Filip"
+			"desc": "Filip (Acapela)"
 		},
 		"freja22k": {
 			"country": "sv",
@@ -1734,7 +1734,7 @@
 			"gender": "M",
 			"source": "bing",
 			"arg": "af-ZA-WillemNeural",
-			"desc": "Willem"
+			"desc": "Willem (Azure)"
 		},
 		"ar-AE-FatimaNeural": {
 			"country": "ae",
@@ -1854,7 +1854,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "ca-ES-JoanaNeural",
-			"desc": "Joana"
+			"desc": "Joana (Azure)"
 		},
 		"ca-ES-EnricNeural": {
 			"country": "ca",
@@ -1950,7 +1950,7 @@
 			"gender": "M",
 			"source": "bing",
 			"arg": "de-CH-JanNeural",
-			"desc": "Jan"
+			"desc": "Jan (Azure)"
 		},
 		"de-DE-KatjaNeural": {
 			"country": "de",
@@ -1990,7 +1990,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "de-DE-ElkeNeural",
-			"desc": "Elke"
+			"desc": "Elke (Azure)"
 		},
 		"de-DE-GiselaNeural": {
 			"country": "de",
@@ -2022,7 +2022,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "de-DE-MajaNeural",
-			"desc": "Maja"
+			"desc": "Maja (Azure)"
 		},
 		"de-DE-TanjaNeural": {
 			"country": "de",
@@ -2190,7 +2190,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "en-AU-KimNeural",
-			"desc": "Kim"
+			"desc": "Kim (Azure)"
 		},
 		"en-AU-NeilNeural": {
 			"country": "AU",
@@ -2206,7 +2206,7 @@
 			"gender": "M",
 			"source": "bing",
 			"arg": "en-AU-TimNeural",
-			"desc": "Tim"
+			"desc": "Tim (Azure)"
 		},
 		"en-AU-TinaNeural": {
 			"country": "AU",
@@ -2222,7 +2222,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "en-CA-ClaraNeural",
-			"desc": "Clara"
+			"desc": "Clara (Azure)"
 		},
 		"en-CA-LiamNeural": {
 			"country": "CA",
@@ -2278,7 +2278,7 @@
 			"gender": "M",
 			"source": "bing",
 			"arg": "en-GB-ThomasNeural",
-			"desc": "Thomas"
+			"desc": "Thomas (Azure)"
 		},
 		"en-GB-AbbiNeural": {
 			"country": "GB",
@@ -2350,7 +2350,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "en-GB-AdaMultilingualNeural",
-			"desc": "Ada"
+			"desc": "Ada (Azure)"
 		},
 		"en-GB-OllieNeural": {
 			"country": "GB",
@@ -2366,7 +2366,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "en-HK-YanNeural",
-			"desc": "Yan"
+			"desc": "Yan (Azure)"
 		},
 		"en-HK-SamNeural": {
 			"country": "HK",
@@ -2393,7 +2393,7 @@
 			"desc": "Connor"
 		},
 		"en-IN-NeerjaNeural": {
-			"country": "IN",
+			"country": "hi",
 			"language": "en",
 			"gender": "F",
 			"source": "bing",
@@ -2401,7 +2401,7 @@
 			"desc": "Neerja"
 		},
 		"en-IN-PrabhatNeural": {
-			"country": "IN",
+			"country": "hi",
 			"language": "en",
 			"gender": "M",
 			"source": "bing",
@@ -2409,7 +2409,7 @@
 			"desc": "Prabhat"
 		},
 		"en-IN-AaravNeural": {
-			"country": "IN",
+			"country": "hi",
 			"language": "en",
 			"gender": "M",
 			"source": "bing",
@@ -2417,7 +2417,7 @@
 			"desc": "Aarav"
 		},
 		"en-IN-AashiNeural": {
-			"country": "IN",
+			"country": "hi",
 			"language": "en",
 			"gender": "F",
 			"source": "bing",
@@ -2425,7 +2425,7 @@
 			"desc": "Aashi"
 		},
 		"en-IN-AartiNeural": {
-			"country": "IN",
+			"country": "hi",
 			"language": "en",
 			"gender": "F",
 			"source": "bing",
@@ -2433,7 +2433,7 @@
 			"desc": "Aarti"
 		},
 		"en-IN-ArjunNeural": {
-			"country": "IN",
+			"country": "hi",
 			"language": "en",
 			"gender": "M",
 			"source": "bing",
@@ -2441,7 +2441,7 @@
 			"desc": "Arjun"
 		},
 		"en-IN-AnanyaNeural": {
-			"country": "IN",
+			"country": "hi",
 			"language": "en",
 			"gender": "F",
 			"source": "bing",
@@ -2449,15 +2449,15 @@
 			"desc": "Ananya"
 		},
 		"en-IN-KavyaNeural": {
-			"country": "IN",
+			"country": "hi",
 			"language": "en",
 			"gender": "F",
 			"source": "bing",
 			"arg": "en-IN-KavyaNeural",
-			"desc": "Kavya"
+			"desc": "Kavya (Azure)"
 		},
 		"en-IN-KunalNeural": {
-			"country": "IN",
+			"country": "hi",
 			"language": "en",
 			"gender": "M",
 			"source": "bing",
@@ -2465,7 +2465,7 @@
 			"desc": "Kunal"
 		},
 		"en-IN-RehaanNeural": {
-			"country": "IN",
+			"country": "hi",
 			"language": "en",
 			"gender": "M",
 			"source": "bing",
@@ -2510,7 +2510,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "en-SG-LunaNeural",
-			"desc": "Luna (Singapore)"
+			"desc": "Luna (Azure)"
 		},
 		"en-SG-WayneNeural": {
 			"country": "SG",
@@ -2574,7 +2574,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "en-US-SaraNeural",
-			"desc": "Sara"
+			"desc": "Sara (Azure)"
 		},
 		"en-US-TonyNeural": {
 			"country": "US",
@@ -2662,7 +2662,7 @@
 			"gender": "M",
 			"source": "bing",
 			"arg": "en-US-JacobNeural",
-			"desc": "Jacob"
+			"desc": "Jacob (Azure)"
 		},
 		"en-US-KaiNeural": {
 			"country": "US",
@@ -2694,7 +2694,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "en-US-MonicaNeural",
-			"desc": "Monica"
+			"desc": "Monica (Azure)"
 		},
 		"en-US-RogerNeural": {
 			"country": "US",
@@ -2814,7 +2814,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "es-CL-CatalinaNeural",
-			"desc": "Catalina"
+			"desc": "Catalina (Azure)"
 		},
 		"es-CL-LorenzoNeural": {
 			"country": "CL",
@@ -2878,7 +2878,7 @@
 			"gender": "M",
 			"source": "bing",
 			"arg": "es-ES-DarioNeural",
-			"desc": "Dario"
+			"desc": "Dario (Azure)"
 		},
 		"es-ES-EliasNeural": {
 			"country": "ES",
@@ -2886,7 +2886,7 @@
 			"gender": "M",
 			"source": "bing",
 			"arg": "es-ES-EliasNeural",
-			"desc": "Elias"
+			"desc": "Elias (Azure)"
 		},
 		"es-ES-EstrellaNeural": {
 			"country": "ES",
@@ -2910,7 +2910,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "es-ES-LaiaNeural",
-			"desc": "Laia"
+			"desc": "Laia (Azure)"
 		},
 		"es-ES-LiaNeural": {
 			"country": "ES",
@@ -2934,7 +2934,7 @@
 			"gender": "M",
 			"source": "bing",
 			"arg": "es-ES-SaulNeural",
-			"desc": "Saul"
+			"desc": "Saul (Azure)"
 		},
 		"es-ES-TeoNeural": {
 			"country": "ES",
@@ -3014,7 +3014,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "es-MX-BeatrizNeural",
-			"desc": "Beatriz"
+			"desc": "Beatriz (Azure)"
 		},
 		"es-MX-CandelaNeural": {
 			"country": "MX",
@@ -3086,7 +3086,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "es-MX-NuriaNeural",
-			"desc": "Nuria"
+			"desc": "Nuria (Azure)"
 		},
 		"es-MX-PelayoNeural": {
 			"country": "MX",
@@ -3334,7 +3334,7 @@
 			"gender": "M",
 			"source": "bing",
 			"arg": "fr-FR-ClaudeNeural",
-			"desc": "Claude"
+			"desc": "Claude (Azure)"
 		},
 		"fr-FR-JeromeNeural": {
 			"country": "FR",
@@ -3457,7 +3457,7 @@
 			"desc": "Avri"
 		},
 		"hi-IN-SwaraNeural": {
-			"country": "IN",
+			"country": "hi",
 			"language": "hi",
 			"gender": "F",
 			"source": "bing",
@@ -3465,7 +3465,7 @@
 			"desc": "Swara"
 		},
 		"hi-IN-MadhurNeural": {
-			"country": "IN",
+			"country": "hi",
 			"language": "hi",
 			"gender": "M",
 			"source": "bing",
@@ -3526,7 +3526,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "is-IS-GudrunNeural",
-			"desc": "Gudrun"
+			"desc": "Gudrun (Azure)"
 		},
 		"is-IS-GunnarNeural": {
 			"country": "is",
@@ -3550,7 +3550,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "it-IT-IsabellaNeural",
-			"desc": "Isabella"
+			"desc": "Isabella (Azure)"
 		},
 		"it-IT-DiegoNeural": {
 			"country": "it",
@@ -3854,7 +3854,7 @@
 			"gender": "M",
 			"source": "bing",
 			"arg": "lv-LV-NilsNeural",
-			"desc": "Nils"
+			"desc": "Nils (Azure)"
 		},
 		"ml-IN-SobhanaNeural": {
 			"country": "ml",
@@ -3886,7 +3886,7 @@
 			"gender": "M",
 			"source": "bing",
 			"arg": "mr-IN-ManoharNeural",
-			"desc": "Manohar"
+			"desc": "Manohar (Azure)"
 		},
 		"ms-MY-YasminNeural": {
 			"country": "ms",
@@ -3918,7 +3918,7 @@
 			"gender": "M",
 			"source": "bing",
 			"arg": "nb-NO-FinnNeural",
-			"desc": "Finn"
+			"desc": "Finn (Azure)"
 		},
 		"nb-NO-IselinNeural": {
 			"country": "no",
@@ -3942,7 +3942,7 @@
 			"gender": "M",
 			"source": "bing",
 			"arg": "nl-BE-ArnaudNeural",
-			"desc": "Arnaud"
+			"desc": "Arnaud (Azure)"
 		},
 		"nl-NL-FennaNeural": {
 			"country": "nl",
@@ -3998,7 +3998,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "pt-BR-FranciscaNeural",
-			"desc": "Francisca"
+			"desc": "Francisca (Azure)"
 		},
 		"pt-BR-AntonioNeural": {
 			"country": "BR",
@@ -4014,7 +4014,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "pt-BR-BrendaNeural",
-			"desc": "Brenda"
+			"desc": "Brenda (Azure)"
 		},
 		"pt-BR-DonatoNeural": {
 			"country": "BR",
@@ -4038,7 +4038,7 @@
 			"gender": "M",
 			"source": "bing",
 			"arg": "pt-BR-FabioNeural",
-			"desc": "Fabio"
+			"desc": "Fabio (Azure)"
 		},
 		"pt-BR-GiovannaNeural": {
 			"country": "BR",
@@ -4062,7 +4062,7 @@
 			"gender": "M",
 			"source": "bing",
 			"arg": "pt-BR-JulioNeural",
-			"desc": "Julio"
+			"desc": "Julio (Azure)"
 		},
 		"pt-BR-LeilaNeural": {
 			"country": "BR",
@@ -4070,7 +4070,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "pt-BR-LeilaNeural",
-			"desc": "Leila"
+			"desc": "Leila (Azure)"
 		},
 		"pt-BR-LeticiaNeural": {
 			"country": "BR",
@@ -4086,7 +4086,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "pt-BR-ManuelaNeural",
-			"desc": "Manuela"
+			"desc": "Manuela (Azure)"
 		},
 		"pt-BR-NicolauNeural": {
 			"country": "BR",
@@ -4166,7 +4166,7 @@
 			"gender": "M",
 			"source": "bing",
 			"arg": "ro-RO-EmilNeural",
-			"desc": "Emil"
+			"desc": "Emil (Azure)"
 		},
 		"ru-RU-SvetlanaNeural": {
 			"country": "ru",
@@ -4214,7 +4214,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "sl-SI-PetraNeural",
-			"desc": "Petra"
+			"desc": "Petra (Azure)"
 		},
 		"sl-SI-RokNeural": {
 			"country": "sl",
@@ -4246,7 +4246,7 @@
 			"gender": "F",
 			"source": "bing",
 			"arg": "sv-SE-SofieNeural",
-			"desc": "Sofie"
+			"desc": "Sofie (Azure)"
 		},
 		"sv-SE-MattiasNeural": {
 			"country": "sv",
@@ -4329,7 +4329,7 @@
 			"desc": "Anbu"
 		},
 		"te-IN-ShrutiNeural": {
-			"country": "IN",
+			"country": "hi",
 			"language": "te",
 			"gender": "F",
 			"source": "bing",
@@ -4337,7 +4337,7 @@
 			"desc": "Shruti"
 		},
 		"te-IN-MohanNeural": {
-			"country": "IN",
+			"country": "hi",
 			"language": "te",
 			"gender": "M",
 			"source": "bing",
@@ -4784,13 +4784,237 @@
 			"arg": "zh-TW-HsiaoYuNeural",
 			"desc": "HsiaoYu"
 		},
+		"Allison": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "cepstral",
+			"arg": "Allison",
+			"desc": "Allison (Cepstral)"
+		},
+		"Amy": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "cepstral",
+			"arg": "Amy",
+			"desc": "Amy (Cepstral)"
+		},
+		"Belle": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "cepstral",
+			"arg": "Belle",
+			"desc": "Belle"
+		},
+		"Callie": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "cepstral",
+			"arg": "Callie",
+			"desc": "Callie"
+		},
+		"Charlie": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "cepstral",
+			"arg": "Charlie",
+			"desc": "Charlie"
+		},
+		"Dallas": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "cepstral",
+			"arg": "Dallas",
+			"desc": "Dallas"
+		},
+		"Damien": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "cepstral",
+			"arg": "Damien",
+			"desc": "Damien"
+		},
+		"David": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "cepstral",
+			"arg": "David",
+			"desc": "David"
+		},
+		"Diane": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "cepstral",
+			"arg": "Diane",
+			"desc": "Diane"
+		},
+		"Duchess": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "cepstral",
+			"arg": "Duchess",
+			"desc": "Duchess"
+		},
+		"Duncan": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "cepstral",
+			"arg": "Duncan",
+			"desc": "Duncan (Cepstral)"
+		},
+		"Emily": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "cepstral",
+			"arg": "Emily",
+			"desc": "Emily (Cepstral)"
+		},
+		"Linda": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "cepstral",
+			"arg": "Linda",
+			"desc": "Linda (Cepstral)"
+		},
+		"Robin": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "cepstral",
+			"arg": "Robin",
+			"desc": "Robin"
+		},
+		"Shouty": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "cepstral",
+			"arg": "Shouty",
+			"desc": "Shouty"
+		},
+		"Walter": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "cepstral",
+			"arg": "Walter",
+			"desc": "Walter"
+		},
+		"William": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "cepstral",
+			"arg": "William",
+			"desc": "William (Cepstral)"
+		},
+		"Whispery": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "cepstral",
+			"arg": "Whispery",
+			"desc": "Whispery"
+		},
+		"Lawrence": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "cepstral",
+			"arg": "Lawrence",
+			"desc": "Lawrence"
+		},
+		"Millie": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "cepstral",
+			"arg": "Millie",
+			"desc": "Millie"
+		},
+		"Alejandra": {
+			"country": "MX",
+			"language": "es",
+			"gender": "F",
+			"source": "cepstral",
+			"arg": "Alejandra",
+			"desc": "Alejandra (Cepstral)"
+		},
+		"Miguel": {
+			"country": "MX",
+			"language": "es",
+			"gender": "M",
+			"source": "cepstral",
+			"arg": "Miguel",
+			"desc": "Miguel (Cepstral)"
+		},
+		"Jean-Pierre": {
+			"country": "CA",
+			"language": "fr",
+			"gender": "M",
+			"source": "cepstral",
+			"arg": "Jean-Pierre",
+			"desc": "Jean-Pierre"
+		},
+		"Isabelle": {
+			"country": "CA",
+			"language": "fr",
+			"gender": "F",
+			"source": "cepstral",
+			"arg": "Isabelle",
+			"desc": "Isabelle"
+		},
+		"Katrin": {
+			"country": "DE",
+			"language": "de",
+			"gender": "F",
+			"source": "cepstral",
+			"arg": "Katrin",
+			"desc": "Katrin"
+		},
+		"Matthias": {
+			"country": "DE",
+			"language": "de",
+			"gender": "M",
+			"source": "cepstral",
+			"arg": "Matthias",
+			"desc": "Matthias"
+		},
+		"Vittoria": {
+			"country": "it",
+			"language": "it",
+			"gender": "F",
+			"source": "cepstral",
+			"arg": "Vittoria",
+			"desc": "Vittoria"
+		},
+		"Dog": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "cepstral",
+			"arg": "Dog",
+			"desc": "Dog"
+		},
 		"ada1": {
 			"country": "nl",
 			"language": "nl",
 			"gender": "F",
 			"source": "cereproc",
 			"arg": "Ada",
-			"desc": "Ada"
+			"desc": "Ada (Cereproc)"
 		},
 		"adam1": {
 			"country": "US",
@@ -4886,7 +5110,7 @@
 			"gender": "F",
 			"source": "cereproc",
 			"arg": "Catrin-EN-SW-C-F",
-			"desc": "Catrin"
+			"desc": "Catrin (Cereproc)"
 		},
 		"catrincy1": {
 			"country": "cy",
@@ -4894,7 +5118,7 @@
 			"gender": "F",
 			"source": "cereproc",
 			"arg": "Catrin-CY-SW-C-F",
-			"desc": "Catrin"
+			"desc": "Catrin (Cereproc)"
 		},
 		"ceitidh1": {
 			"country": "gd",
@@ -4910,7 +5134,7 @@
 			"gender": "F",
 			"source": "cereproc",
 			"arg": "Clara",
-			"desc": "Clara"
+			"desc": "Clara (Cereproc)"
 		},
 		"claire1": {
 			"country": "GB",
@@ -4934,7 +5158,7 @@
 			"gender": "M",
 			"source": "cereproc",
 			"arg": "Dario",
-			"desc": "Dario"
+			"desc": "Dario (Cereproc)"
 		},
 		"demon1": {
 			"country": "GB",
@@ -4974,7 +5198,7 @@
 			"gender": "F",
 			"source": "cereproc",
 			"arg": "Ffion-EN-NW-T-F",
-			"desc": "Ffion"
+			"desc": "Ffion (Cereproc)"
 		},
 		"ffioncy1": {
 			"country": "cy",
@@ -4982,7 +5206,7 @@
 			"gender": "F",
 			"source": "cereproc",
 			"arg": "Ffion-CY-NW-T-F",
-			"desc": "Ffion"
+			"desc": "Ffion (Cereproc)"
 		},
 		"florence1": {
 			"country": "CA",
@@ -4990,7 +5214,7 @@
 			"gender": "F",
 			"source": "cereproc",
 			"arg": "Florence",
-			"desc": "Florence"
+			"desc": "Florence (Cereproc)"
 		},
 		"francesco1": {
 			"country": "it",
@@ -5014,7 +5238,7 @@
 			"gender": "M",
 			"source": "cereproc",
 			"arg": "Gethin-EN-SW-C-M",
-			"desc": "Gethin"
+			"desc": "Gethin (Cereproc)"
 		},
 		"gethincy1": {
 			"country": "cy",
@@ -5022,7 +5246,7 @@
 			"gender": "M",
 			"source": "cereproc",
 			"arg": "Gethin-CY-SW-C-M",
-			"desc": "Gethin"
+			"desc": "Gethin (Cereproc)"
 		},
 		"ghost1": {
 			"country": "US",
@@ -5030,7 +5254,7 @@
 			"gender": "M",
 			"source": "cereproc",
 			"arg": "Ghost",
-			"desc": "Ghost"
+			"desc": "Ghost (Cereproc)"
 		},
 		"giles1": {
 			"country": "GB",
@@ -5054,7 +5278,7 @@
 			"gender": "F",
 			"source": "cereproc",
 			"arg": "Gudrun",
-			"desc": "Gudrun"
+			"desc": "Gudrun (Cereproc)"
 		},
 		"hannah1": {
 			"country": "US",
@@ -5086,7 +5310,7 @@
 			"gender": "F",
 			"source": "cereproc",
 			"arg": "Isabella",
-			"desc": "Isabella"
+			"desc": "Isabella (Cereproc)"
 		},
 		"jack1": {
 			"country": "GB",
@@ -5142,7 +5366,7 @@
 			"gender": "M",
 			"source": "cereproc",
 			"arg": "Lars",
-			"desc": "Lars"
+			"desc": "Lars (Cereproc)"
 		},
 		"laura1": {
 			"country": "it",
@@ -5150,7 +5374,7 @@
 			"gender": "F",
 			"source": "cereproc",
 			"arg": "Laura",
-			"desc": "Laura"
+			"desc": "Laura (Cereproc)"
 		},
 		"lauren1": {
 			"country": "GB",
@@ -5174,7 +5398,7 @@
 			"gender": "M",
 			"source": "cereproc",
 			"arg": "Leo",
-			"desc": "Leo"
+			"desc": "Leo (Cereproc)"
 		},
 		"lily1": {
 			"country": "GB",
@@ -5198,7 +5422,7 @@
 			"gender": "F",
 			"source": "cereproc",
 			"arg": "Lucia",
-			"desc": "Lucia"
+			"desc": "Lucia (Cereproc)"
 		},
 		"magnus1": {
 			"country": "no",
@@ -5206,7 +5430,7 @@
 			"gender": "M",
 			"source": "cereproc",
 			"arg": "Magnus",
-			"desc": "Magnus"
+			"desc": "Magnus (Cereproc)"
 		},
 		"mailin1": {
 			"country": "zh",
@@ -5238,7 +5462,7 @@
 			"gender": "F",
 			"source": "cereproc",
 			"arg": "Marie",
-			"desc": "Marie"
+			"desc": "Marie (Cereproc)"
 		},
 		"mateo1": {
 			"country": "US",
@@ -5286,7 +5510,7 @@
 			"gender": "M",
 			"source": "cereproc",
 			"arg": "Owain-EN-NW-C-M",
-			"desc": "Owain"
+			"desc": "Owain (Cereproc)"
 		},
 		"owaincy1": {
 			"country": "cy",
@@ -5294,7 +5518,7 @@
 			"gender": "M",
 			"source": "cereproc",
 			"arg": "Owain-CY-NW-C-M",
-			"desc": "Owain"
+			"desc": "Owain (Cereproc)"
 		},
 		"peig1": {
 			"country": "ga",
@@ -5326,7 +5550,7 @@
 			"gender": "F",
 			"source": "cereproc",
 			"arg": "Rhian-EN-SW-T-F",
-			"desc": "Rhian"
+			"desc": "Rhian (Cereproc)"
 		},
 		"rhiancy1": {
 			"country": "cy",
@@ -5334,7 +5558,7 @@
 			"gender": "F",
 			"source": "cereproc",
 			"arg": "Rhian-CY-SW-T-F",
-			"desc": "Rhian"
+			"desc": "Rhian (Cereproc)"
 		},
 		"rhodri1": {
 			"country": "GB",
@@ -5342,7 +5566,7 @@
 			"gender": "M",
 			"source": "cereproc",
 			"arg": "Rhodri-EN-SW-T-M",
-			"desc": "Rhodri"
+			"desc": "Rhodri (Cereproc)"
 		},
 		"rhodricy1": {
 			"country": "cy",
@@ -5350,7 +5574,7 @@
 			"gender": "M",
 			"source": "cereproc",
 			"arg": "Rhodri-CY-SW-T-M",
-			"desc": "Rhodri"
+			"desc": "Rhodri (Cereproc)"
 		},
 		"rita1": {
 			"country": "ca",
@@ -5374,7 +5598,7 @@
 			"gender": "F",
 			"source": "cereproc",
 			"arg": "Sara",
-			"desc": "Sara"
+			"desc": "Sara (Cereproc)"
 		},
 		"sarah1": {
 			"country": "GB",
@@ -5390,7 +5614,7 @@
 			"gender": "F",
 			"source": "cereproc",
 			"arg": "Seren-EN-NW-C-F",
-			"desc": "Seren"
+			"desc": "Seren (Cereproc)"
 		},
 		"serency1": {
 			"country": "cy",
@@ -5398,7 +5622,7 @@
 			"gender": "F",
 			"source": "cereproc",
 			"arg": "Seren-CY-NW-C-F",
-			"desc": "Seren"
+			"desc": "Seren (Cereproc)"
 		},
 		"stuart1": {
 			"country": "GB",
@@ -5430,7 +5654,7 @@
 			"gender": "M",
 			"source": "cereproc",
 			"arg": "Tomos-EN-NW-T-M",
-			"desc": "Tomos"
+			"desc": "Tomos (Cereproc)"
 		},
 		"tomoscy1": {
 			"country": "cy",
@@ -5438,7 +5662,7 @@
 			"gender": "M",
 			"source": "cereproc",
 			"arg": "Tomos-CY-NW-T-M",
-			"desc": "Tomos"
+			"desc": "Tomos (Cereproc)"
 		},
 		"william1": {
 			"country": "GB",
@@ -5471,7 +5695,7 @@
 			"source": "cobaltspeech",
 			"arg": "cobalt_steve",
 			"lang": "en_US",
-			"desc": "Steve"
+			"desc": "Steve (Cobalt)"
 		},
 		"LTTS_8797": {
 			"country": "US",
@@ -5646,7 +5870,7 @@
 			"gender": "F",
 			"source": "googletranslate",
 			"arg": "cs-CZ",
-			"desc": "Silvia"
+			"desc": "Silvia (Google)"
 		},
 		"google_marie": {
 			"country": "da",
@@ -5673,7 +5897,7 @@
 			"desc": "Australia female"
 		},
 		"en-IN": {
-			"country": "IN",
+			"country": "hi",
 			"language": "en",
 			"gender": "F",
 			"source": "googletranslate",
@@ -5785,7 +6009,7 @@
 			"desc": "Hebrew female"
 		},
 		"google_sneha": {
-			"country": "IN",
+			"country": "hi",
 			"language": "hi",
 			"gender": "F",
 			"source": "googletranslate",
@@ -5913,7 +6137,7 @@
 			"desc": "Marathi female"
 		},
 		"my-mm": {
-			"country": "my",
+			"country": "ms",
 			"language": "my",
 			"gender": "F",
 			"source": "googletranslate",
@@ -5985,7 +6209,7 @@
 			"desc": "Aleksandra"
 		},
 		"si": {
-			"country": "sl",
+			"country": "si",
 			"language": "si",
 			"gender": "F",
 			"source": "googletranslate",
@@ -6049,7 +6273,7 @@
 			"desc": "Tamil female"
 		},
 		"te-IN": {
-			"country": "IN",
+			"country": "hi",
 			"language": "te",
 			"gender": "F",
 			"source": "googletranslate",
@@ -10771,7 +10995,7 @@
 			"source": "onecore",
 			"arg": "Microsoft Brazilian Portuguese (Daniel)",
 			"lang": "pt-BR",
-			"desc": "Daniel"
+			"desc": "Daniel (Onecore)"
 		},
 		"maria2": {
 			"country": "BR",
@@ -10780,7 +11004,7 @@
 			"source": "onecore",
 			"arg": "Microsoft Brazilian Portuguese (Maria)",
 			"lang": "pt-BR",
-			"desc": "Maria"
+			"desc": "Maria (Onecore)"
 		},
 		"george": {
 			"country": "GB",
@@ -10852,7 +11076,7 @@
 			"source": "onecore",
 			"arg": "Microsoft Canadian French (Claude)",
 			"lang": "fr-CA",
-			"desc": "Claude"
+			"desc": "Claude (Onecore)"
 		},
 		"nathalie": {
 			"country": "CA",
@@ -10861,7 +11085,7 @@
 			"source": "onecore",
 			"arg": "Microsoft Canadian French (Nathalie)",
 			"lang": "fr-CA",
-			"desc": "Nathalie"
+			"desc": "Nathalie (Onecore)"
 		},
 		"herena": {
 			"country": "ca",
@@ -10915,7 +11139,7 @@
 			"source": "onecore",
 			"arg": "Microsoft ChineseHK (Tracy)",
 			"lang": "zh-HK",
-			"desc": "Tracy"
+			"desc": "Tracy (Onecore)"
 		},
 		"matej": {
 			"country": "hr",
@@ -11014,7 +11238,7 @@
 			"source": "onecore",
 			"arg": "Microsoft German (Katja)",
 			"lang": "de-DE",
-			"desc": "Katja"
+			"desc": "Katja (Onecore)"
 		},
 		"stefan2": {
 			"country": "DE",
@@ -11044,7 +11268,7 @@
 			"desc": "Asaf"
 		},
 		"hemant": {
-			"country": "IN",
+			"country": "hi",
 			"language": "hi",
 			"gender": "M",
 			"source": "onecore",
@@ -11053,7 +11277,7 @@
 			"desc": "Hemant"
 		},
 		"kalpana": {
-			"country": "IN",
+			"country": "hi",
 			"language": "hi",
 			"gender": "F",
 			"source": "onecore",
@@ -11071,7 +11295,7 @@
 			"desc": "Microsoft Szabolcs"
 		},
 		"heera": {
-			"country": "IN",
+			"country": "hi",
 			"language": "en",
 			"gender": "F",
 			"source": "onecore",
@@ -11080,7 +11304,7 @@
 			"desc": "Heera"
 		},
 		"ravi": {
-			"country": "IN",
+			"country": "hi",
 			"language": "en",
 			"gender": "M",
 			"source": "onecore",
@@ -11122,7 +11346,7 @@
 			"source": "onecore",
 			"arg": "Microsoft Italian (Elsa)",
 			"lang": "it-IT",
-			"desc": "Elsa"
+			"desc": "Elsa (Onecore)"
 		},
 		"ayumi": {
 			"country": "ja",
@@ -11221,7 +11445,7 @@
 			"source": "onecore",
 			"arg": "Microsoft Polish (Paulina)",
 			"lang": "pl-PL",
-			"desc": "Paulina"
+			"desc": "Paulina (Onecore)"
 		},
 		"helia": {
 			"country": "PT",
@@ -11275,7 +11499,7 @@
 			"source": "onecore",
 			"arg": "Microsoft Slovak (Filip)",
 			"lang": "sk-SK",
-			"desc": "Filip"
+			"desc": "Filip (Onecore)"
 		},
 		"lado": {
 			"country": "sl",
@@ -11293,7 +11517,7 @@
 			"source": "onecore",
 			"arg": "Microsoft Spanish (Helena)",
 			"lang": "es-ES",
-			"desc": "Helena"
+			"desc": "Helena (Onecore)"
 		},
 		"laura5": {
 			"country": "ES",
@@ -11437,7 +11661,7 @@
 			"source": "onecoretwo",
 			"arg": "Ligia",
 			"lang": "pt-br",
-			"desc": "Ana (Microsoft)"
+			"desc": "Ana (Microsoft) (Microsoft)"
 		},
 		"sarah3": {
 			"country": "GB",
@@ -11518,7 +11742,7 @@
 			"source": "onecoretwo",
 			"arg": "Lotte",
 			"lang": "nl-nl",
-			"desc": "Hanna"
+			"desc": "Hanna (Microsoft)"
 		},
 		"nathalie2": {
 			"country": "FR",
@@ -11527,10 +11751,10 @@
 			"source": "onecoretwo",
 			"arg": "Iva",
 			"lang": "fr-fr",
-			"desc": "Nathalie"
+			"desc": "Nathalie (Microsoft)"
 		},
 		"koyal": {
-			"country": "IN",
+			"country": "hi",
 			"language": "en",
 			"gender": "F",
 			"source": "onecoretwo",
@@ -11545,7 +11769,7 @@
 			"source": "onecoretwo",
 			"arg": "Bria",
 			"lang": "it-it",
-			"desc": "Lucia"
+			"desc": "Lucia (Microsoft)"
 		},
 		"hilda2": {
 			"country": "MX",
@@ -11554,7 +11778,7 @@
 			"source": "onecoretwo",
 			"arg": "Juana",
 			"lang": "es-mx",
-			"desc": "Hilda"
+			"desc": "Hilda (Microsoft)"
 		},
 		"mila2": {
 			"country": "MX",
@@ -11581,7 +11805,7 @@
 			"source": "onecoretwo",
 			"arg": "Olga",
 			"lang": "ru-ru",
-			"desc": "Elena"
+			"desc": "Elena (Microsoft)"
 		},
 		"ana4": {
 			"country": "ES",
@@ -11590,7 +11814,7 @@
 			"source": "onecoretwo",
 			"arg": "Luna",
 			"lang": "es-es",
-			"desc": "Ana (Microsoft)"
+			"desc": "Ana (Microsoft) (Microsoft)"
 		},
 		"hedvi": {
 			"country": "sv",
@@ -11617,7 +11841,7 @@
 			"source": "onecoretwo",
 			"arg": "Mary",
 			"lang": "en-us",
-			"desc": "Eva"
+			"desc": "Eva (Microsoft)"
 		},
 		"celine": {
 			"country": "FR",
@@ -12425,7 +12649,7 @@
 			"gender": "F",
 			"source": "readloud",
 			"arg": "/english/british/17-female-voice-emma.html",
-			"desc": "Emma"
+			"desc": "Emma (Readloud)"
 		},
 		"brian": {
 			"country": "GB",
@@ -12441,7 +12665,7 @@
 			"gender": "F",
 			"source": "readloud",
 			"arg": "/french/canadian/13-voix-de-femme-chantal.html",
-			"desc": "Chantal"
+			"desc": "Chantal (Readloud)"
 		},
 		"enrique": {
 			"country": "ES",
@@ -12561,7 +12785,7 @@
 			"gender": "M",
 			"source": "readloud",
 			"arg": "/polish/27-meski-glos-jan.html",
-			"desc": "Jan"
+			"desc": "Jan (Readloud)"
 		},
 		"maja": {
 			"country": "pl",
@@ -12569,7 +12793,7 @@
 			"gender": "F",
 			"source": "readloud",
 			"arg": "/polish/38-kobiecy-glos-maja.html",
-			"desc": "Maja"
+			"desc": "Maja (Readloud)"
 		},
 		"ewa": {
 			"country": "pl",
@@ -12809,7 +13033,7 @@
 			"gender": "F",
 			"source": "svox",
 			"arg": "jpjapanesefemale",
-			"desc": "Misaki"
+			"desc": "Misaki (SVOX)"
 		},
 		"sang-mi": {
 			"country": "ko",
@@ -12881,7 +13105,7 @@
 			"gender": "F",
 			"source": "svox",
 			"arg": "eurdanishfemale",
-			"desc": "Sara"
+			"desc": "Sara (SVOX)"
 		},
 		"satu": {
 			"country": "fi",
@@ -12913,7 +13137,7 @@
 			"gender": "F",
 			"source": "svox",
 			"arg": "eurnorwegianfemale",
-			"desc": "Nora"
+			"desc": "Nora (SVOX)"
 		},
 		"lena2": {
 			"country": "nl",
@@ -12921,7 +13145,7 @@
 			"gender": "F",
 			"source": "svox",
 			"arg": "eurdutchfemale",
-			"desc": "Lena"
+			"desc": "Lena (SVOX)"
 		},
 		"jan2": {
 			"country": "nl",
@@ -12985,7 +13209,7 @@
 			"gender": "F",
 			"source": "svox",
 			"arg": "eurgermanfemale",
-			"desc": "Petra"
+			"desc": "Petra (SVOX)"
 		},
 		"markus": {
 			"country": "DE",
@@ -13001,7 +13225,7 @@
 			"gender": "F",
 			"source": "svox",
 			"arg": "rurussianfemale",
-			"desc": "Katja"
+			"desc": "Katja (SVOX)"
 		},
 		"yuri": {
 			"country": "ru",
@@ -13017,7 +13241,7 @@
 			"gender": "F",
 			"source": "svox",
 			"arg": "swswedishfemale",
-			"desc": "Klara"
+			"desc": "Klara (SVOX)"
 		},
 		"chantal2": {
 			"country": "CA",
@@ -13025,7 +13249,7 @@
 			"gender": "F",
 			"source": "svox",
 			"arg": "cafrenchfemale",
-			"desc": "Chantal"
+			"desc": "Chantal (SVOX)"
 		},
 		"nicolas": {
 			"country": "CA",
@@ -13041,7 +13265,7 @@
 			"gender": "M",
 			"source": "svox",
 			"arg": "arabicmale",
-			"desc": "Malik"
+			"desc": "Malik (SVOX)"
 		},
 		"heather2": {
 			"country": "CA",
@@ -13305,7 +13529,7 @@
 			"gender": "F",
 			"arg": "en_female_ghost",
 			"source": "tiktok",
-			"desc": "Ghost"
+			"desc": "Ghost (TikTok)"
 		},
 		"en_male_ghosthost": {
 			"country": "US",
@@ -13657,7 +13881,7 @@
 			"gender": "M",
 			"arg": "es_002",
 			"source": "tiktok",
-			"desc": "Homero"
+			"desc": "Homero (TikTok)"
 		},
 		"tiktok_es_mx_002": {
 			"country": "MX",
@@ -13673,7 +13897,7 @@
 			"gender": "M",
 			"arg": "es_male_m3",
 			"source": "tiktok",
-			"desc": "Julio"
+			"desc": "Julio (TikTok)"
 		},
 		"es_female_f6": {
 			"country": "ES",
@@ -13705,7 +13929,7 @@
 			"gender": "F",
 			"arg": "BV065_streaming",
 			"source": "tiktok",
-			"desc": "Claudia"
+			"desc": "Claudia (TikTok)"
 		},
 		"tiktok_br_003": {
 			"country": "BR",
@@ -13825,7 +14049,7 @@
 			"gender": "F",
 			"arg": "BV074_streaming",
 			"source": "tiktok",
-			"desc": "Huyen"
+			"desc": "Huyen (TikTok)"
 		},
 		"BV092_streaming": {
 			"country": "ms",
@@ -14177,7 +14401,7 @@
 			"gender": "M",
 			"arg": "BV061_streaming",
 			"source": "tiktok",
-			"desc": "Hao-Ran"
+			"desc": "Hao-Ran (TikTok)"
 		},
 		"BV401_streaming": {
 			"country": "zh",
@@ -14257,7 +14481,7 @@
 			"gender": "F",
 			"arg": "jp_001",
 			"source": "tiktok",
-			"desc": "Miho"
+			"desc": "Miho (TikTok)"
 		},
 		"tiktok_jp_003": {
 			"country": "ja",
@@ -14369,7 +14593,7 @@
 			"gender": "F",
 			"arg": "BV522_streaming",
 			"source": "tiktok",
-			"desc": "Mayumi"
+			"desc": "Mayumi (TikTok)"
 		},
 		"BV523_streaming": {
 			"country": "ja",
@@ -14617,7 +14841,7 @@
 			"gender": "M",
 			"arg": [2, 7, 4],
 			"source": "vocalware",
-			"desc": "Fabio"
+			"desc": "Fabio (Vocalware)"
 		},
 		"oc_luca": {
 			"country": "it",
@@ -14657,7 +14881,7 @@
 			"gender": "M",
 			"arg": [2, 11, 1],
 			"source": "vocalware",
-			"desc": "Willem"
+			"desc": "Willem (Vocalware)"
 		},
 		"oc_saskia": {
 			"country": "nl",
@@ -14753,7 +14977,7 @@
 			"gender": "M",
 			"arg": [2, 1, 5],
 			"source": "vocalware",
-			"desc": "Simon"
+			"desc": "Simon (Vocalware)"
 		},
 		"oc_alan": {
 			"country": "AU",
@@ -14772,7 +14996,7 @@
 			"desc": "Grace (Vocalware)"
 		},
 		"oc_veena": {
-			"country": "IN",
+			"country": "hi",
 			"language": "en",
 			"gender": "F",
 			"arg": [2, 1, 11],
@@ -14833,7 +15057,7 @@
 			"gender": "F",
 			"arg": [2, 2, 9],
 			"source": "vocalware",
-			"desc": "Leonor"
+			"desc": "Leonor (Vocalware)"
 		},
 		"oc_diego": {
 			"country": "AR",
@@ -14849,7 +15073,7 @@
 			"gender": "F",
 			"arg": [2, 2, 3],
 			"source": "vocalware",
-			"desc": "Francisca"
+			"desc": "Francisca (Vocalware)"
 		},
 		"oc_bernard": {
 			"country": "FR",
@@ -14865,7 +15089,7 @@
 			"gender": "F",
 			"arg": [2, 4, 4],
 			"source": "vocalware",
-			"desc": "Florence"
+			"desc": "Florence (Vocalware)"
 		},
 		"oc_juliette": {
 			"country": "FR",
@@ -14873,7 +15097,7 @@
 			"gender": "F",
 			"arg": [2, 4, 1],
 			"source": "vocalware",
-			"desc": "Juliette"
+			"desc": "Juliette (Vocalware)"
 		},
 		"oc_charlotte": {
 			"country": "CA",
@@ -14993,7 +15217,7 @@
 			"gender": "F",
 			"arg": [2, 6, 1],
 			"source": "vocalware",
-			"desc": "Gabriela"
+			"desc": "Gabriela (Vocalware)"
 		},
 		"oc_krzysztof": {
 			"country": "pl",
@@ -15097,7 +15321,7 @@
 			"gender": "M",
 			"arg": [2, 19, 2],
 			"source": "vocalware",
-			"desc": "Magnus"
+			"desc": "Magnus (Vocalware)"
 		},
 		"oc_marko": {
 			"country": "fi",
@@ -15209,7 +15433,7 @@
 			"gender": "F",
 			"arg": [3, 1, 3],
 			"source": "vocalware",
-			"desc": "Julie"
+			"desc": "Julie (Vocalware)"
 		},
 		"oc_kate": {
 			"country": "US",
@@ -15265,7 +15489,7 @@
 			"gender": "M",
 			"arg": [3, 2, 2],
 			"source": "vocalware",
-			"desc": "Francisco"
+			"desc": "Francisco (Vocalware)"
 		},
 		"oc_gloria": {
 			"country": "MX",
@@ -15313,7 +15537,7 @@
 			"gender": "M",
 			"arg": [3, 4, 2],
 			"source": "vocalware",
-			"desc": "Leo"
+			"desc": "Leo (Vocalware)"
 		},
 		"oc_lena": {
 			"country": "DE",
@@ -15321,7 +15545,7 @@
 			"gender": "F",
 			"arg": [3, 3, 1],
 			"source": "vocalware",
-			"desc": "Lena"
+			"desc": "Lena (Vocalware)"
 		},
 		"oc_tim": {
 			"country": "DE",
@@ -15329,7 +15553,7 @@
 			"gender": "M",
 			"arg": [3, 3, 2],
 			"source": "vocalware",
-			"desc": "Tim"
+			"desc": "Tim (Vocalware)"
 		},
 		"oc_elisa": {
 			"country": "it",
@@ -15369,7 +15593,7 @@
 			"gender": "F",
 			"arg": [3, 12, 3],
 			"source": "vocalware",
-			"desc": "Misaki"
+			"desc": "Misaki (Vocalware)"
 		},
 		"oc_ryo": {
 			"country": "ja",
@@ -15481,7 +15705,7 @@
 			"gender": "F",
 			"arg": [3, 6, 1],
 			"source": "vocalware",
-			"desc": "Helena"
+			"desc": "Helena (Vocalware)"
 		},
 		"oc_rafael": {
 			"country": "BR",
@@ -15489,7 +15713,7 @@
 			"gender": "M",
 			"arg": [3, 6, 2],
 			"source": "vocalware",
-			"desc": "Rafael"
+			"desc": "Rafael (Vocalware)"
 		},
 		"oc_hui": {
 			"country": "zh",
@@ -15577,7 +15801,7 @@
 			"gender": "F",
 			"arg": [4, 1, 11],
 			"source": "vocalware",
-			"desc": "Samantha"
+			"desc": "Samantha (Vocalware)"
 		},
 		"oc_tom": {
 			"country": "US",
@@ -15593,7 +15817,7 @@
 			"gender": "M",
 			"arg": [4, 1, 5],
 			"source": "vocalware",
-			"desc": "Daniel"
+			"desc": "Daniel (Vocalware)"
 		},
 		"oc_emily": {
 			"country": "GB",
@@ -15636,7 +15860,7 @@
 			"desc": "Lee"
 		},
 		"oc_sangeeta": {
-			"country": "IN",
+			"country": "hi",
 			"language": "en",
 			"gender": "F",
 			"arg": [4, 1, 9],
@@ -15657,7 +15881,7 @@
 			"gender": "F",
 			"arg": [4, 1, 13],
 			"source": "vocalware",
-			"desc": "Tessa"
+			"desc": "Tessa (Vocalware)"
 		},
 		"oc_duardo": {
 			"country": "ES",
@@ -15673,7 +15897,7 @@
 			"gender": "F",
 			"arg": [4, 2, 2],
 			"source": "vocalware",
-			"desc": "Isabel"
+			"desc": "Isabel (Vocalware)"
 		},
 		"oc_monica": {
 			"country": "ES",
@@ -15681,7 +15905,7 @@
 			"gender": "F",
 			"arg": [4, 2, 3],
 			"source": "vocalware",
-			"desc": "Monica"
+			"desc": "Monica (Vocalware)"
 		},
 		"oc_javier": {
 			"country": "MX",
@@ -15697,7 +15921,7 @@
 			"gender": "F",
 			"arg": [4, 2, 4],
 			"source": "vocalware",
-			"desc": "Paulina"
+			"desc": "Paulina (Vocalware)"
 		},
 		"oc_sebastien": {
 			"country": "FR",
@@ -15729,7 +15953,7 @@
 			"gender": "F",
 			"arg": [4, 4, 2],
 			"source": "vocalware",
-			"desc": "Julie"
+			"desc": "Julie (Vocalware)"
 		},
 		"oc_thomas": {
 			"country": "FR",
@@ -15737,7 +15961,7 @@
 			"gender": "M",
 			"arg": [4, 4, 5],
 			"source": "vocalware",
-			"desc": "Thomas"
+			"desc": "Thomas (Vocalware)"
 		},
 		"oc_steffi": {
 			"country": "DE",
@@ -15777,7 +16001,7 @@
 			"gender": "F",
 			"arg": [4, 7, 2],
 			"source": "vocalware",
-			"desc": "Silvia"
+			"desc": "Silvia (Vocalware)"
 		},
 		"oc_kyoko": {
 			"country": "ja",
@@ -15809,7 +16033,7 @@
 			"gender": "F",
 			"arg": [4, 6, 3],
 			"source": "vocalware",
-			"desc": "Joana"
+			"desc": "Joana (Vocalware)"
 		},
 		"oc_agata": {
 			"country": "pl",
@@ -15881,7 +16105,7 @@
 			"gender": "F",
 			"arg": [4, 11, 3],
 			"source": "vocalware",
-			"desc": "Laura"
+			"desc": "Laura (Vocalware)"
 		},
 		"oc_xander": {
 			"country": "nl",
@@ -15905,7 +16129,7 @@
 			"gender": "F",
 			"arg": [4, 19, 1],
 			"source": "vocalware",
-			"desc": "Ida"
+			"desc": "Ida (Vocalware)"
 		},
 		"oc_nanna": {
 			"country": "da",
@@ -15921,7 +16145,7 @@
 			"gender": "F",
 			"arg": [4, 20, 1],
 			"source": "vocalware",
-			"desc": "Nora"
+			"desc": "Nora (Vocalware)"
 		},
 		"oc_stine": {
 			"country": "no",
@@ -15953,7 +16177,7 @@
 			"gender": "M",
 			"arg": [4, 9, 3],
 			"source": "vocalware",
-			"desc": "Oskar"
+			"desc": "Oskar (Vocalware)"
 		},
 		"oc_zuzana": {
 			"country": "cs",
@@ -16025,10 +16249,10 @@
 			"gender": "F",
 			"arg": [4, 5, 1],
 			"source": "vocalware",
-			"desc": "Nuria"
+			"desc": "Nuria (Vocalware)"
 		},
 		"oc_lekha": {
-			"country": "IN",
+			"country": "hi",
 			"language": "hi",
 			"gender": "F",
 			"arg": [4, 24, 1],
@@ -16137,7 +16361,7 @@
 			"gender": "M",
 			"arg": [1, 4, 3],
 			"source": "vocalware",
-			"desc": "Arnaud"
+			"desc": "Arnaud (Vocalware)"
 		},
 		"oc_klara": {
 			"country": "DE",
@@ -16145,7 +16369,7 @@
 			"gender": "F",
 			"arg": [1, 3, 1],
 			"source": "vocalware",
-			"desc": "Klara"
+			"desc": "Klara (Vocalware)"
 		},
 		"oc_reiner": {
 			"country": "DE",
@@ -16161,7 +16385,7 @@
 			"gender": "F",
 			"arg": [7, 10, 3],
 			"source": "vocalware",
-			"desc": "Yan"
+			"desc": "Yan (Vocalware)"
 		},
 		"google_chan": {
 			"country": "HK",
@@ -16177,7 +16401,7 @@
 			"gender": "F",
 			"arg": [7, 1, 7],
 			"source": "vocalware",
-			"desc": "Brenda"
+			"desc": "Brenda (Vocalware)"
 		},
 		"choirboyi": {
 			"country": "US",
@@ -16417,7 +16641,7 @@
 			"gender": "M",
 			"arg": [8, 27, 2],
 			"source": "vocalware",
-			"desc": "Ahmad"
+			"desc": "Ahmad (Vocalware)"
 		},
 		"nana": {
 			"country": "zh",
@@ -16572,7 +16796,7 @@
 			"desc": "Thodoris"
 		},
 		"anju": {
-			"country": "IN",
+			"country": "hi",
 			"language": "hi",
 			"gender": "F",
 			"arg": [8, 24, 1],
@@ -16580,7 +16804,7 @@
 			"desc": "Anju"
 		},
 		"raju": {
-			"country": "IN",
+			"country": "hi",
 			"language": "hi",
 			"gender": "M",
 			"arg": [8, 24, 2],
@@ -16665,7 +16889,7 @@
 			"gender": "M",
 			"arg": [8, 20, 2],
 			"source": "vocalware",
-			"desc": "Kim"
+			"desc": "Kim (Vocalware)"
 		},
 		"halka": {
 			"country": "pl",
@@ -16786,6 +17010,2110 @@
 			"arg": [8, 16, 2],
 			"source": "vocalware",
 			"desc": "Alicigim"
+		},
+		"amina": {
+			"country": "ar",
+			"language": "ar",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ar-XA-Wavenet-A",
+			"desc": "Amina"
+		},
+		"jamal": {
+			"country": "ar",
+			"language": "ar",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "ar-XA-Wavenet-B",
+			"desc": "Jamal"
+		},
+		"ahmad_wavenet": {
+			"country": "ar",
+			"language": "ar",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "ar-XA-Wavenet-C",
+			"desc": "Ahmad (Wavenet)"
+		},
+		"mouna": {
+			"country": "ar",
+			"language": "ar",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ar-XA-Wavenet-D",
+			"desc": "Mouna"
+		},
+		"aisha": {
+			"country": "ar",
+			"language": "ar",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ar-XA-Wavenet-E",
+			"desc": "Aisha"
+		},
+		"ritwik": {
+			"country": "bn",
+			"language": "bn",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "bn-BD-Wavenet-A",
+			"desc": "Ritwik"
+		},
+		"nandini": {
+			"country": "hi",
+			"language": "bn",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "bn-IN-Wavenet-A",
+			"desc": "Nandini"
+		},
+		"sabyasachi": {
+			"country": "bn",
+			"language": "bn",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "bn-IN-Wavenet-B",
+			"desc": "Sabyasachi"
+		},
+		"purnima": {
+			"country": "bn",
+			"language": "bn",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "bn-IN-Wavenet-C",
+			"desc": "Purnima"
+		},
+		"tanmay": {
+			"country": "bn",
+			"language": "bn",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "bn-IN-Wavenet-D",
+			"desc": "Tanmay"
+		},
+		"nikolina": {
+			"country": "BG",
+			"language": "bg",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "bg-BG-Wavenet-A",
+			"desc": "Nikolina (Wavenet)"
+		},
+		"chai_ling": {
+			"country": "TW",
+			"language": "zh",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "cmn-TW-Wavenet-A",
+			"desc": "Chia-Ling"
+		},
+		"chai_hao": {
+			"country": "TW",
+			"language": "zh",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "cmn-TW-Wavenet-B",
+			"desc": "Chia-Hao"
+		},
+		"hao_ran": {
+			"country": "TW",
+			"language": "zh",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "cmn-TW-Wavenet-C",
+			"desc": "Hao-Ran (Wavenet)"
+		},
+		"teng_wei": {
+			"country": "TW",
+			"language": "zh",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "cmn-TW-Wavenet-D",
+			"desc": "Teng-Wei (Wavenet)"
+		},
+		"zi_jie": {
+			"country": "TW",
+			"language": "zh",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "cmn-TW-Wavenet-E",
+			"desc": "Zi-Jie"
+		},
+		"li_na": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "cmn-CN-Wavenet-A",
+			"desc": "Li-Na"
+		},
+		"wang": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "cmn-CN-Wavenet-B",
+			"desc": "Wang"
+		},
+		"bai": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "cmn-CN-Wavenet-C",
+			"desc": "Bai"
+		},
+		"mingli": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "cmn-CN-Wavenet-D",
+			"desc": "Mingli"
+		},
+		"kai_ling": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "cmn-CN-Wavenet-E",
+			"desc": "Kai-Ling"
+		},
+		"jian_jun": {
+			"country": "zh",
+			"language": "zh",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "cmn-CN-Wavenet-F",
+			"desc": "Jian-Jun"
+		},
+		"karmela": {
+			"country": "hr",
+			"language": "hr",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "hr-HR-Wavenet-A",
+			"desc": "Karmela"
+		},
+		"jakov": {
+			"country": "hr",
+			"language": "hr",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "hr-HR-Wavenet-B",
+			"desc": "Jakov"
+		},
+		"silvia2": {
+			"country": "cs",
+			"language": "cs",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "cs-CZ-Wavenet-A",
+			"desc": "Silvia (Wavenet)"
+		},
+		"marie": {
+			"country": "da",
+			"language": "da",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "da-DK-Wavenet-A",
+			"desc": "Marie (Wavenet)"
+		},
+		"henning": {
+			"country": "da",
+			"language": "da",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "da-DK-Wavenet-C",
+			"desc": "Henning"
+		},
+		"liva": {
+			"country": "da",
+			"language": "da",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "da-DK-Wavenet-D",
+			"desc": "Liva"
+		},
+		"dorthe": {
+			"country": "da",
+			"language": "da",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "da-DK-Wavenet-E",
+			"desc": "Dorthe"
+		},
+		"dagny": {
+			"country": "da",
+			"language": "da",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "da-DK-Wavenet-F",
+			"desc": "Dagny"
+		},
+		"erik": {
+			"country": "da",
+			"language": "da",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "da-DK-Wavenet-G",
+			"desc": "Erik (Wavenet)"
+		},
+		"eva": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "nl-NL-Wavenet-A",
+			"desc": "Eva (Wavenet)"
+		},
+		"lars2": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "nl-NL-Wavenet-B",
+			"desc": "Lars (Wavenet)"
+		},
+		"marc": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "nl-NL-Wavenet-C",
+			"desc": "Marc"
+		},
+		"verona": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "nl-NL-Wavenet-D",
+			"desc": "Verona"
+		},
+		"lotte_google": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "nl-NL-Wavenet-E",
+			"desc": "Lotte B"
+		},
+		"famke": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "nl-NL-Wavenet-F",
+			"desc": "Famke"
+		},
+		"dirk": {
+			"country": "nl",
+			"language": "nl",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "nl-NL-Wavenet-G",
+			"desc": "Dirk"
+		},
+		"elke": {
+			"country": "BE",
+			"language": "nl",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "nl-BE-Wavenet-A",
+			"desc": "Elke (Wavenet)"
+		},
+		"lieven": {
+			"country": "BE",
+			"language": "nl",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "nl-BE-Wavenet-B",
+			"desc": "Lieven"
+		},
+		"jolien": {
+			"country": "BE",
+			"language": "nl",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "nl-BE-Wavenet-C",
+			"desc": "Jolien"
+		},
+		"ward": {
+			"country": "BE",
+			"language": "nl",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "nl-BE-Wavenet-D",
+			"desc": "Ward"
+		},
+		"matilda_google": {
+			"country": "AU",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-AU-Wavenet-A",
+			"desc": "Matilda B"
+		},
+		"jackson": {
+			"country": "AU",
+			"language": "en",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "en-AU-Wavenet-B",
+			"desc": "Jackson"
+		},
+		"courtney": {
+			"country": "AU",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-AU-Wavenet-C",
+			"desc": "Courtney"
+		},
+		"jayden": {
+			"country": "AU",
+			"language": "en",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "en-AU-Wavenet-D",
+			"desc": "Jayden"
+		},
+		"samantha2": {
+			"country": "AU",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-AU-Wavenet-E",
+			"desc": "Samantha (Wavenet)"
+		},
+		"steve": {
+			"country": "AU",
+			"language": "en",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "en-AU-Wavenet-F",
+			"desc": "Steve (Wavenet)"
+		},
+		"layla": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-GB-Wavenet-A",
+			"desc": "Layla"
+		},
+		"oliver": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "en-GB-Wavenet-B",
+			"desc": "Oliver B"
+		},
+		"scarlett": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-GB-Wavenet-C",
+			"desc": "Scarlett"
+		},
+		"ali": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "en-GB-Wavenet-D",
+			"desc": "Ali"
+		},
+		"john": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "en-GB-Wavenet-E",
+			"desc": "John"
+		},
+		"olivia": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-GB-Wavenet-F",
+			"desc": "Olivia"
+		},
+		"gretchen": {
+			"country": "GB",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-GB-Wavenet-G",
+			"desc": "Gretchen"
+		},
+		"gilbert": {
+			"country": "GB",
+			"language": "en",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "en-GB-Wavenet-H",
+			"desc": "Gilbert"
+		},
+		"lakshmi": {
+			"country": "hi",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-IN-Wavenet-A",
+			"desc": "Lakshmi"
+		},
+		"sundar": {
+			"country": "hi",
+			"language": "en",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "en-IN-Wavenet-B",
+			"desc": "Sundar"
+		},
+		"prashant": {
+			"country": "hi",
+			"language": "en",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "en-IN-Wavenet-C",
+			"desc": "Prashant"
+		},
+		"anushri": {
+			"country": "hi",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-IN-Wavenet-D",
+			"desc": "Anushri"
+		},
+		"preeti": {
+			"country": "hi",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-IN-Wavenet-E",
+			"desc": "Preeti"
+		},
+		"satya": {
+			"country": "hi",
+			"language": "en",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "en-IN-Wavenet-F",
+			"desc": "Satya"
+		},
+		"ario": {
+			"country": "NG",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-NG-Wavenet-A",
+			"desc": "Ario"
+		},
+		"nike": {
+			"country": "NG",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-NG-Wavenet-B",
+			"desc": "Nike"
+		},
+		"carter": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "en-US-Wavenet-A",
+			"desc": "Carter"
+		},
+		"paul_google": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "en-US-Wavenet-B",
+			"desc": "Paul B"
+		},
+		"evelyn": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-US-Wavenet-C",
+			"desc": "Evelyn"
+		},
+		"liam2": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "en-US-Wavenet-D",
+			"desc": "Liam"
+		},
+		"jasmine_wavenet": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-US-Wavenet-E",
+			"desc": "Jasmine"
+		},
+		"madison": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-US-Wavenet-F",
+			"desc": "Madison"
+		},
+		"vanessa": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-US-Wavenet-G",
+			"desc": "Vanessa"
+		},
+		"audrey": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-US-Wavenet-H",
+			"desc": "Audrey"
+		},
+		"warren": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "en-US-Wavenet-I",
+			"desc": "Warren"
+		},
+		"zachary": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "en-US-Wavenet-J",
+			"desc": "Zachary"
+		},
+		"brenda": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-US-Wavenet-K",
+			"desc": "Brenda (Wavenet)"
+		},
+		"sabrina2": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-US-Wavenet-L",
+			"desc": "Sabrina"
+		},
+		"kenzie": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-US-Wavenet-M",
+			"desc": "Kenzie"
+		},
+		"graham1": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "en-US-Wavenet-N",
+			"desc": "Graham (Wavenet)"
+		},
+		"ian": {
+			"country": "US",
+			"language": "en",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "en-US-Wavenet-O",
+			"desc": "Ian"
+		},
+		"cindy": {
+			"country": "US",
+			"language": "en",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "en-US-Wavenet-P",
+			"desc": "Cindy"
+		},
+		"nikita": {
+			"country": "et",
+			"language": "et",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "et-EE-Wavenet-A",
+			"desc": "Nikita"
+		},
+		"mayumi": {
+			"country": "fil",
+			"language": "fil",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "fil-PH-Wavenet-A",
+			"desc": "Mayumi (Wavenet)"
+		},
+		"tala": {
+			"country": "fil",
+			"language": "fil",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "fil-PH-Wavenet-B",
+			"desc": "Tala"
+		},
+		"bayani": {
+			"country": "fil",
+			"language": "fil",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "fil-PH-Wavenet-C",
+			"desc": "Bayani"
+		},
+		"datu": {
+			"country": "fil",
+			"language": "fil",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "fil-PH-Wavenet-D",
+			"desc": "Datu"
+		},
+		"marianne": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "fi-FI-Wavenet-A",
+			"desc": "Marianne (Wavenet)"
+		},
+		"sanna": {
+			"country": "fi",
+			"language": "fi",
+			"gender": "F",
+			"source": "vocalware",
+			"arg": [7, 23, 1],
+			"desc": "Sanna B"
+		},
+		"emilie": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "fr-FR-Wavenet-A",
+			"desc": "Emilie (Wavenet)"
+		},
+		"marcel": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "fr-FR-Wavenet-B",
+			"desc": "Marcel"
+		},
+		"brigitte": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "fr-FR-Wavenet-C",
+			"desc": "Brigitte"
+		},
+		"simon2": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "fr-FR-Wavenet-D",
+			"desc": "Simon (Wavenet)"
+		},
+		"yvonne": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "fr-FR-Wavenet-E",
+			"desc": "Yvonne (Wavenet)"
+		},
+		"beatrice": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "fr-FR-Wavenet-F",
+			"desc": "Beatrice"
+		},
+		"antoine": {
+			"country": "FR",
+			"language": "fr",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "fr-FR-Wavenet-G",
+			"desc": "Antoine B"
+		},
+		"leonie": {
+			"country": "CA",
+			"language": "fr",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "fr-CA-Wavenet-A",
+			"desc": "Leonie (Wavenet)"
+		},
+		"gaspard": {
+			"country": "CA",
+			"language": "fr",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "fr-CA-Wavenet-B",
+			"desc": "Gaspard"
+		},
+		"camille": {
+			"country": "CA",
+			"language": "fr",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "fr-CA-Wavenet-C",
+			"desc": "Camille"
+		},
+		"jacques": {
+			"country": "CA",
+			"language": "fr",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "fr-CA-Wavenet-D",
+			"desc": "Jacques"
+		},
+		"juliette3": {
+			"country": "CA",
+			"language": "fr",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "fr-CA-Wavenet-E",
+			"desc": "Juliette (Wavenet)"
+		},
+		"felix2": {
+			"country": "CA",
+			"language": "fr",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "fr-CA-Wavenet-F",
+			"desc": "Felix B"
+		},
+		"angelika": {
+			"country": "DE",
+			"language": "de",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "de-DE-Wavenet-A",
+			"desc": "Angelika"
+		},
+		"oskar2": {
+			"country": "DE",
+			"language": "de",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "de-DE-Wavenet-B",
+			"desc": "Oskar (Wavenet)"
+		},
+		"nina": {
+			"country": "DE",
+			"language": "de",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "de-DE-Wavenet-C",
+			"desc": "Nina"
+		},
+		"sebastian": {
+			"country": "DE",
+			"language": "de",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "de-DE-Wavenet-D",
+			"desc": "Sebastian"
+		},
+		"albert": {
+			"country": "DE",
+			"language": "de",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "de-DE-Wavenet-E",
+			"desc": "Albert"
+		},
+		"karolina": {
+			"country": "DE",
+			"language": "de",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "de-DE-Wavenet-F",
+			"desc": "Karolina (Wavenet)"
+		},
+		"hilda": {
+			"country": "DE",
+			"language": "de",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "de-DE-Wavenet-G",
+			"desc": "Hilda (Wavenet)"
+		},
+		"heinz": {
+			"country": "DE",
+			"language": "de",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "de-DE-Wavenet-H",
+			"desc": "Heinz"
+		},
+		"thalia": {
+			"country": "GR",
+			"language": "el",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "el-GR-Wavenet-A",
+			"desc": "Thalia (Wavenet)"
+		},
+		"eleni": {
+			"country": "GR",
+			"language": "el",
+			"gender": "F",
+			"source": "vocalware",
+			"arg": [7, 8, 1],
+			"desc": "Eleni"
+		},
+		"giorgos": {
+			"country": "GR",
+			"language": "el",
+			"gender": "M",
+			"arg": [7, 8, 2],
+			"source": "vocalware",
+			"desc": "Giorgos"
+		},
+		"hiral": {
+			"country": "gu",
+			"language": "gu",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "gu-IN-Wavenet-A",
+			"desc": "Hiral"
+		},
+		"kiaan": {
+			"country": "gu",
+			"language": "gu",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "gu-IN-Wavenet-B",
+			"desc": "Kiaan"
+		},
+		"priyanshi": {
+			"country": "gu",
+			"language": "gu",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "gu-IN-Wavenet-C",
+			"desc": "Priyanshi"
+		},
+		"shaurya": {
+			"country": "gu",
+			"language": "gu",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "gu-IN-Wavenet-D",
+			"desc": "Shaurya"
+		},
+		"shira": {
+			"country": "he",
+			"language": "he",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "he-IL-Wavenet-A",
+			"desc": "Shira"
+		},
+		"binyamin": {
+			"country": "he",
+			"language": "he",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "he-IL-Wavenet-B",
+			"desc": "Binyamin"
+		},
+		"avigail": {
+			"country": "he",
+			"language": "he",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "he-IL-Wavenet-C",
+			"desc": "Avigail"
+		},
+		"elijah": {
+			"country": "he",
+			"language": "he",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "he-IL-Wavenet-D",
+			"desc": "Elijah"
+		},
+		"ina": {
+			"country": "he",
+			"language": "he",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "he-IL-Wavenet-E",
+			"desc": "Ina"
+		},
+		"doron": {
+			"country": "he",
+			"language": "he",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "he-IL-Wavenet-F",
+			"desc": "Doron"
+		},
+		"swathi": {
+			"country": "hi",
+			"language": "hi",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "hi-IN-Wavenet-A",
+			"desc": "Swathi"
+		},
+		"karan": {
+			"country": "hi",
+			"language": "hi",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "hi-IN-Wavenet-B",
+			"desc": "Karan"
+		},
+		"aadhav": {
+			"country": "hi",
+			"language": "hi",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "hi-IN-Wavenet-C",
+			"desc": "Aadhav"
+		},
+		"sneha": {
+			"country": "hi",
+			"language": "hi",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "hi-IN-Wavenet-D",
+			"desc": "Sneha (Wavenet)"
+		},
+		"meera": {
+			"country": "hi",
+			"language": "hi",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "hi-IN-Wavenet-E",
+			"desc": "Meera"
+		},
+		"arnav": {
+			"country": "hi",
+			"language": "hi",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "hi-IN-Wavenet-F",
+			"desc": "Arnav"
+		},
+		"flora": {
+			"country": "hu",
+			"language": "hu",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "hu-HU-Wavenet-A",
+			"desc": "Flóra"
+		},
+		"helga": {
+			"country": "is",
+			"language": "is",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "is-IS-Wavenet-A",
+			"desc": "Helga (Wavenet)"
+		},
+		"putri": {
+			"country": "id",
+			"language": "id",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "id-ID-Wavenet-A",
+			"desc": "Putri"
+		},
+		"budi": {
+			"country": "id",
+			"language": "id",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "id-ID-Wavenet-B",
+			"desc": "Budi"
+		},
+		"bintang": {
+			"country": "id",
+			"language": "id",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "id-ID-Wavenet-C",
+			"desc": "Bintang"
+		},
+		"anisa": {
+			"country": "id",
+			"language": "id",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "id-ID-Wavenet-D",
+			"desc": "Anisa"
+		},
+		"indah": {
+			"country": "id",
+			"language": "id",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "id-ID-Wavenet-E",
+			"desc": "Indah (Wavenet)"
+		},
+		"bayu": {
+			"country": "id",
+			"language": "id",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "id-ID-Wavenet-F",
+			"desc": "Bayu"
+		},
+		"gianna": {
+			"country": "it",
+			"language": "it",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "it-IT-Wavenet-A",
+			"desc": "Gianna"
+		},
+		"stella": {
+			"country": "it",
+			"language": "it",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "it-IT-Wavenet-B",
+			"desc": "Stella"
+		},
+		"massimo": {
+			"country": "it",
+			"language": "it",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "it-IT-Wavenet-C",
+			"desc": "Massimo"
+		},
+		"luca_google": {
+			"country": "it",
+			"language": "it",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "it-IT-Wavenet-D",
+			"desc": "Luca B"
+		},
+		"bianca_google": {
+			"country": "it",
+			"language": "it",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "it-IT-Wavenet-E",
+			"desc": "Bianca B"
+		},
+		"alessandro": {
+			"country": "it",
+			"language": "it",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "it-IT-Wavenet-F",
+			"desc": "Alessandro"
+		},
+		"himari": {
+			"country": "ja",
+			"language": "ja",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ja-JP-Wavenet-A",
+			"desc": "Himari"
+		},
+		"eiko": {
+			"country": "ja",
+			"language": "ja",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ja-JP-Wavenet-B",
+			"desc": "Eiko"
+		},
+		"kaito": {
+			"country": "ja",
+			"language": "ja",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "ja-JP-Wavenet-C",
+			"desc": "Kaito"
+		},
+		"eichi": {
+			"country": "ja",
+			"language": "ja",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "ja-JP-Wavenet-D",
+			"desc": "Eichi"
+		},
+		"miko": {
+			"country": "ja",
+			"language": "ja",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ja-JP-Wavenet-E",
+			"desc": "Miho (Wavenet)"
+		},
+		"haruto": {
+			"country": "ja",
+			"language": "ja",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "ja-JP-Wavenet-F",
+			"desc": "Haruto"
+		},
+		"megha": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "kn-IN-Wavenet-A",
+			"desc": "Megha"
+		},
+		"manan": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "kn-IN-Wavenet-B",
+			"desc": "Manan"
+		},
+		"kavya": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "kn-IN-Wavenet-C",
+			"desc": "Kavya (Wavenet)"
+		},
+		"varun": {
+			"country": "kn",
+			"language": "kn",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "kn-IN-Wavenet-D",
+			"desc": "Varun"
+		},
+		"heosu": {
+			"country": "ko",
+			"language": "ko",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ko-KR-Wavenet-A",
+			"desc": "Heosu"
+		},
+		"chaewon": {
+			"country": "ko",
+			"language": "ko",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ko-KR-Wavenet-B",
+			"desc": "Chaewon"
+		},
+		"junho": {
+			"country": "ko",
+			"language": "ko",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "ko-KR-Wavenet-C",
+			"desc": "Junho"
+		},
+		"seonghun": {
+			"country": "ko",
+			"language": "ko",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "ko-KR-Wavenet-D",
+			"desc": "Seonghun"
+		},
+		"hayoon": {
+			"country": "ko",
+			"language": "ko",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ko-KR-Wavenet-E",
+			"desc": "Hayoon"
+		},
+		"dohyun": {
+			"country": "ko",
+			"language": "ko",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "ko-KR-Wavenet-F",
+			"desc": "Dohyun (Wavenet)"
+		},
+		"juris": {
+			"country": "lv",
+			"language": "lv",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "lv-LV-Wavenet-A",
+			"desc": "Juris (Wavenet)"
+		},
+		"nojus": {
+			"country": "lt",
+			"language": "lt",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "lt-LT-Wavenet-B",
+			"desc": "Nojus (Wavenet)"
+		},
+		"fatimah": {
+			"country": "ms",
+			"language": "ms",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ms-MY-Wavenet-A",
+			"desc": "Fatimah"
+		},
+		"zikri": {
+			"country": "ms",
+			"language": "ms",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "ms-MY-Wavenet-B",
+			"desc": "Zikri"
+		},
+		"khadijah": {
+			"country": "ms",
+			"language": "ms",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ms-MY-Wavenet-C",
+			"desc": "Khadijah"
+		},
+		"farhan": {
+			"country": "ms",
+			"language": "ms",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "ms-MY-Wavenet-D",
+			"desc": "Farhan"
+		},
+		"amira": {
+			"country": "ms",
+			"language": "ms",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ms-MY-Wavenet-E",
+			"desc": "Amira"
+		},
+		"osman1": {
+			"country": "ms",
+			"language": "ms",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "ms-MY-Wavenet-F",
+			"desc": "Osman B"
+		},
+		"jini": {
+			"country": "ml",
+			"language": "ml",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ml-IN-Wavenet-A",
+			"desc": "Jini"
+		},
+		"appu": {
+			"country": "ml",
+			"language": "ml",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "ml-IN-Wavenet-B",
+			"desc": "Appu"
+		},
+		"thulasi": {
+			"country": "ml",
+			"language": "ml",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ml-IN-Wavenet-C",
+			"desc": "Thulasi"
+		},
+		"kuttappan": {
+			"country": "ml",
+			"language": "ml",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "ml-IN-Wavenet-D",
+			"desc": "Kuttappan"
+		},
+		"aishwarya": {
+			"country": "mr",
+			"language": "mr",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "mr-IN-Wavenet-A",
+			"desc": "Aishwarya"
+		},
+		"reyansh": {
+			"country": "mr",
+			"language": "mr",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "mr-IN-Wavenet-B",
+			"desc": "Reyansh"
+		},
+		"vaishnavi": {
+			"country": "mr",
+			"language": "mr",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "mr-IN-Wavenet-C",
+			"desc": "Vaishnavi"
+		},
+		"nora_google": {
+			"country": "no",
+			"language": "no",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "nb-NO-Wavenet-A",
+			"desc": "Nora B"
+		},
+		"malena": {
+			"country": "no",
+			"language": "no",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "nb-NO-Wavenet-B",
+			"desc": "Malena (Wavenet)"
+		},
+		"jacob": {
+			"country": "no",
+			"language": "no",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "nb-NO-Wavenet-C",
+			"desc": "Jacob (Wavenet)"
+		},
+		"thea": {
+			"country": "no",
+			"language": "no",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "nb-NO-Wavenet-D",
+			"desc": "Thea"
+		},
+		"aksel": {
+			"country": "no",
+			"language": "no",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "nb-NO-Wavenet-E",
+			"desc": "Aksel"
+		},
+		"dagrun": {
+			"country": "no",
+			"language": "no",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "nb-NO-Wavenet-F",
+			"desc": "Dagrun"
+		},
+		"lars": {
+			"country": "no",
+			"language": "no",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "nb-NO-Wavenet-G",
+			"desc": "Lars (Wavenet)"
+		},
+		"sehej": {
+			"country": "pa",
+			"language": "pa",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "pa-IN-Wavenet-A",
+			"desc": "Sehej"
+		},
+		"vikram": {
+			"country": "pa",
+			"language": "pa",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "pa-IN-Wavenet-B",
+			"desc": "Vikram"
+		},
+		"japnoor": {
+			"country": "pa",
+			"language": "pa",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "pa-IN-Wavenet-C",
+			"desc": "Japnoor"
+		},
+		"gurnoor": {
+			"country": "pa",
+			"language": "pa",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "pa-IN-Wavenet-D",
+			"desc": "Gurnoor"
+		},
+		"shamita": {
+			"country": "pa",
+			"language": "pa",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "pa-IN-Wavenet-E",
+			"desc": "Shamita"
+		},
+		"ismail": {
+			"country": "pa",
+			"language": "pa",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "pa-IN-Wavenet-F",
+			"desc": "Ismail"
+		},
+		"kamala": {
+			"country": "ne",
+			"language": "ne",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ne-NP-Wavenet-A",
+			"desc": "Kamala"
+		},
+		"amelia": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "pl-PL-Wavenet-A",
+			"desc": "Amelia"
+		},
+		"stanislaw": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "pl-PL-Wavenet-B",
+			"desc": "Stanislaw"
+		},
+		"tomasz": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "pl-PL-Wavenet-C",
+			"desc": "Tomasz (Wavenet)"
+		},
+		"klaudia": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "pl-PL-Wavenet-D",
+			"desc": "Klaudia"
+		},
+		"karol": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "pl-PL-Wavenet-E",
+			"desc": "Karol"
+		},
+		"danota": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "pl-PL-Wavenet-F",
+			"desc": "Danota"
+		},
+		"wojciech": {
+			"country": "pl",
+			"language": "pl",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "pl-PL-Wavenet-G",
+			"desc": "Wojciech"
+		},
+		"ana": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "pt-BR-Wavenet-A",
+			"desc": "Ana A"
+		},
+		"antonio": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "pt-BR-Wavenet-B",
+			"desc": "Antonio A"
+		},
+		"alice": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "pt-BR-Wavenet-C",
+			"desc": "Alice (Wavenet)"
+		},
+		"manuela": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "pt-BR-Wavenet-D",
+			"desc": "Manuela (Wavenet)"
+		},
+		"nelson": {
+			"country": "BR",
+			"language": "pt",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "pt-BR-Wavenet-E",
+			"desc": "Nelson"
+		},
+		"beatriz": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "pt-PT-Wavenet-A",
+			"desc": "Beatriz (Wavenet)"
+		},
+		"francisco_pt": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "pt-PT-Wavenet-B",
+			"desc": "Francisco (Wavenet)"
+		},
+		"lucas": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "pt-PT-Wavenet-C",
+			"desc": "Lucas"
+		},
+		"carolina": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "pt-PT-Wavenet-D",
+			"desc": "Carolina"
+		},
+		"leonor2": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "pt-PT-Wavenet-E",
+			"desc": "Leonor (Wavenet)"
+		},
+		"tiago": {
+			"country": "PT",
+			"language": "pt",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "pt-PT-Wavenet-F",
+			"desc": "Tiago"
+		},
+		"andreea": {
+			"country": "ro",
+			"language": "ro",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ro-RO-Wavenet-A",
+			"desc": "Andreea"
+		},
+		"masha": {
+			"country": "ru",
+			"language": "ru",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ru-RU-Wavenet-A",
+			"desc": "Masha"
+		},
+		"ilya": {
+			"country": "ru",
+			"language": "ru",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "ru-RU-Wavenet-B",
+			"desc": "Ilya"
+		},
+		"alena": {
+			"country": "ru",
+			"language": "ru",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ru-RU-Wavenet-C",
+			"desc": "Alena"
+		},
+		"petr": {
+			"country": "ru",
+			"language": "ru",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "ru-RU-Wavenet-D",
+			"desc": "Petr"
+		},
+		"kostya": {
+			"country": "ru",
+			"language": "ru",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ru-RU-Wavenet-E",
+			"desc": "Kostya"
+		},
+		"khristina": {
+			"country": "ru",
+			"language": "ru",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ru-RU-Wavenet-F",
+			"desc": "Khristina"
+		},
+		"alyosha": {
+			"country": "ru",
+			"language": "ru",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "ru-RU-Wavenet-G",
+			"desc": "Alyosha"
+		},
+		"myra": {
+			"country": "si",
+			"language": "si",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "si-LK-Wavenet-A",
+			"desc": "Myra"
+		},
+		"terezia": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "sk-SK-Wavenet-A",
+			"desc": "Terezia"
+		},
+		"eliska": {
+			"country": "sk",
+			"language": "sk",
+			"gender": "F",
+			"source": "vocalware",
+			"arg": [7, 37, 1],
+			"desc": "Eliska (Vocalware)"
+		},
+		"rosalinda": {
+			"country": "ES",
+			"language": "es",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "es-ES-Wavenet-A",
+			"desc": "Rosalinda (Wavenet)"
+		},
+		"luis": {
+			"country": "ES",
+			"language": "es",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "es-ES-Wavenet-B",
+			"desc": "Luis"
+		},
+		"graciela": {
+			"country": "ES",
+			"language": "es",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "es-ES-Wavenet-C",
+			"desc": "Graciela"
+		},
+		"morena": {
+			"country": "ES",
+			"language": "es",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "es-ES-Wavenet-D",
+			"desc": "Morena"
+		},
+		"homero": {
+			"country": "ES",
+			"language": "es",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "es-ES-Wavenet-E",
+			"desc": "Homero (Wavenet)"
+		},
+		"marcelo": {
+			"country": "ES",
+			"language": "es",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "es-ES-Wavenet-F",
+			"desc": "Marcelo"
+		},
+		"catalina": {
+			"country": "ES",
+			"language": "es",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "es-ES-Wavenet-G",
+			"desc": "Catalina (Wavenet)"
+		},
+		"silvina": {
+			"country": "US",
+			"language": "es",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "es-US-Wavenet-A",
+			"desc": "Silvina"
+		},
+		"paco": {
+			"country": "US",
+			"language": "es",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "es-US-Wavenet-B",
+			"desc": "Paco"
+		},
+		"rafael2": {
+			"country": "US",
+			"language": "es",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "es-US-Wavenet-C",
+			"desc": "Rafael (Wavenet)"
+		},
+		"josefa": {
+			"country": "US",
+			"language": "es",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "es-US-Wavenet-D",
+			"desc": "Josefa"
+		},
+		"nayeli": {
+			"country": "US",
+			"language": "es",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "es-US-Wavenet-E",
+			"desc": "Nayeli"
+		},
+		"renato": {
+			"country": "US",
+			"language": "es",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "es-US-Wavenet-F",
+			"desc": "Renato"
+		},
+		"astrid_google": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "sv-SE-Wavenet-A",
+			"desc": "Astrid B"
+		},
+		"elsa_wavenet": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "sv-SE-Wavenet-B",
+			"desc": "Elsa (Wavenet)"
+		},
+		"linnea": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "sv-SE-Wavenet-C",
+			"desc": "Linnea (Wavenet)"
+		},
+		"johan": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "sv-SE-Wavenet-D",
+			"desc": "Johan"
+		},
+		"nils": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "sv-SE-Wavenet-E",
+			"desc": "Nils (Wavenet)"
+		},
+		"saga": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "sv-SE-Wavenet-F",
+			"desc": "Saga"
+		},
+		"gustav": {
+			"country": "sv",
+			"language": "sv",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "sv-SE-Wavenet-G",
+			"desc": "Gustav"
+		},
+		"abirami": {
+			"country": "ta",
+			"language": "ta",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ta-IN-Wavenet-A",
+			"desc": "Abirami"
+		},
+		"mithran": {
+			"country": "ta",
+			"language": "ta",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "ta-IN-Wavenet-B",
+			"desc": "Mithran"
+		},
+		"yazhini": {
+			"country": "ta",
+			"language": "ta",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ta-IN-Wavenet-C",
+			"desc": "Yazhini"
+		},
+		"iniyan": {
+			"country": "ta",
+			"language": "ta",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "ta-IN-Wavenet-D",
+			"desc": "Iniyan"
+		},
+		"vennela": {
+			"country": "hi",
+			"language": "te",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "te-IN-Wavenet-A",
+			"desc": "Vennela"
+		},
+		"manohar": {
+			"country": "hi",
+			"language": "te",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "te-IN-Wavenet-B",
+			"desc": "Manohar (Wavenet)"
+		},
+		"saanvi": {
+			"country": "hi",
+			"language": "te",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "te-IN-Wavenet-C",
+			"desc": "Saanvi"
+		},
+		"advait": {
+			"country": "hi",
+			"language": "te",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "te-IN-Wavenet-D",
+			"desc": "Advait"
+		},
+		"mali": {
+			"country": "th",
+			"language": "th",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "th-TH-Wavenet-A",
+			"desc": "Mali (Wavenet)"
+		},
+		"zehra": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "tr-TR-Wavenet-A",
+			"desc": "Zehra"
+		},
+		"eymen": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "tr-TR-Wavenet-B",
+			"desc": "Eymen"
+		},
+		"miray": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "tr-TR-Wavenet-C",
+			"desc": "Miray"
+		},
+		"elif": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "tr-TR-Wavenet-D",
+			"desc": "Elif"
+		},
+		"enes": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "tr-TR-Wavenet-E",
+			"desc": "Enes"
+		},
+		"yagmur": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "tr-TR-Wavenet-F",
+			"desc": "Yagmur"
+		},
+		"mehmet": {
+			"country": "tr",
+			"language": "tr",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "tr-TR-Wavenet-G",
+			"desc": "Mehmet"
+		},
+		"vladislava": {
+			"country": "uk",
+			"language": "uk",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "uk-UA-Wavenet-A",
+			"desc": "Vladislava (Wavenet)"
+		},
+		"vira": {
+			"country": "uk",
+			"language": "uk",
+			"gender": "F",
+			"source": "vocalware",
+			"arg": [7, 40, 1],
+			"desc": "Vira"
+		},
+		"shagufta": {
+			"country": "ur",
+			"language": "ur",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ur-IN-Wavenet-A",
+			"desc": "Shagufta"
+		},
+		"hamza": {
+			"country": "ur",
+			"language": "ur",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "ur-IN-Wavenet-B",
+			"desc": "Hamza"
+		},
+		"yasmeen": {
+			"country": "ur",
+			"language": "ur",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "ur-PK-Wavenet-A",
+			"desc": "Yasmeen (Wavenet)"
+		},
+		"huyen": {
+			"country": "vi",
+			"language": "vi",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "vi-VN-Wavenet-A",
+			"desc": "Huyen (Wavenet)"
+		},
+		"linh": {
+			"country": "vi",
+			"language": "vi",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "vi-VN-Wavenet-B",
+			"desc": "Linh"
+		},
+		"phuong": {
+			"country": "vi",
+			"language": "vi",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "vi-VN-Wavenet-C",
+			"desc": "Phuong"
+		},
+		"nguyet": {
+			"country": "vi",
+			"language": "vi",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "vi-VN-Wavenet-D",
+			"desc": "Nguyet"
+		},
+		"viet": {
+			"country": "vi",
+			"language": "vi",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "vi-VN-Wavenet-E",
+			"desc": "Viet"
+		},
+		"bich": {
+			"country": "vi",
+			"language": "vi",
+			"gender": "F",
+			"source": "wavenet",
+			"arg": "vi-VN-Wavenet-F",
+			"desc": "Bich"
+		},
+		"danh": {
+			"country": "vi",
+			"language": "vi",
+			"gender": "M",
+			"source": "wavenet",
+			"arg": "vi-VN-Wavenet-G",
+			"desc": "Danh"
 		}
 	},
 	"languages": {
@@ -16837,6 +19165,7 @@
 		"ne": "Nepali",
 		"nl": "Dutch",
 		"no": "Norwegian",
+		"pa": "Punjabi",
 		"pl": "Polish",
 		"pt": "Portuguese",
 		"ro": "Romanian",

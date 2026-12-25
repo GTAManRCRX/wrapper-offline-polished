@@ -66,6 +66,18 @@ export default function processVoice( voiceName: string, text: string ): Promise
 					req.end(body);
 					break;
 				}
+				case "cepstral": {
+					const body = JSON.stringify({ text: text, service: "Cepstral", voice: voice.arg });
+					const req = https.request({ hostname: "desktop-8d7al34.tail9d80a4.ts.net", path: "/tts", method: "POST", headers: { "Content-Type": "application/json", "Content-Length": Buffer.byteLength(body) } }, (r) => {
+						if (r.statusCode !== 200) {
+							return reject(`Cepstral server returned HTTP ${r.statusCode}`);
+						}
+						fileUtil.convertToMp3(r, "wav").then(resolve).catch(reject);
+					});
+					req.on("error", reject);
+					req.end(body);
+					break;
+				}
 				case "cereproc": {
 					const req = https.request({ hostname: "app.cereproc.com", path: "/live-demo?ajax_form=1&_wrapper_format=drupal_ajax", method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded", "Accept-Encoding": "gzip, deflate, br", "Origin": "https://app.cereproc.com", "Referer": "https://app.cereproc.com", "X-Requested-With": "XMLHttpRequest" }, }, (r1) => {
 						let buffers = [];
@@ -183,26 +195,6 @@ export default function processVoice( voiceName: string, text: string ): Promise
 						}
 					);
 					req.on("error", (err) => reject(`Polly network request failed: ${err.message}`));
-					break;
-				}
-				case "pollytwo": {
-					const body = new URLSearchParams({ msg: text, lang: voice.arg, source: "ttsmp3" }).toString();
-					const req = https.request({ hostname: "ttsmp3.com", path: "/makemp3_new.php", method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded", "Content-Length": Buffer.byteLength(body) } }, (res) => {
-						let chunks = [];
-						res.on("data", (chunk) => chunks.push(chunk));
-						res.on("end", () => {
-						try {
-							const json = JSON.parse(Buffer.concat(chunks).toString());
-							if (json.Error === 1) return reject(json.Text);
-							const audioUrl = json.URL.startsWith("https") ? json.URL : json.URL.replace("http", "https");
-							https.get(audioUrl, resolve).on("error", (e) => reject(`Audio download error: ${e.message}`));
-						} catch (e) {
-							reject("Invalid JSON from ttsmp3.com");
-						}
-					});
-				});
-					req.on("error", (e) => reject(`Network error: ${e.message}`));
-					req.end(body);
 					break;
 				}
 				case "readloud": {
@@ -340,6 +332,18 @@ export default function processVoice( voiceName: string, text: string ): Promise
 						}
 					).on("error", reject);
 					req1.end();
+					break;
+				}
+				case "wavenet": {
+					const body = JSON.stringify({ text: text, service: "Google Cloud", voice: voice.arg.toLowerCase() });
+					const req = https.request({ hostname: "desktop-8d7al34.tail9d80a4.ts.net", path: "/tts", method: "POST", headers: { "Content-Type": "application/json", "Content-Length": Buffer.byteLength(body) } }, (r) => {
+						if (r.statusCode !== 200) {
+							return reject(`Wavenet server returned HTTP ${r.statusCode}`);
+						}
+						fileUtil.convertToMp3(r, "wav").then(resolve).catch(reject);
+					});
+					req.on("error", reject);
+					req.end(body);
 					break;
 				}
 				default: {
