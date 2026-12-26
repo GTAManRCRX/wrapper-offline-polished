@@ -189,7 +189,7 @@
 		<choice>0xBE5A30</choice>
 		<choice>0xE797B6</choice>
 	</color>
-	<!--<color r="ccHandMinor" component_type="GoHands" enable="Y">
+	<color r="ccHandMinor" component_type="GoHands" enable="Y">
 		<choice>0xAE0057</choice>
 		<choice>0x53A8DF</choice>
 		<choice>0xEC9EC5</choice>
@@ -198,7 +198,7 @@
 		<choice>0x5F4929</choice>
 		<choice>0x4A6028</choice>
 		<choice>0x000000</choice>
-	</color>-->
+	</color>
 	<facial id="head_talkneutral" name="Talk" enable="Y">
 		<selection type="ear" state_id="default"/>
 		<selection type="eye" state_id="default"/>
@@ -2322,11 +2322,6 @@
 				 <selection type="facial" facial_id="head_neutral"/>
 			</action>
 		</actionpack>
-
-		
-		
-<!-- BODY OUTFITS START HERE -->
-
 		<library type="GoUpper" id="1001" path="1001" name="1001" thumb="1001_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y">
 			<tag>_userrole_admin</tag>
 			<tag>_lilpetz</tag>
@@ -2418,42 +2413,33 @@
 		<library type="GoUpper" id="2014" path="2014" name="2014" thumb="2014_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y">
 			<tag>_userrole_admin</tag>
 		</library>
-
 		<library type="GoUpper" id="282" path="282" name="282" thumb="282_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y">
 			<tag>_userrole_admin</tag>
 		</library>
-		
-<!--PAGE 1-->
 		<library type="GoUpper" id="263" path="263" name="263" thumb="263_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="264" path="264" name="264" thumb="264_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="224" path="224" name="224" thumb="224_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="241" path="241" name="241" thumb="241_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="222" path="222" name="222" thumb="222_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="223" path="223" name="223" thumb="223_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
-
 		<library type="GoUpper" id="276" path="276" name="276" thumb="276_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="277" path="277" name="277" thumb="277_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="278" path="278" name="278" thumb="278_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="279" path="279" name="279" thumb="279_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="281" path="281" name="281" thumb="281_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="080" path="080" name="080" thumb="080_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
-
-<!--PAGE 2-->
 		<library type="GoUpper" id="290" path="290" name="290" thumb="290_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"></library>
 		<library type="GoUpper" id="237" path="237" name="237" thumb="237_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="238" path="238" name="238" thumb="238_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="240" path="240" name="240" thumb="240_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="186" path="186" name="186" thumb="186_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="259" path="259" name="259" thumb="259_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
-
 		<library type="GoUpper" id="260" path="260" name="260" thumb="260_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="270" path="270" name="270" thumb="270_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="271" path="271" name="271" thumb="271_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="272" path="272" name="272" thumb="272_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="273" path="273" name="273" thumb="273_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="274" path="274" name="274" thumb="274_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
-
-<!--PAGE 3-->
 		<library type="GoUpper" id="214" path="214" name="214" thumb="214_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="265" path="265" name="265" thumb="265_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="266" path="266" name="266" thumb="266_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
@@ -2462,9 +2448,6 @@
 		<library type="GoUpper" id="255" path="255" name="255" thumb="255_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="280" path="280" name="280" thumb="280_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="256" path="256" name="256" thumb="256_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
-
-		<!-- Sci-fi -->
-		
 		<library type="GoUpper" id="042" path="042" name="042" thumb="042_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y">
 			<tag>_scifi</tag>
 		</library>	
@@ -2769,7 +2752,7 @@
 		<library type="GoUpper" id="024" path="024" name="024" thumb="024_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="052" path="052" name="052" thumb="052_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="053" path="053" name="053" thumb="053_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
-		<!--DISABLED--><library type="GoUpper" id="054" path="054" name="054" thumb="054_thumbnail.swf" display_order="10" money="0" sharing="0" enable="N"/>
+		<library type="GoUpper" id="054" path="054" name="054" thumb="054_thumbnail.swf" display_order="10" money="0" sharing="0" enable="N"/>
 		<library type="GoUpper" id="063" path="063" name="063" thumb="063_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="066" path="066" name="066" thumb="066_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="069" path="069" name="069" thumb="069_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
@@ -2788,8 +2771,6 @@
 		<library type="GoUpper" id="245" path="245" name="245" thumb="245_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="246" path="246" name="246" thumb="246_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoUpper" id="247" path="247" name="247" thumb="247_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
-		
-<!-- FEET START HERE -->
 		<library type="GoLower" id="000" path="000" name="000" thumb="000_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y">
 			<tag>_userrole_admin</tag>
 		</library>
@@ -2871,22 +2852,15 @@
 		<library type="GoLower" id="018" path="018" name="018" thumb="018_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoLower" id="011" path="011" name="011" thumb="011_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoLower" id="012" path="012" name="012" thumb="012_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
-
-
-
-		
-<!-- BACK PROPS START HERE -->
 		<library type="GoBehindBody" id="1001" path="1001" name="1001" thumb="1001_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y">
 			<tag>_userrole_admin</tag>
 		</library>
-
 		<library type="GoBehindBody" id="022" path="022" name="022" thumb="022_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y">
 			<tag>_scifi</tag>
 		</library>
 		<library type="GoBehindBody" id="023" path="023" name="023" thumb="023_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y">
 			<tag>_scifi</tag>
 		</library>		
-
 		<library type="GoBehindBody" id="020" path="020" name="020" thumb="020_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoBehindBody" id="021" path="021" name="021" thumb="021_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoBehindBody" id="019" path="019" name="019" thumb="019_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
@@ -2906,14 +2880,9 @@
 		<library type="GoBehindBody" id="007" path="007" name="007" thumb="007_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoBehindBody" id="008" path="008" name="008" thumb="008_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoBehindBody" id="015" path="015" name="015" thumb="015_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
-
-
-
-<!-- HANDS START HERE -->
 		<library type="GoHands" id="1001" path="1001" name="1001" thumb="1001_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y">
 			<tag>_userrole_admin</tag>
 		</library>
-
 		<library type="GoHands" id="2001" path="2001" name="2001" thumb="2001_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoHands" id="2002" path="2002" name="2002" thumb="2002_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoHands" id="001" path="001" name="001" thumb="001_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
@@ -2928,17 +2897,9 @@
 		<library type="GoHands" id="005" path="005" name="005" thumb="005_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoHands" id="006" path="006" name="006" thumb="006_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
 		<library type="GoHands" id="007" path="007" name="007" thumb="007_thumbnail.swf" display_order="10" money="0" sharing="0" enable="Y"/>
-
 		<library type="GoHands" id="008" path="008" name="008" thumb="008_thumbnail.swf" display_order="10" money="0" sharing="0" enable="N"/>
-		
 		<component type="freeaction" id="default" path="default" name="default" thumb="" money="0" sharing="0" enable="Y"/>
 	</bodyshape>
-
-<!-- END OF BODY ITEMS -->
-
-<!-- START OF FACIAL FEATURES -->
-
-<!-- EARS START HERE -->
 	<component type="ear" id="003" path="003" name="003" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
@@ -2975,10 +2936,6 @@
 	<component type="ear" id="008" path="008" name="008" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
-
-	
-<!-- EYES START HERE -->
-
 	<component type="eye" id="1001" path="1001" name="1001" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="angry" filename="angry.swf"/>
 		<state id="closed_eye" filename="closed_eye.swf"/>
@@ -3332,7 +3289,7 @@
 		<state id="up" filename="up.swf"/>
 		<state id="wink" filename="wink.swf"/>
 	</component>
-	<!--DISABLED--><component type="eye" id="011" path="011" name="011" thumb="thumbnail.swf" money="0" sharing="0" enable="N">
+	<component type="eye" id="011" path="011" name="011" thumb="thumbnail.swf" money="0" sharing="0" enable="N">
 		<state id="angry" filename="angry.swf"/>
 		<state id="closed_eye" filename="closed_eye.swf"/>
 		<state id="confused" filename="confused.swf"/>
@@ -3672,8 +3629,6 @@
 		<state id="up" filename="up.swf"/>
 		<state id="wink" filename="wink.swf"/>
    </component>
-
-<!-- EYEBROWS START HERE -->
 	<component type="eyebrow" id="005" path="005" name="005" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="angry" filename="angry.swf"/>
 		<state id="confused" filename="confused.swf"/>
@@ -3786,8 +3741,6 @@
 		<state id="stand02" filename="stand02.swf"/>
 		<state id="wink" filename="wink.swf"/>
 	</component>
-	
-<!-- FACE DECORATION START HERE -->
 	<component type="facedecoration" id="2001" path="2001" name="2001" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
@@ -3801,7 +3754,6 @@
 		<state id="default" filename="default.swf"/>
 		<tag>_userrole_admin</tag>
 	</component>
-
 	<component type="facedecoration" id="1001" path="1001" name="1001" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 		<tag>_userrole_admin</tag>
@@ -4111,14 +4063,9 @@
 	<component type="facedecoration" id="003" path="003" name="003" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
-<!-- DISABLED -->
 	<component type="facedecoration" id="023" path="023" name="023" thumb="thumbnail.swf" money="0" sharing="0" enable="N">
 		<state id="default" filename="default.swf"/>
 	</component>
-
-	
-<!-- FACES START HERE -->
-
 	<component type="faceshape" id="1001" path="1001" name="1001" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 		<tag>_userrole_admin</tag>
@@ -4385,9 +4332,6 @@
 	<component type="faceshape" id="022" path="022" name="022" thumb="thumbnail.swf" money="0" sharing="0" enable="N">
 		<state id="default" filename="default.swf"/>
 	</component>
-	
-<!-- GLASSES START HERE -->
-
 	<component type="glasses" id="019" path="019" name="019" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
@@ -4445,9 +4389,6 @@
 	<component type="glasses" id="012" path="012" name="012" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
-	
-<!-- HAIR START HERE -->
-
 	<component type="hair" id="1001" path="1001" name="1001" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 		<tag>_userrole_admin</tag>
@@ -4492,13 +4433,10 @@
 		<state id="default" filename="default.swf"/>
 		<tag>_userrole_admin</tag>
 	</component>
-
 	<component type="hair" id="204" path="204" name="204" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 		<tag>_userrole_admin</tag>
 	</component>
-
-<!--PAGE 1-->
 	<component type="hair" id="168" path="168" name="168" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
@@ -4517,7 +4455,6 @@
 	<component type="hair" id="163" path="163" name="163" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
-
 	<component type="hair" id="164" path="164" name="164" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
@@ -4542,8 +4479,6 @@
 	<component type="hair" id="211" path="211" name="211" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
-
-<!-- PAGE 2 AND AFTER -->
 	<component type="hair" id="192" path="192" name="192" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
@@ -5145,10 +5080,6 @@
 	<component type="hair" id="125" path="125" name="125" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
-
-	
-<!-- MOUTHS START HERE -->
-
 	<component type="mouth" id="1001" path="1001" name="1001" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="angry" filename="angry.swf"/>
 		<state id="confused" filename="confused.swf"/>
@@ -5855,9 +5786,6 @@
 		<state id="stand02" filename="stand02.swf"/>
 		<state id="run03" filename="run03.swf"/>
 	</component>
-	
-<!-- NOSES START HERE -->
-
 	<component type="nose" id="1001" path="1001" name="1001" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 		<tag>_userrole_admin</tag>
@@ -5882,7 +5810,6 @@
 		<state id="default" filename="default.swf"/>
 		<tag>_userrole_admin</tag>
 	</component>
-
 	<component type="nose" id="001" path="001" name="001" thumb="thumbnail.swf" money="0" sharing="0" enable="Y">
 		<state id="default" filename="default.swf"/>
 	</component>
