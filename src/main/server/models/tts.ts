@@ -250,36 +250,29 @@ export default function processVoice( voiceName: string, text: string ): Promise
 				}
 				case "tiktok": {
 					text = text.slice(0, 300).trim();
-					const params = new URLSearchParams({ aid: "1233", req_text: text, region: voice.country, text_speaker: voice.arg, }).toString();
-					const req = https.request({ hostname: "api16-normal-useast5.us.tiktokv.com", path: `/media/api/text/speech/invoke/?${params}`, method: "POST", headers: { "cache-control": "no-cache", "content-type": "application/json", "cookie": "sessionid=cc11cb1a8f38fd855aad30660349dd8a", "responsetype": "ResponseType.json", "sdk-version": "2", "user-agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10.15; rv:98.0) Gecko/20100101 Firefox/98.0" }, timeout: 10000 },
-						(r) => {
-							if (r.statusCode < 200 || r.statusCode >= 300) {
-								return reject(`TikTok server returned HTTP ${r.statusCode}`);
-							}
-							let body = "";
-							r.on("error", (e) => reject(e));
-							r.on("data", (c) => body += c);
-							r.on("end", () => {
-								try {
-									const json = JSON.parse(body);
-									if (json.status_code !== 0) {
-										return reject(`TikTok API error: ${json.status_code} - ${json.message || "Unknown error"}`);
-									}
-									if (!json.data || !json.data.v_str) {
-										return reject("TikTok API response is missing voice data");
-									}
-									resolve(Buffer.from(json.data.v_str, "base64"));
-								} catch (e) {
-									reject(`Failed to parse TikTok response: ${e.message}`);
+					const body = new URLSearchParams({ text: text, voice: voice.arg, service: "TikTok", }).toString();
+					const req = https.request({ hostname: "lazypy.ro", path: "/tts/request_tts.php", method: "POST", headers: { "Content-Type": "application/x-www-form-urlencoded", "Content-Length": Buffer.byteLength(body) } }, (res) => {
+						let chunks = [];
+						res.on("data", (chunk) => chunks.push(chunk));
+						res.on("end", () => {
+							try {
+								const json = JSON.parse(Buffer.concat(chunks).toString());
+								if (json.success !== true) {
+									return reject(`TikTok proxy error: ${json.error_msg || "Unknown error"}`);
 								}
-							});
-						}
-					);
-					req.on("error", (e) => reject(`Network error: ${e.message}`));
-					req.on("timeout", () => {req.destroy();
-						reject("TikTok request timed out");
+								https.get(json.audio_url, (audioRes) => {
+									if (audioRes.statusCode !== 200) {
+										return reject(`TikTok audio download error: ${audioRes.statusCode}`);
+									}
+									resolve(audioRes);
+								}).on("error", reject);
+							} catch (e) {
+								reject("TikTok proxy error: Invalid JSON response from lazypy");
+							}
+						});
 					});
-					req.end();
+					req.on("error", (e) => reject(`Network error: ${e.message}`));
+					req.end(body);
 					break;
 				}
 				case "vocalware": {

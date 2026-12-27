@@ -13371,14 +13371,6 @@
 			"source": "tiktok",
 			"desc": "Emotional"
 		},
-		"en_male_smith": {
-			"country": "GB",
-			"language": "en",
-			"gender": "M",
-			"arg": "en_male_smith",
-			"source": "tiktok",
-			"desc": "Smith"
-		},
 		"en_male_cody": {
 			"country": "US",
 			"language": "en",
@@ -13707,118 +13699,6 @@
 			"source": "tiktok",
 			"desc": "Olantekkers"
 		},
-		"BV027_streaming": {
-			"country": "US",
-			"language": "en",
-			"gender": "F",
-			"arg": "BV027_streaming",
-			"source": "tiktok",
-			"desc": "Amelia (Tiktok)"
-		},
-		"BV028_TOBI_streaming": {
-			"country": "US",
-			"language": "en",
-			"gender": "M",
-			"arg": "BV028_TOBI_streaming",
-			"source": "tiktok",
-			"desc": "Tobi"
-		},
-		"BV029_streaming": {
-			"country": "US",
-			"language": "en",
-			"gender": "F",
-			"arg": "BV029_streaming",
-			"source": "tiktok",
-			"desc": "Candace"
-		},
-		"BV031_streaming": {
-			"country": "GB",
-			"language": "en",
-			"gender": "F",
-			"arg": "BV031_streaming",
-			"source": "tiktok",
-			"desc": "Kimmi"
-		},
-		"BV127_streaming": {
-			"country": "US",
-			"language": "en",
-			"gender": "M",
-			"arg": "BV127_streaming",
-			"source": "tiktok",
-			"desc": "Story teller"
-		},
-		"BV502_streaming": {
-			"country": "US",
-			"language": "en",
-			"gender": "F",
-			"arg": "BV502_streaming",
-			"source": "tiktok",
-			"desc": "Aggie"
-		},
-		"BV503_streaming": {
-			"country": "US",
-			"language": "en",
-			"gender": "F",
-			"arg": "BV503_streaming",
-			"source": "tiktok",
-			"desc": "Ariana"
-		},
-		"BV504_streaming": {
-			"country": "US",
-			"language": "en",
-			"gender": "M",
-			"arg": "BV504_streaming",
-			"source": "tiktok",
-			"desc": "Jackson (TikTok)"
-		},
-		"BV510_streaming": {
-			"country": "US",
-			"language": "en",
-			"gender": "M",
-			"arg": "BV510_streaming",
-			"source": "tiktok",
-			"desc": "Ted"
-		},
-		"BV138_streaming": {
-			"country": "US",
-			"language": "en",
-			"gender": "F",
-			"arg": "BV138_streaming",
-			"source": "tiktok",
-			"desc": "Lorraine"
-		},
-		"BV511_streaming": {
-			"country": "US",
-			"language": "en",
-			"gender": "F",
-			"arg": "BV511_streaming",
-			"source": "tiktok",
-			"desc": "Ava (TikTok)"
-		},
-		"BV505_streaming": {
-			"country": "US",
-			"language": "en",
-			"gender": "F",
-			"arg": "BV505_streaming",
-			"source": "tiktok",
-			"desc": "Alicia"
-		},
-		"BV506_streaming": {
-			"country": "US",
-			"language": "en",
-			"gender": "F",
-			"arg": "BV506_streaming",
-			"source": "tiktok",
-			"desc": "Lily (TikTok)"
-		},
-		"BV516_streaming": {
-			"country": "AU",
-			"language": "en",
-			"gender": "M",
-			"arg": "BV516_streaming",
-			"source": "tiktok",
-			"desc": "Henry (TikTok)"
-		},
 		"tiktok_fr_001": {
 			"country": "FR",
 			"language": "fr",
@@ -13834,14 +13714,6 @@
 			"arg": "fr_002",
 			"source": "tiktok",
 			"desc": "Bastien"
-		},
-		"BV078_streaming": {
-			"country": "FR",
-			"language": "fr",
-			"gender": "F",
-			"arg": "BV078_streaming",
-			"source": "tiktok",
-			"desc": "Enzo"
 		},
 		"tiktok_de_001": {
 			"country": "DE",
@@ -13866,14 +13738,6 @@
 			"arg": "it_male_m18",
 			"source": "tiktok",
 			"desc": "Luigi"
-		},
-		"BV087_streaming": {
-			"country": "it",
-			"language": "it",
-			"gender": "M",
-			"arg": "BV087_streaming",
-			"source": "tiktok",
-			"desc": "Emiliano"
 		},
 		"tiktok_es_002": {
 			"country": "ES",
@@ -13923,14 +13787,6 @@
 			"source": "tiktok",
 			"desc": "Super mama"
 		},
-		"BV065_streaming": {
-			"country": "MX",
-			"language": "es",
-			"gender": "F",
-			"arg": "BV065_streaming",
-			"source": "tiktok",
-			"desc": "Claudia (TikTok)"
-		},
 		"tiktok_br_003": {
 			"country": "BR",
 			"language": "pt",
@@ -13954,22 +13810,6 @@
 			"arg": "br_005",
 			"source": "tiktok",
 			"desc": "Lucas (TikTok)"
-		},
-		"BV531_streaming": {
-			"country": "BR",
-			"language": "pt",
-			"gender": "M",
-			"arg": "BV531_streaming",
-			"source": "tiktok",
-			"desc": "Carlos (TikTok)"
-		},
-		"BV530_streaming": {
-			"country": "BR",
-			"language": "pt",
-			"gender": "F",
-			"arg": "BV530_streaming",
-			"source": "tiktok",
-			"desc": "Regiane"
 		},
 		"pt_female_lhays": {
 			"country": "PT",
@@ -14018,62 +13858,6 @@
 			"arg": "id_male_putra",
 			"source": "tiktok",
 			"desc": "Putra"
-		},
-		"BV083_streaming": {
-			"country": "tr",
-			"language": "tr",
-			"gender": "M",
-			"arg": "BV083_streaming",
-			"source": "tiktok",
-			"desc": "Adahan"
-		},
-		"BV068_streaming": {
-			"country": "ru",
-			"language": "ru",
-			"gender": "F",
-			"arg": "BV068_streaming",
-			"source": "tiktok",
-			"desc": "Elizaveta"
-		},
-		"BV075_streaming": {
-			"country": "vi",
-			"language": "vi",
-			"gender": "M",
-			"arg": "BV075_streaming",
-			"source": "tiktok",
-			"desc": "Truong"
-		},
-		"BV074_streaming": {
-			"country": "vi",
-			"language": "vi",
-			"gender": "F",
-			"arg": "BV074_streaming",
-			"source": "tiktok",
-			"desc": "Huyen (TikTok)"
-		},
-		"BV092_streaming": {
-			"country": "ms",
-			"language": "ms",
-			"gender": "F",
-			"arg": "BV092_streaming",
-			"source": "tiktok",
-			"desc": "Siti"
-		},
-		"BV570_streaming": {
-			"country": "SA",
-			"language": "ar",
-			"gender": "M",
-			"arg": "BV570_streaming",
-			"source": "tiktok",
-			"desc": "Ismael"
-		},
-		"BV160_streaming": {
-			"country": "id",
-			"language": "id",
-			"gender": "M",
-			"arg": "BV160_streaming",
-			"source": "tiktok",
-			"desc": "Bambang"
 		},
 		"zh_female_qingxin": {
 			"country": "zh",
@@ -14171,310 +13955,6 @@
 			"source": "tiktok",
 			"desc": "Xiaoming"
 		},
-		"BV002_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "M",
-			"arg": "BV002_streaming",
-			"source": "tiktok",
-			"desc": "Xiao-Ming"
-		},
-		"BV700_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "F",
-			"arg": "BV700_streaming",
-			"source": "tiktok",
-			"desc": "Cancan"
-		},
-		"BV701_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "M",
-			"arg": "BV701_streaming",
-			"source": "tiktok",
-			"desc": "Qingcang"
-		},
-		"BV021_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "M",
-			"arg": "BV021_streaming",
-			"source": "tiktok",
-			"desc": "Xiao-Peng"
-		},
-		"BV123_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "M",
-			"arg": "BV123_streaming",
-			"source": "tiktok",
-			"desc": "Sunshine male 1"
-		},
-		"BV107_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "M",
-			"arg": "BV107_streaming",
-			"source": "tiktok",
-			"desc": "Uncle Qing"
-		},
-		"BV104_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "F",
-			"arg": "BV104_streaming",
-			"source": "tiktok",
-			"desc": "Tian-Qi"
-		},
-		"BV004_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "M",
-			"arg": "BV004_streaming",
-			"source": "tiktok",
-			"desc": "Ming-Hao"
-		},
-		"BV102_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "M",
-			"arg": "BV102_streaming",
-			"source": "tiktok",
-			"desc": "Hong-Hui"
-		},
-		"BV405_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "F",
-			"arg": "BV405_streaming",
-			"source": "tiktok",
-			"desc": "Jing-Yi"
-		},
-		"BV007_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "F",
-			"arg": "BV007_streaming",
-			"source": "tiktok",
-			"desc": "Shu-Ying"
-		},
-		"BV419_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "M",
-			"arg": "BV419_streaming",
-			"source": "tiktok",
-			"desc": "Run-Quan"
-		},
-		"BV415_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "M",
-			"arg": "BV415_streaming",
-			"source": "tiktok",
-			"desc": "Tongtong"
-		},
-		"BV408_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "M",
-			"arg": "BV408_streaming",
-			"source": "tiktok",
-			"desc": "Guo-Yong"
-		},
-		"BV426_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "F",
-			"arg": "BV426_streaming",
-			"source": "tiktok",
-			"desc": "Ke-Xin"
-		},
-		"BV428_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "F",
-			"arg": "BV428_streaming",
-			"source": "tiktok",
-			"desc": "Zi-Xuan"
-		},
-		"BV403_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "F",
-			"arg": "BV403_streaming",
-			"source": "tiktok",
-			"desc": "Zi-Han"
-		},
-		"BV158_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "M",
-			"arg": "BV158_streaming",
-			"source": "tiktok",
-			"desc": "Long-Fei"
-		},
-		"BR001_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "F",
-			"arg": "BR001_streaming",
-			"source": "tiktok",
-			"desc": "Male rapper 4"
-		},
-		"BV411_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "F",
-			"arg": "BV411_streaming",
-			"source": "tiktok",
-			"desc": "Xiaoshuai"
-		},
-		"BV418_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "F",
-			"arg": "BV418_streaming",
-			"source": "tiktok",
-			"desc": "Hai-Tao"
-		},
-		"BV120_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "M",
-			"arg": "BV120_streaming",
-			"source": "tiktok",
-			"desc": "Huai-Hai"
-		},
-		"BV056_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "M",
-			"arg": "BV056_streaming",
-			"source": "tiktok",
-			"desc": "Sunshine male 2"
-		},
-		"BV005_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "F",
-			"arg": "BV005_streaming",
-			"source": "tiktok",
-			"desc": "Ru-Xuan"
-		},
-		"BV064_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "F",
-			"arg": "BV064_streaming",
-			"source": "tiktok",
-			"desc": "Meng-Yao"
-		},
-		"BV063_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "M",
-			"arg": "BV063_streaming",
-			"source": "tiktok",
-			"desc": "Cartoon sponge"
-		},
-		"BV417_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "M",
-			"arg": "BV417_streaming",
-			"source": "tiktok",
-			"desc": "Cartoon starfish"
-		},
-		"BV050_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "M",
-			"arg": "BV050_streaming",
-			"source": "tiktok",
-			"desc": "Shin Chan"
-		},
-		"BV061_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "M",
-			"arg": "BV061_streaming",
-			"source": "tiktok",
-			"desc": "Hao-Ran (TikTok)"
-		},
-		"BV401_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "F",
-			"arg": "BV401_streaming",
-			"source": "tiktok",
-			"desc": "Mu-Chen"
-		},
-		"BV011_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "F",
-			"arg": "BV011_streaming",
-			"source": "tiktok",
-			"desc": "Xin-Yi"
-		},
-		"BV217_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "F",
-			"arg": "BV217_streaming",
-			"source": "tiktok",
-			"desc": "Shu-Lan (Shanghai)"
-		},
-		"BV213_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "M",
-			"arg": "BV213_streaming",
-			"source": "tiktok",
-			"desc": "Hao-Yu (Guangxi)"
-		},
-		"BV025_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "F",
-			"arg": "BV025_streaming",
-			"source": "tiktok",
-			"desc": "Xiao-Yan"
-		},
-		"BV424_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "F",
-			"arg": "BV424_streaming",
-			"source": "tiktok",
-			"desc": "Ping-An (Guangdong)"
-		},
-		"BV221_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "F",
-			"arg": "BV221_streaming",
-			"source": "tiktok",
-			"desc": "Lianhua (Sichuan)"
-		},
-		"BV214_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "M",
-			"arg": "BV214_streaming",
-			"source": "tiktok",
-			"desc": "Jun-Jie"
-		},
-		"BV100_streaming": {
-			"country": "zh",
-			"language": "zh",
-			"gender": "M",
-			"arg": "BV100_streaming",
-			"source": "tiktok",
-			"desc": "Yi-Chen"
-		},
 		"tiktok_jp_001": {
 			"country": "ja",
 			"language": "ja",
@@ -14571,46 +14051,6 @@
 			"source": "tiktok",
 			"desc": "Yagi Shaki"
 		},
-		"BV520_streaming": {
-			"country": "ja",
-			"language": "ja",
-			"gender": "F",
-			"arg": "BV520_streaming",
-			"source": "tiktok",
-			"desc": "Himari (TikTok)"
-		},
-		"BV521_streaming": {
-			"country": "ja",
-			"language": "ja",
-			"gender": "F",
-			"arg": "BV521_streaming",
-			"source": "tiktok",
-			"desc": "Misaki (TikTok)"
-		},
-		"BV522_streaming": {
-			"country": "ja",
-			"language": "ja",
-			"gender": "F",
-			"arg": "BV522_streaming",
-			"source": "tiktok",
-			"desc": "Mayumi (TikTok)"
-		},
-		"BV523_streaming": {
-			"country": "ja",
-			"language": "ja",
-			"gender": "F",
-			"arg": "BV523_streaming",
-			"source": "tiktok",
-			"desc": "Hikari (TikTok)"
-		},
-		"BV524_streaming": {
-			"country": "ja",
-			"language": "ja",
-			"gender": "M",
-			"arg": "BV524_streaming",
-			"source": "tiktok",
-			"desc": "Kenta"
-		},
 		"tiktok_kr_002": {
 			"country": "ko",
 			"language": "ko",
@@ -14634,14 +14074,6 @@
 			"arg": "kr_003",
 			"source": "tiktok",
 			"desc": "Jiwoo"
-		},
-		"BV059_streaming": {
-			"country": "ko",
-			"language": "ko",
-			"gender": "F",
-			"arg": "BV059_streaming",
-			"source": "tiktok",
-			"desc": "Minseo"
 		},
 		"chewbacca": {
 			"country": "US",
